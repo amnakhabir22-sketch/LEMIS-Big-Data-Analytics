@@ -1,0 +1,65 @@
+LEMIS HDFS file listing — archived observed command outputs
+Amina Khabir | Roll 07
+Captured on 24–25 December 2026.
+Source: original terminal screenshot and saved notebook outputs. This is a compilation of existing listings, not a new recursive listing.
+
+$ hdfs dfs -ls -h /user/hadoop/lemis/raw/
+Source: evidence/step1-5_2.webp; original screenshot, line wraps joined.
+Found 3 items
+-rw-r--r--   3 hadoop supergroup     14.5 K 2026-12-24 16:54 /user/hadoop/lemis/raw/lemis_codes.csv
+-rw-r--r--   3 hadoop supergroup      1.7 K 2026-12-24 16:54 /user/hadoop/lemis/raw/lemis_metadata.csv
+-rw-r--r--   3 hadoop supergroup      8.3 M 2026-12-24 16:54 /user/hadoop/lemis/raw/lemis_sample.csv
+
+Source: LEMIS_Part1_EDA.ipynb, zero-based cell 23
+$ hdfs dfs -ls -h /user/hadoop/lemis/cleaned; hdfs dfs -du -h /user/hadoop/lemis/cleaned
+Found 3 items
+-rw-r--r--   3 hadoop supergroup          0 2026-12-24 17:13 /user/hadoop/lemis/cleaned/_SUCCESS
+-rw-r--r--   3 hadoop supergroup      1.0 M 2026-12-24 17:13 /user/hadoop/lemis/cleaned/part-00000-bb447b3d-20fe-4058-8064-e1d38c427052-c000.snappy.parquet
+-rw-r--r--   3 hadoop supergroup      1.0 M 2026-12-24 17:13 /user/hadoop/lemis/cleaned/part-00001-bb447b3d-20fe-4058-8064-e1d38c427052-c000.snappy.parquet
+0      0      /user/hadoop/lemis/cleaned/_SUCCESS
+1.0 M  3.0 M  /user/hadoop/lemis/cleaned/part-00000-bb447b3d-20fe-4058-8064-e1d38c427052-c000.snappy.parquet
+1.0 M  3.0 M  /user/hadoop/lemis/cleaned/part-00001-bb447b3d-20fe-4058-8064-e1d38c427052-c000.snappy.parquet
+
+Source: LEMIS_Part1_EDA.ipynb, zero-based cell 40
+$ hdfs dfs -ls -h /user/hadoop/lemis/enriched; hdfs dfs -du -h /user/hadoop/lemis/enriched
+Found 2 items
+-rw-r--r--   3 hadoop supergroup          0 2026-12-24 17:52 /user/hadoop/lemis/enriched/_SUCCESS
+-rw-r--r--   3 hadoop supergroup      1.9 M 2026-12-24 17:52 /user/hadoop/lemis/enriched/part-00000-13c2c0e8-d182-4687-8633-17d78a88c8e1-c000.snappy.parquet
+0      0      /user/hadoop/lemis/enriched/_SUCCESS
+1.9 M  5.8 M  /user/hadoop/lemis/enriched/part-00000-13c2c0e8-d182-4687-8633-17d78a88c8e1-c000.snappy.parquet
+
+Source: LEMIS_Part1_EDA.ipynb, zero-based cell 73
+$ hdfs dfs -ls /user/hadoop/lemis
+Found 6 items
+drwxr-xr-x   - hadoop supergroup          0 2026-12-24 17:13 /user/hadoop/lemis/cleaned
+drwxr-xr-x   - hadoop supergroup          0 2026-12-24 17:52 /user/hadoop/lemis/enriched
+drwxr-xr-x   - hadoop supergroup          0 2026-12-24 16:54 /user/hadoop/lemis/raw
+drwxr-xr-x   - hadoop supergroup          0 2026-12-24 18:57 /user/hadoop/lemis/stream_checkpoint
+drwxr-xr-x   - hadoop supergroup          0 2026-12-24 18:57 /user/hadoop/lemis/stream_input
+drwxr-xr-x   - hadoop supergroup          0 2026-12-24 18:57 /user/hadoop/lemis/stream_output
+
+Source: LEMIS_Part1_EDA.ipynb, zero-based cell 75
+$ hdfs dfs -ls /user/hadoop/lemis/stream_batch1; hdfs dfs -ls /user/hadoop/lemis/stream_batch2
+Found 2 items
+-rw-r--r--   3 hadoop supergroup          0 2026-12-24 18:58 /user/hadoop/lemis/stream_batch1/_SUCCESS
+-rw-r--r--   3 hadoop supergroup      43132 2026-12-24 18:58 /user/hadoop/lemis/stream_batch1/part-00000-473558aa-178b-4eb7-a273-0ef9a45899b9-c000.csv
+Found 2 items
+-rw-r--r--   3 hadoop supergroup          0 2026-12-24 18:58 /user/hadoop/lemis/stream_batch2/_SUCCESS
+-rw-r--r--   3 hadoop supergroup      44459 2026-12-24 18:58 /user/hadoop/lemis/stream_batch2/part-00000-9421c36d-c24d-45f8-9c58-31e8437de9ba-c000.csv
+
+Source: LEMIS_Part1_EDA.ipynb, zero-based cell 81
+$ hdfs dfs -ls /user/hadoop/lemis/stream_output
+Found 2 items
+-rw-r--r--   3 hadoop supergroup          0 2026-12-24 19:01 /user/hadoop/lemis/stream_output/_SUCCESS
+-rw-r--r--   3 hadoop supergroup       1639 2026-12-24 19:01 /user/hadoop/lemis/stream_output/part-00000-b98e72b3-d7c3-47ea-8ece-303711d5e191-c000.csv
+
+Source: LEMIS_Part1_EDA.ipynb, zero-based cell 90
+$ hdfs dfs -ls /user/hadoop/lemis/privacy_protected_v2
+Found 2 items
+-rw-r--r--   3 hadoop supergroup          0 2026-12-25 04:38 /user/hadoop/lemis/privacy_protected_v2/_SUCCESS
+-rw-r--r--   3 hadoop supergroup    4609616 2026-12-25 04:38 /user/hadoop/lemis/privacy_protected_v2/part-00000-7641bb03-c344-4044-aacb-074bae5da912-c000.snappy.parquet
+
+Source: LEMIS_Part1_EDA.ipynb, zero-based cell 91
+$ hdfs dfs -ls -d /user/hadoop/lemis/privacy_protected_v2; guest access test
+drwx------   - hadoop supergroup          0 2026-12-25 04:38 /user/hadoop/lemis/privacy_protected_v2
+ls: Permission denied: user=guest, access=READ_EXECUTE, inode="/user/hadoop/lemis/privacy_protected_v2":hadoop:supergroup:drwx------
