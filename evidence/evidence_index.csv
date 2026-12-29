@@ -1,0 +1,105 @@
+﻿rubric_step,logbook_page,evidence_filename,chat_filename,caption,sha256
+STEP 1.3,5,step1-3_1.webp,image(20261224-160842).webp,"Successful SSH login to Ubuntu, with terminal prompt",c255a2dfab7965a4c3009670b0a5a895649c26331b701e194c94f89512a73c3f
+STEP 1.3,6,step1-3_2.webp,image(20261224-160922).webp,"Java, Hadoop and PySpark version checks",03db7e4bb29f7691459e24b3d9db98c43a981833a80a48dccd1ca435918b9414
+STEP 1.4,7,step1-4_1.webp,image(20261224-161619).webp,Hadoop startup and running processes,94d155f1b27531f15c7d5aa5b00af34424a698ae2568319c906a25ce92544685
+STEP 1.4,8,step1-4_2.webp,image(20261225-042506).webp,"DFS/YARN restart, process list and dated HDFS output",32955bc5f7957335f5c829d2ad201d7a26e271f42db900add6b7f60c5c58babb
+STEP 1.5,9,step1-5_1.webp,image(20261224-161940).webp,HDFS raw directory creation,cd72755057a01e17ace7465712442028182828c701c9a4b68dafb35ec3b9d793
+STEP 1.5,10,step1-5_2.webp,image(20261224-165442).webp,Three source files uploaded into HDFS,66c03d4e10559c69aac627298ce257e03ad2c0ce5924c3944411693493c9dd2b
+STEP 1.5,11,step1-5_3.webp,image(20261224-165525).webp,"HDFS file count, header preview and administrative report",d0aa75657e242224add78c1a9f31f460e7810e7816b1da9ffd2b1e3861c2084e
+STEP 1.5 / 2.10,12,step1-5_4.webp,image(20261224-171925).webp,Dated Parquet listing and disk usage,b27accc87e952f4691c34004a9d066ccc8aa54ca1b04b0441a2eaf51ea14703a
+STEP 1.6 / 3.3,13,step1-6_1.webp,image(20261224-173303).webp,Source generation: 500 records per year and comma-separated categories,ea15160ab7d3f351673edfacc362721538bae192eb7da80108d06d1d32d02f0d
+STEP 1.6 / 3.3,14,step1-6_2.webp,image(20261224-174103).webp,2011 Google Sheet source columns,f7894c13e63caf3aa134d083553f47a5d5db01cd2934d05c758299701333962a
+STEP 1.6,15,step1-6_3.webp,image(20261224-174125).webp,2011 Google Sheet date and combined category columns,4304dec3bd83701cbbcd22f10a104af02967692da19f3d93a0b9503a594e3ace
+STEP 1.6 / 3.3,16,step1-6_4.webp,image(20261224-174403).webp,2012 Google Sheet source columns,261cc11fd1d00d3175e79e0d494dc7058a270f0c5eaa0a3fe16af0e96adf0c51
+STEP 1.6,17,step1-6_5.webp,image(20261224-174433).webp,2012 Google Sheet category field,0f6f9233658af62775b9b503c5ed3f0044aa8714fb0c6c2d3f392ad40e4cc8e9
+STEP 1.7,18,step1-7_1.webp,image(20261224-164803).webp,Source downloaded from Zenodo,22ae55b325444b047a1825ea8b7f5fb0cb661ff8a80ced72e25ec3eb5b785ef2
+STEP 1.7,19,step1-7_2.webp,image(20261224-164838).webp,Source data dictionary and code-book context,cbb8ae9ce1c2f8babd668ef710978be08c9c304951235b7d163a6797c63e9050
+STEP 1.7,20,step1-7_3.webp,image(20261224-165353).webp,"Sampling code and 50,000 raw records",308122089aa55acb820278178a89202772bb2f6ddca54e0445c609a3f8cc6271
+STEP 1.7,21,step1-7_4.webp,image(20261224-170314).webp,Pandas head and shape,6bb9ae83aa0e95f1f0611595540ca703b135028309d3c5c20f13b74dd9f0d9a3
+STEP 1.7,22,step1-7_5.webp,image(20261224-170408).webp,Pandas info and data types,4582a735a9561fe63203ed81d5b05f20aa47b7f51e9db459698de2fe772ea7e6
+STEP 1.8,23,step1-8_1.webp,image(20261224-170427).webp,Missing counts by column,57d1e7515ae3d7bb4b95e1b6c2758ef2188f862f0795a108ec269080c2febdf3
+STEP 1.8,24,step1-8_2.png,image(20261224-170435).png,Numeric describe output,bd9d6ef1b35e1f014704767e067934161394b5510a118682208d237d30d2aba7
+STEP 1.8,25,step1-8_3.webp,image(20261224-170501).webp,Duplicate and distinct counts,e01b805e897977b16251250819b0f3b771dee4ee0195adc4aeb4387304c34191
+STEP 1.8,26,step1-8_4.webp,image(20261224-170515).webp,Missing percentage per field,306d5b792125fe0e67be4c825a5688e0f113162233538d0aa3bb92fa8ece2bba
+STEP 1.8,27,step1-8_5.webp,image(20261224-170532).webp,Quantity checks and unit value counts,2bf39dd8498bafb25eb78c2578cb5e5f2bf37824e53b8e6e01511c4a2287318f
+STEP 1.9,28,step1-9_1.webp,image(20261224-170621).webp,Yearly raw record trend,ea901a4abe48e13575e7bf5aec671dc1a787f178f3c10cc4fc5fde9d42fa6338
+STEP 1.9,29,step1-9_2.webp,image(20261224-170728).webp,Monthly trend plot,5c03facecf7ef491c819ff3b13a435433b5063d464dce371dc48c3d03be597b0
+STEP 1.10,30,step1-10_1.webp,image(20261224-170807).webp,Spark session and version,47e1c4a40176c5100fbcd7271450567b4b5c9ee1e66efde37d0c60f982badf47
+STEP 1.10,31,step1-10_2.png,image(20261224-170906).png,Spark CSV read and count/show output,4b8fe89f7a67221aa089a1a44c67e26c4ce5f787217b7673aaf88aaa4f0ae42b
+STEP 1.11,32,step1-11_1.webp,image(20261224-171019).webp,Selected fields for exploration,333ed03ef61b2f8a03b889d45e98b4dc04f69dc1b62be2be7e5354b4456d81ae
+STEP 1.11,33,step1-11_2.webp,image(20261224-171028).webp,"Derived price, month and outcome label",e631f94d4e40d65c47b81bb55ec4c12dec7ba550364bbfc5ca0591ba810b0084
+STEP 1.12,34,step1-12_1.png,image(20261224-171111).png,Refusal filter result,96beae8c7caa42a013b29363a2029f016d41534fb0c71ac32958316c92788c83
+STEP 1.12,35,step1-12_2.webp,image(20261224-171128).webp,Aggregates by taxon,e6ab570dc7611cefc9bc47be154db47e45ca26ceec345f528cf9ae013dac9865
+STEP 1.13,36,step1-13_1.webp,image(20261224-171239).webp,Before/after row counts and cleaned categories,81708b356d5b8c5a21d598bef47e18546556b7f87389c6af4cfb87af8a0e24b3
+STEP 1.13,37,step1-13_2.webp,image(20261224-171748).webp,Reload cleaned Parquet and validate count,0a265c57f9e195e4975489fc1164b1c198c6f6677ad28bcf51b50d27a82089fc
+STEP 2.2 / 2.5,38,step2-2_1.webp,image(20261224-174832).webp,Yearly count and value,c354edf952fc95e44f49e4021e3bf66f10ff8d84e1fe8ce765ff332d8e63f73e
+STEP 2.2 / 2.5,39,step2-2_2.webp,image(20261224-174857).webp,Country and action-label aggregation,4232e7c2a704f5ada8bc1ff73a13a9930fc0dc655cdf9031121ddb8a181291f5
+STEP 2.2,40,step2-2_3.webp,image(20261224-182446).webp,Taxon summary,c638973df08afea5dd2c69e6a9c276198a51a598014e44d150a006d1722ddf4a
+STEP 2.3,41,step2-3_1.webp,image(20261224-174903).webp,Taxa by year pivot with zero fill,bcfb70dcb0a3b2ae173c75668bfec273256bc1906b877186c2d830c47d07848a
+STEP 2.5,42,step2-5_1.webp,image(20261224-174728).webp,Spark SQL count from temporary view,3c846d80d1513b41adf4ea73fb9ceb284ca6a6a3aa60d432d04ffb1b00a33d79
+STEP 2.6,43,step2-6_1.webp,image(20261224-175031).webp,Window ranking results,185e8430823d84a44693f8049becb1e18b5bf8af1acace1ddc1843f3306b18e8
+STEP 2.6,44,step2-6_2.webp,image(20261224-175202).webp,Partitioned ranking by shipment year,b0b4dd3a5c9fac8cfb957070015208ff393bd8c75f7e8c920377c49b78ab6c22
+STEP 2.6,45,step2-6_3.webp,image(20261224-175211).webp,SQL window aggregate output,81ff5efaa220c24fe9542cfc1f4ea44475301a413334023159bbbf8f7d5d5eeb
+STEP 2.7,46,step2-7_1.webp,image(20261224-174930).webp,Country-code reference input,0f31131f841bdd4a6a9b668d40ba755460f5df08aba701b64042d40f0547b3d5
+STEP 2.7,47,step2-7_2.webp,image(20261224-175008).webp,Country lookup join and before/after row counts,21b0eee3a00ff1cb59d5ca0d19dcf67b7379f8f0c92d27df12621aaa3a246305
+STEP 2.7,48,step2-7_3.webp,image(20261224-175220).webp,Unmatched origin-name count,340da0cfad47b4df33d4b3a6f5b293c287d2af9322f992d14de9c86966eb1e45
+STEP 2.7,49,step2-7_4.webp,image(20261224-175358).webp,Unmatched code and enriched Parquet listing,ae28efc5077052ea28937b13fa6dba2e7a56da0f7ad49d198660349cee73d65a
+STEP 2.9,50,step2-9_1.webp,image(20261224-182309).webp,Token counts from wildlife text,e93f39507736d03543d54b725d4b8c2bc68b260fdb55da8eeeffafc969da721f
+STEP 2.9,51,step2-9_2.webp,image(20261224-182333).webp,Top terms bar chart,bd025585258240d32b3cfd23470e65e1d992cfed9b58e21cce5282fdc9459d4a
+STEP 2.9,52,step2-9_3.webp,image(20261224-182638).webp,Geographic visualization,2d8314088c1f2226cd1160f58fe392657344d012a3a10fb4e1fef190ed5f6e55
+STEP 2.9,53,step2-9_4.webp,image(20261224-182716).webp,Cleared/refused outcome pie chart,618ff4449d42b92b679e8cb5f4682640859ab4288eaf4d458d883846c2c8c6cf
+STEP 2.10,54,step2-10_1.webp,image(20261224-182850).webp,Prepared CSV export,9dc724e55a55010ee9782f3ac5fdc6fe2adc203401cbbbbc0f8806d41600d221
+STEP 3.1,55,step3-1_1.webp,image(20261224-182949).webp,BigQuery sandbox console,231e81d10e2bc4f5d240d453f81eb4148e3efa8cb949e6f4a17c3d14f7ab6c0f
+STEP 3.2,56,step3-2_1.webp,image(20261224-183113).webp,Dataset creation settings,783e9f1e99bbeb482b623c26bfce7ae3be6a95736a14341ffa95c06d838153f6
+STEP 3.2,57,step3-2_2.webp,image(20261224-183803).webp,Wildlife CSV table creation,a1d2a5c1794d2484bb0b3fcba6a215650fe7e472f66edda05bfaf01c6433e853
+STEP 3.2,58,step3-2_3.webp,image(20261224-183951).webp,Uploaded table schema,d03631a687b7fbbeca12aab3aa9aa4ff5d397b2e4ef1ae1d641d31e214d46f52
+STEP 3.2 / 3.4,59,step3-2_4.webp,image(20261224-184145).webp,Verified table count,acdbfe6f96fa49caf1a4e5ca1fe56f3bb6716b31841f157a1ddfc7934d394220
+STEP 3.2,60,step3-2_5.webp,image(20261229-110227).webp,Schema verification: 30 columns,b419e232adf5d65d08bde5345701e60fd762742aeac74fa0978e52df08ebd257
+STEP 3.2,61,step3-2_6.webp,image(20261229-110521).webp,Outcome counts and distinct control numbers,e1fc06773ac05afaf0d9de7b48aebcfee4f8b2aa6bd9353cb72c123fc04d1de1
+STEP 3.4,62,step3-4_1.webp,image(20261224-183614).webp,SCP transfer to Windows,e3bd30816a42d3c5da918de146e15227e7a6a930cbe67212df04ccaae3ac8e20
+STEP 3.4,63,step3-4_2.webp,image(20261224-184220).webp,BigQuery yearly aggregation,22a5e7a166303b9d5c78c09d85c101b521e7f9cc7f995c7ac1de021b855cc885
+STEP 3.10,64,step3-10_1.webp,image(20261224-184414).webp,Outcome-rate query,7d8575f7719f5ee940ce845d9e2fbff4004cb2e0b73ed7544172fc1523a375b3
+STEP 4.1 / 4.2,65,step4-1_1.webp,image(20261224-184827).webp,Regression preparation and split counts,6933ffb50c5110b8604a84d7994831bb01d96c466ad7c37dcb03bcaaa810e71c
+STEP 4.2,66,step4-2_1.webp,image(20261224-185120).webp,Regression pipeline and predictions,b2c063c3020cd397c5d45f88d62ba396e857c0e7d66e2bac1bb78c26fb6da85d
+STEP 4.3,67,step4-3_1.webp,image(20261224-185145).webp,"RMSE, MAE, R² and negative prediction count",4f9a6f341c74c3cbda918905898ffda8559e83f3ff7fddcd002b643b3c5e47a9
+STEP 4.5,68,step4-5_1.webp,image(20261224-185222).webp,Binary target and train/test counts,2ce8e18c67f36ea6366e3b8086aeaa517b02b537ef8f018959e7922cccb5c284
+STEP 4.5 / 4.6,69,step4-5_2.webp,image(20261224-185323).webp,Test-set prediction/probability output,1b8b95820c6afd9d84fdb065e84d6c037f9ec926336eb412c7862c31031f2b4a
+STEP 4.6,70,step4-6_1.webp,image(20261225-044704).webp,Replayed logistic evaluation results,e760d654edc16e683423e707d4529b9af13ee242b94bacb2dc81d0eba9b7af6c
+STEP 4.6,71,step4-6_2.webp,image(20261224-185557).webp,Weighted logistic comparison,1f647c5df9a2ea73d1d2db5ec81719c6bdb75d9125a704bb3876e246470a923e
+STEP 4.7,72,step4-7_1.webp,image(20261224-185521).webp,Random forest configuration and test metrics,140d9ff75df87995bb9c16fd9f7f3e74182a7004cf7a1f0eb5c32c59e854d192
+STEP 5.1,73,step5-1_1.webp,image(20261224-185858).webp,Two historical CSV batch exports,5835538bf7cc90727530eb7a442c2be1bb461498e905a0298e6600547023274b
+STEP 5.2,74,step5-2_1.webp,image(20261224-185920).webp,Streaming DataFrame schema and isStreaming,933ef488951de74f91a67f15c5f64f7fea05411bc55d2f27258e055d519c905c
+STEP 5.2 / 5.3 / 5.4,75,step5-2_2.png,image(20261224-190039).png,First batch aggregation results,0104a52de3ceaff19d7c9d407b4060495cb144e47f5fcb08200931a2162e868c
+STEP 5.3,76,step5-3_1.png,image(20261224-190113).png,Second batch and processed-count check,22fc85ecfd030dc52c1b6d2e6d4e39a1f6db43a7f22d63cfed1eb007aaf139de
+STEP 5.4,77,step5-4_1.webp,image(20261224-190204).webp,Final CSV output listing and streaming stop,59045b81afa9bf12b4b914828217082846f99190aca16e87428b7d717554381a
+STEP 6.1,78,step6-1_1.webp,image(20261224-190316).webp,Quality rule definitions and violation-count output,7a6f3b43a8aeba9e13e4d040f38ae13d1e5357f75ef4192965091b6f9dd78d77
+STEP 6.2,79,step6-2_1.webp,image(20261224-190441).webp,Seed 7 planted-error test and before/after counts,edb6c72d45baed6690ebe83578aecfe859c38e2797822910797db2b411f4e373
+STEP 6.3,80,step6-3_1.webp,image(20261225-043653).webp,"Salted SHA-256, masking and range grouping code; generated salt not printed",61294ab10ca0d45b218c82cd9f44e0ae39753450ea5d1467fead9bc0d22e6f7d
+STEP 6.3,81,step6-3_2.webp,image(20261225-045012).webp,Safe before/after privacy comparison,7a4cab9e8e7d476305ac72fadf60be488c3792b8ede64c007e38857f96400683
+STEP 6.4,82,step6-4_1.webp,image(20261225-044810).webp,Regression error by taxon,a25e391a9b2f3382cdc1835a70fe82f09d52103b814f531159b1335ecd33b1ee
+STEP 6.4,83,step6-4_2.webp,image(20261225-044844).webp,Random forest group error and missed refusals,a0b510bab651672bd9dac4709bc4acfdef8fc943a4c715f0b9dbdcd05403e127
+STEP 6.5,84,step6-5_1.webp,image(20261225-043913).webp,chmod and guest permission denial,88cbaa9d1cdda72c3d69fa716eed34d5f6c24e53b5438ad519b2d771fb2ca527
+STEP 7.1,85,step7-1_1.webp,image(20261225-061834).webp,"Report canvas, data and visuals panes",fd10fe35af75b9eef3b8225f6372bef9194970b0294ff1bca964314311fcaf58
+STEP 7.2,86,step7-2_1.webp,image(20261225-051219).webp,Column profiling and applied steps,123cab26f7b409c3faa030be8b7d11d18f0aae178e127ab8df16740e654f9f33
+STEP 7.2,87,step7-2_2.webp,image(20261225-051615).webp,Custom calculated unit price,11b8a91d97516f4a117c368df69f1d9e72c0801c0997e5be021057abd653299e
+STEP 7.2,88,step7-2_3.webp,image(20261225-055518).webp,Conditional shipment status,5297e04c7e946dc5b3f75cf2ee8d9d511336c2ee57ab455654126bf3688a4062
+STEP 7.2,89,step7-2_4.webp,image(20261225-060400).webp,"Split shipment date, index and applied steps",2b94a0c24811d06d4fccc75bf5e381b6741852ac2d0e2dd0384ef014bf59e5de
+STEP 7.2 / 7.4,90,step7-2_5.webp,image(20261229-082221).webp,DAX refusal rate displayed as percentage,15db520af1da92cbc26b175dc6ac9001d17d593297466d47f2dd20bada8eae6e
+STEP 7.3 / 7.5,91,step7-3_1.webp,image(20261229-092541).webp,"Unfiltered report: cards, bar, line, donut, columns and map",32c9891e36e1d601f5e89a72b06cf70d77fbb3350a02329ac17780a8b5686805
+STEP 7.3 / 7.5,92,step7-3_2.webp,image(20261229-093551).webp,Final saved dashboard overview,839b1b1a4563aeafc2158d67321bdfbd6547e2a39d9f6b2a55ab3fcb1ab556b2
+STEP 7.4,93,step7-4_1.webp,image(20261225-061737).webp,Distinct origin count DAX expression,d246d46fe472c05d460d1b8d0b95174d6056cb0cd6d760b89aaee501a7e94966
+STEP 7.4,94,step7-4_2.webp,image(20261225-062009).webp,Record-count DAX expression,2a45386ceaf1429603d34931d1d84afb33a911a185ac484ba407a49f81040de1
+STEP 7.4,95,step7-4_3.webp,image(20261229-093515).webp,"KPI close-up with reported value, count and refusal rate",d3c6c0f74b7a6dba72c487cac3add88d3e5adb16a0cc10bef05de459abfd65fc
+STEP 7.5,96,step7-5_1.webp,image(20261229-093020).webp,Year-filtered dashboard,48f6ffcdd73fec181dd7ec280b828be7f37bc540fa0f6a181efc13813aaac20b
+STEP 7.5,97,step7-5_2.webp,image(20261229-093147).webp,Country-filtered dashboard (Indonesia),c9969ede09d1a69f420501ab8bdc2ad30d2234591b4f078fc1ac4742f5c6323a
+STEP 8.5,98,step8-5_1.webp,image(20261224-173220).webp,Initial project commit in repository,40d91f25e13912db5c96ffb98e25dc8dbbd1cb2c65802e17937a21e3afe6511b
+STEP 8.5,99,step8-5_2.webp,image(20261224-185706).webp,Machine-learning commit pushed,dd1eecee378f8b3d827ddba31022e0c8c5c3f365c0281b11abf50f2459e6086f
+STEP 8.5,100,step8-5_3.webp,image(20261225-045445).webp,Quality and privacy commit pushed,a372569b22efc86c8188ddec1428b80e217229a40fdc9d415badf6cb623e2919
+STEP 8.5,101,step8-5_4.webp,image(20261229-103314).webp,Repository file listing,457d7561a19f428e81abc3953766e5f6ea9b9ab5931cb0928fd45c04ca5af40e
+STEP 8.5,102,step8-5_5.webp,image(20261229-104426).webp,Project commit history and final push,6641ca051275bdca479c04dc9d9d4ecfb53be586e157438ea7507cb784cd6da3
+TEACHER AMENDMENT A.1a,103,amendment_A-1a_1.webp,image(20261229-114317).webp,"Route selection and shipments, 1,850 results",25552cc75f2ded068467a3da360a7c84ab4675af4d2432af0741d25052094a29
+TEACHER AMENDMENT A.1b,104,amendment_A-1b_1.webp,image(20261229-114410).webp,Value comparison and refusal-change expression,6f28f39f8ecade8f4a8172c740de302fe6af1c83fbc1280299b5a435193d812a
+TEACHER AMENDMENT A.1c,105,amendment_A-1c_1.webp,image(20261229-114553).webp,"Quantity query, unit-specific results",d1b3bd35da19fc350eae778634e26c1835165e19d50ea7f5bc9586ef731fa58b
+TEACHER AMENDMENT A.2,106,amendment_A-2_1.webp,image(20261229-114710).webp,Species priority scores and top four rows,9e8bb3d42da342e06ab801335542af1ff9ecb22614b553511dde4e99291b1e3a
+STEP 3.4 (supplemental),,supplemental_bigquery_origin.webp,image(20261224-184322).webp,BigQuery total records and trade value for top ten origin countries,3f231a32f901dc60dfc75b36ab7643928ffe04f10fccf8e5aff770bf4af2c0e3
+STEP 3.4 (supplemental),,supplemental_bigquery_taxa.webp,image(20261224-184351).webp,BigQuery total records and trade value by wildlife category,8231040dab60dc060540945f2304347bed33f7eb0819862ab92dfa4c7374d478
