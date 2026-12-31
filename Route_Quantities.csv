@@ -1,0 +1,1898 @@
+﻿species_code,species_name,country_origin,purpose,route_status,unit,baseline_quantity,quantity_2013,quantity_change
+PYTR,Python reticulatus,LA,T,Fast growing,NO,284.5,903.0,618.5
+VARS,Varanus salvator,ID,T,Fast growing,NO,3696.0,3635.0,-61.0
+BIBI,Bison bison,CA,T,Fast growing,KG,31470.5,24049.0,-7421.5
+BIBI,Bison bison,CA,T,Fast growing,NO,4483.0,16781.0,12298.0
+ELAC,Elaphe carinata,CN,T,Fast growing,NO,2158.5,4502.0,2343.5
+HARO,Halocynthia roretzi,KR,T,Fast growing,KG,1715.0,1197.0,-518.0
+HARO,Halocynthia roretzi,KR,T,Fast growing,NO,4032.5,9200.0,5167.5
+AAER,Alces americanus,CA,H,Fast growing,KG,331.0,901.0,570.0
+AAER,Alces americanus,CA,H,Fast growing,NO,31.5,45.0,13.5
+EUAN,Euphyllia ancora,ID,T,Fast growing,NO,554.5,840.0,285.5
+HEAC,Heliofungia actiniformis,ID,T,Fast growing,NO,588.0,700.0,112.0
+OCVU,Octopus vulgaris,JP,T,Fast growing,KG,12861.0,7426.0,-5435.0
+OCVU,Octopus vulgaris,JP,T,Fast growing,NO,19.5,275.0,255.5
+HYRC,Hyriopsis cumingii,CN,T,Fast growing,KG,0.0,,
+HYRC,Hyriopsis cumingii,CN,T,Fast growing,NO,13355.5,74952.0,61596.5
+UCHI,Uroteuthis chinensis,CN,T,Fast growing,KG,419759.5,929093.0,509333.5
+FUNG,Fungia sp.,ID,T,Fast growing,NO,156.0,578.0,422.0
+CACY,Caiman yacare,BO,T,Fast growing,KG,11.0,0.0,-11.0
+CACY,Caiman yacare,BO,T,Fast growing,NO,1970.0,12844.0,10874.0
+CAU?,Caulastraea sp.,ID,T,Fast growing,NO,320.5,461.0,140.5
+COYO,Canis latrans,CA,T,Fast growing,NO,2208.0,19094.0,16886.0
+TOPA,Todarodes pacificus,JP,T,Fast growing,KG,17410.0,19647.0,2237.0
+TOPA,Todarodes pacificus,JP,T,Fast growing,NO,6.5,0.0,-6.5
+MATF,Tropical fish (marine sp.),LK,T,Fast growing,NO,54778.0,150695.0,95917.0
+MOP?,Montipora sp.,ID,T,Fast growing,NO,386.5,783.0,396.5
+TRON,Trochus niloticus,NC,T,Fast growing,NO,122709.5,26214.0,-96495.5
+SCRO,Sus scrofa,CA,T,Fast growing,KG,0.0,316.0,316.0
+SCRO,Sus scrofa,CA,T,Fast growing,NO,1095.0,7342.0,6247.0
+BUSB,Tragelaphus scriptus,ZA,H,Fast growing,NO,29.0,40.0,11.0
+LOBO,Lobophyllia sp.,ID,T,Fast growing,NO,259.0,329.0,70.0
+PLIC,Physogyra lichtensteini,ID,T,Fast growing,NO,89.0,208.0,119.0
+ELKK,Cervus elaphus,NZ,H,Fast growing,NO,44.5,65.0,20.5
+CROZ,Crocodylus niloticus,ZA,T,Fast growing,NO,432.0,533.0,101.0
+MACG,Macropus giganteus,AU,T,Fast growing,KG,8315.0,0.0,-8315.0
+MACG,Macropus giganteus,AU,T,Fast growing,NO,3851.0,9172.0,5321.0
+OCTV,Octopus variabilis,KR,T,Fast growing,KG,642.5,284.0,-358.5
+OCTV,Octopus variabilis,KR,T,Fast growing,NO,402.5,559.0,156.5
+OLIN,Other live inverts in trop fish &,LK,T,Fast growing,NO,8094.5,2959.0,-5135.5
+BFOX,Alopex lagopus,CA,P,Fast growing,NO,14.5,32.0,17.5
+HIRI,Haliotis iris,NZ,T,Fast growing,KG,20.0,0.0,-20.0
+HIRI,Haliotis iris,NZ,T,Fast growing,NO,30230.0,19607.0,-10623.0
+RFOX,Vulpes vulpes,CA,T,Fast growing,NO,1000.5,1434.0,433.5
+TRON,Trochus niloticus,VN,T,Fast growing,NO,11017.5,14986.0,3968.5
+FAV?,Favites sp.,ID,T,Fast growing,NO,4.5,231.0,226.5
+CRUS,Unknown Unknown,LK,T,Fast growing,NO,6519.5,10506.0,3986.5
+ACTE,Acropora tenuis,ID,T,Fast growing,NO,206.0,245.0,39.0
+CEDA,Dama dama,NZ,H,Fast growing,NO,14.0,50.0,36.0
+FWTF,Tropical fish (freshwater sp.),LK,T,Fast growing,NO,301936.0,598522.0,296586.0
+MDER,Odocoileus hemionus,CA,H,Fast growing,KG,103.0,192.0,89.0
+MDER,Odocoileus hemionus,CA,H,Fast growing,NO,25.5,23.0,-2.5
+PANL,Panthera leo,ZA,H,Fast growing,NO,15.5,43.0,27.5
+ELKK,Cervus elaphus,CA,T,Fast growing,KG,12262.0,2902.0,-9360.0
+ELKK,Cervus elaphus,CA,T,Fast growing,NO,19.0,2902.0,2883.0
+POR?,Porites sp.,ID,T,Fast growing,NO,94.5,225.0,130.5
+WHOG,Phacochoerus aethiopicus,ZA,H,Fast growing,NO,22.0,23.0,1.0
+HOBU,Homalopsis buccata,TH,T,Fast growing,NO,424.0,1005.0,581.0
+LOL?,Loligo sp.,CN,T,Fast growing,KG,279434.5,253226.0,-26208.5
+LOL?,Loligo sp.,CN,T,Fast growing,NO,0.0,32.0,32.0
+ELRA,Elaphe radiata,ID,T,Fast growing,NO,7699.0,8092.0,393.0
+HYMC,Hymenochirus curtipes,SG,T,Fast growing,NO,20514.5,9170.0,-11344.5
+MMEL,Meles meles,CN,T,Fast growing,KG,5.0,0.0,-5.0
+MMEL,Meles meles,CN,T,Fast growing,NO,6841.5,5744.0,-1097.5
+SC00,Scleractinia sp.,VN,T,Fast growing,KG,8994.5,0.0,-8994.5
+SC00,Scleractinia sp.,VN,T,Fast growing,NO,2459.5,4090.0,1630.5
+TENI,Tectus niloticus,AU,T,Fast growing,NO,191536.0,512556.0,321020.0
+ABUF,Syncerus caffer,ZW,H,Fast growing,NO,15.0,20.0,5.0
+AVAL,Acropora valida,ID,T,Fast growing,NO,83.0,130.0,47.0
+URUN,Urechis unicinctus,KR,T,Fast growing,KG,58.5,75.0,16.5
+URUN,Urechis unicinctus,KR,T,Fast growing,NO,300.0,1300.0,1000.0
+APLN,Acropora plana,ID,T,Fast growing,NO,53.0,91.0,38.0
+CRIP,Cristaria plicata,CN,T,Fast growing,NO,18927.5,1972.0,-16955.5
+ENTD,Enteroctopus dofleini,JP,T,Fast growing,KG,53.5,97.0,43.5
+ENTD,Enteroctopus dofleini,JP,T,Fast growing,NO,24.5,25.0,0.5
+FAVI,Favia sp.,ID,T,Fast growing,NO,33.0,137.0,104.0
+MFAS,Macaca fascicularis,CN,M,Fast growing,GM,870.0,75.0,-795.0
+MFAS,Macaca fascicularis,CN,M,Fast growing,ML,510.5,114.0,-396.5
+MFAS,Macaca fascicularis,CN,M,Fast growing,NO,2097.0,779.0,-1318.0
+GRKU,Tragelaphus strepsiceros,ZW,H,Fast growing,NO,12.0,19.0,7.0
+LBLE,Loligo bleekeri,JP,T,New,KG,0.0,2815.0,2815.0
+LBLE,Loligo bleekeri,JP,T,New,NO,0.0,2.0,2.0
+PURS,Papio ursinus,ZA,H,Fast growing,NO,9.5,19.0,9.5
+STIJ,Stichopus japonicus,JP,T,Fast growing,KG,35.5,27.0,-8.5
+STIJ,Stichopus japonicus,JP,T,Fast growing,NO,0.5,13.0,12.5
+ALOR,Acropora loripes,ID,T,Fast growing,NO,75.5,85.0,9.5
+BFOX,Alopex lagopus,CA,T,Fast growing,NO,811.0,877.0,66.0
+DOLA,Dormitator latifrons,EC,T,Fast growing,NO,10829.0,20982.0,10153.0
+IMPA,Aepyceros melampus,ZW,H,Fast growing,NO,15.5,23.0,7.5
+LOBO,Lobophyllia sp.,AU,T,Fast growing,NO,71.0,305.0,234.0
+NAPO,Nautilus pompilius,PH,T,Fast growing,NO,663.5,1122.0,458.5
+NUTR,Myocastor coypus,AR,T,Fast growing,NO,61.5,125.0,63.5
+POLT,Polyphyllia talpina,ID,T,Fast growing,NO,63.0,61.0,-2.0
+SEES,Sepia esculenta,JP,T,Fast growing,KG,199.5,46.0,-153.5
+SEES,Sepia esculenta,JP,T,Fast growing,NO,26.5,57.0,30.5
+ZEBR,Equus burchellii,ZW,H,Fast growing,NO,11.0,26.0,15.0
+LOAF,Loxodonta africana,BW,H,Fast growing,NO,15.0,29.0,14.0
+LOAF,Loxodonta africana,ZW,H,Fast growing,NO,25.5,22.0,-3.5
+STNU,Strongylocentrotus nudus,JP,T,New,KG,0.0,93.0,93.0
+STNU,Strongylocentrotus nudus,JP,T,New,NO,0.0,3.0,3.0
+CROZ,Crocodylus niloticus,ZM,T,Fast growing,NO,67.0,153.0,86.0
+ISBA,Isostichopus badionotus,MX,T,Fast growing,KG,2097.0,85606.0,83509.0
+ISBA,Isostichopus badionotus,MX,T,Fast growing,NO,27255.0,0.0,-27255.0
+PYTM,Python bivittatus,LA,T,Fast growing,NO,40.0,88.0,48.0
+SYM?,Symphyllia sp.,ID,T,Fast growing,NO,22.0,53.0,31.0
+TRON,Trochus niloticus,AU,T,Fast growing,NO,667.5,7159.0,6491.5
+CHIN,Chinchilla lanigera,CA,T,Fast growing,NO,14.5,213.0,198.5
+DRJU,Dryas iulia,CR,T,Fast growing,NO,274.0,1191.0,917.0
+LOL?,Loligo sp.,PH,T,Fast growing,KG,433.0,1532.0,1099.0
+PBRO,Python brongersmai,LA,T,Fast growing,NO,59.0,409.0,350.0
+SEA?,Sepia sp.,KR,T,Fast growing,KG,2653.5,37146.0,34492.5
+SEA?,Sepia sp.,KR,T,Fast growing,NO,67.0,0.0,-67.0
+XENO,Xenopeltis unicolor,ID,T,Fast growing,NO,149.5,183.0,33.5
+AEFF,Acropora efflorescens,ID,T,Fast growing,NO,39.0,65.0,26.0
+ASEC,Acropora secale,ID,T,Fast growing,NO,20.5,63.0,42.5
+CATJ,Catalaphyllia jardinei,AU,T,Fast growing,NO,197.0,267.0,70.0
+COJA,Coturnix japonica,CA,T,Fast growing,NO,383400.0,648248.0,264848.0
+CRUS,Unknown Unknown,SG,T,Fast growing,NO,3137.0,8455.0,5318.0
+EPRD,Euphyllia paradivisa,ID,T,New,NO,0.0,47.0,47.0
+MYT?,Mytilus sp.,CN,T,Fast growing,NO,22.5,222.0,199.5
+OCVU,Octopus vulgaris,ES,T,Fast growing,KG,59287.5,70253.0,10965.5
+ELAN,Taurotragus oryx,XX,H,Fast growing,NO,8.0,12.0,4.0
+EUGL,Euphyllia glabrescens,AU,T,Fast growing,NO,130.0,263.0,133.0
+EUPP,Euphyllia paraancora,ID,T,Fast growing,NO,6.5,57.0,50.5
+MATF,Tropical fish (marine sp.),KE,T,Fast growing,NO,4301.0,10033.0,5732.0
+NONV,Non-CITES entry sp.,JP,T,Fast growing,KG,187.0,49.0,-138.0
+NONV,Non-CITES entry sp.,JP,T,Fast growing,NO,5.5,21.0,15.5
+OCVU,Octopus vulgaris,CN,T,Fast growing,KG,31748.0,62296.0,30548.0
+PECT,Pectinia sp.,ID,T,New,NO,0.0,51.0,51.0
+PPER,Perdix perdix,US,T,Fast growing,KG,1.0,0.0,-1.0
+PPER,Perdix perdix,US,T,Fast growing,NO,17296.5,16302.0,-994.5
+PVLI,Pterois volitans,PH,T,Fast growing,NO,29.5,80.0,50.5
+RACC,Procyon lotor,US,T,Fast growing,NO,2452.0,229.0,-2223.0
+TMAR,Turbo marmoratus,MG,T,Fast growing,NO,3073.5,661.0,-2412.5
+ACLA,Acropora latistella,FJ,T,Fast growing,NO,26.0,87.0,61.0
+ACLN,Acropora caroliniana,ID,T,Fast growing,NO,18.0,53.0,35.0
+ACRE,Acropora echinata,ID,T,Fast growing,NO,25.0,74.0,49.0
+ACRR,Acropora robusta,ID,T,Fast growing,NO,26.0,30.0,4.0
+ADIV,Acropora divaricata,ID,T,Fast growing,NO,14.5,34.0,19.5
+CUMI,Cucumaria miniata,KR,T,Fast growing,NO,2017.5,1110.0,-907.5
+EUDI,Euphyllia divisa,AU,T,Fast growing,NO,115.0,188.0,73.0
+FAVI,Favia sp.,AU,T,Fast growing,NO,93.0,120.0,27.0
+GIRA,Giraffa camelopardalis,ZA,H,Fast growing,NO,8.0,10.0,2.0
+OCVU,Octopus vulgaris,MA,T,Fast growing,KG,582.0,2826.0,2244.0
+PBRO,Python brongersmai,MY,T,Fast growing,NO,1.5,70.0,68.5
+PCMR,Pinctada martensii,JP,T,Fast growing,NO,86561.0,94417.0,7856.0
+PIMX,Pinctada maxima,VN,T,Fast growing,NO,16965.5,10676.0,-6289.5
+SLES,Sepioteuthis lessoniana,JP,T,Fast growing,KG,7.5,14.0,6.5
+SLES,Sepioteuthis lessoniana,JP,T,Fast growing,NO,4.5,7.0,2.5
+STRL,Strombus luhuanus,PH,T,Fast growing,GM,27.5,0.0,-27.5
+STRL,Strombus luhuanus,PH,T,Fast growing,KG,13.5,0.0,-13.5
+STRL,Strombus luhuanus,PH,T,Fast growing,NO,2527.5,8835.0,6307.5
+STYL,Stylophora sp.,ID,T,New,NO,0.0,66.0,66.0
+UWIL,Connochaetes taurinus,ZW,H,Fast growing,NO,8.5,12.0,3.5
+WHOG,Phacochoerus aethiopicus,ZW,H,Fast growing,NO,5.0,14.0,9.0
+AFIM,Anoplopoma fimbria,MX,T,New,KG,0.0,205.0,205.0
+AFIM,Anoplopoma fimbria,MX,T,New,NO,0.0,1085.0,1085.0
+ECP?,Echinopora sp.,ID,T,New,NO,0.0,139.0,139.0
+POCI,Pocillopora sp.,ID,T,New,NO,0.0,71.0,71.0
+CSB?,Cethosia sp.,MY,T,New,NO,0.0,1195.0,1195.0
+HYD?,Hydnophora sp.,ID,T,New,NO,0.0,38.0,38.0
+VCVC,Vicugna vicugna,PE,T,New,M2,0.0,3.0,3.0
+VCVC,Vicugna vicugna,PE,T,New,NO,0.0,30.0,30.0
+AANA,Anadara anadara,PH,T,New,NO,0.0,595313.0,595313.0
+ABAD,Meles leucurus,CN,T,New,NO,0.0,7569.0,7569.0
+ATCC,Anthocidaris crassispina,JP,T,New,KG,0.0,36.0,36.0
+ATCC,Anthocidaris crassispina,JP,T,New,NO,0.0,404.0,404.0
+CAC?,Caiman crocodilus,VE,T,New,NO,0.0,25.0,25.0
+HBOL,Hypolimnas bolina,MY,T,New,NO,0.0,1001.0,1001.0
+HEIE,Heliconius ismenius,EC,T,New,NO,0.0,540.0,540.0
+HELC,Heliopora coerulea,ID,T,New,NO,0.0,24.0,24.0
+HSAR,Heliconius sara,CR,T,New,NO,0.0,570.0,570.0
+NEMN,Nemopilema nomurai,JP,T,New,KG,0.0,29.0,29.0
+PINM,Pinctada margaritifera,YE,T,New,NO,0.0,9.0,9.0
+SERA,Seriatopora sp.,ID,T,New,NO,0.0,57.0,57.0
+WASC,Watasenia scintillans,JP,T,New,KG,0.0,53.0,53.0
+WASC,Watasenia scintillans,JP,T,New,NO,0.0,84.0,84.0
+ABOW,Acanthastrea bowerbanki,AU,T,New,NO,0.0,32.0,32.0
+ATHP,Athyma perius,MY,T,New,NO,0.0,122.0,122.0
+CACY,Caiman yacare,PY,T,New,NO,0.0,963.0,963.0
+CENA,Cephalophus natalensis,ZA,H,New,NO,0.0,4.0,4.0
+CNUM,Catonephele numilia,CR,T,New,NO,0.0,1044.0,1044.0
+CYL?,Cycloseris sp.,ID,T,New,NO,0.0,29.0,29.0
+DOOP,Doryteuthis opalescens,JP,T,New,KG,0.0,1140.0,1140.0
+HEIE,Heliconius ismenius,CR,T,New,NO,0.0,146.0,146.0
+HELD,Heliconius doris,CR,T,New,NO,0.0,735.0,735.0
+HYRD,Hyriopsis desowitzi,CN,T,New,NO,0.0,3528.0,3528.0
+NOSL,Nototodarus sloanii,NZ,T,New,KG,0.0,65520.0,65520.0
+NYAL,Tragelaphus angasii,ZW,H,New,NO,0.0,4.0,4.0
+STFR,Strongylocentrotus franciscanus,MX,T,New,KG,0.0,128.0,128.0
+TCTS,Turbo cornutus,JP,T,New,KG,0.0,13.0,13.0
+TGRT,Tripneustes gratilla,PH,T,New,NO,0.0,5036.0,5036.0
+AAMU,Asterias amurensis,CN,T,New,NO,0.0,19840.0,19840.0
+ACAE,Acanthastrea echinata,ID,T,New,NO,0.0,8.0,8.0
+ADLP,Angaria delphinus,NZ,T,New,NO,0.0,157.0,157.0
+AEA?,Anaea sp.,SV,T,New,NO,0.0,60.0,60.0
+BROS,Pteria penguin,TH,T,New,NO,0.0,16.0,16.0
+ECH?,Echinophyllia sp.,SB,T,New,NO,0.0,30.0,30.0
+ENCG,Encope grandis,MX,T,New,KG,0.0,493.0,493.0
+GAX?,Galaxea sp.,TO,T,New,NO,0.0,11.0,11.0
+HAAS,Haliotis asinina,XX,T,New,NO,0.0,2193.0,2193.0
+HDIS,Haliotis discus,NZ,T,New,NO,0.0,298.0,298.0
+HECY,Heliconius cydno,CR,T,New,NO,0.0,329.0,329.0
+HOO?,Holothuria sp.,KR,T,New,KG,0.0,20.0,20.0
+IMPA,Aepyceros melampus,ZW,P,New,NO,0.0,4.0,4.0
+ISFU,Isostichopus fuscus,MX,T,New,KG,0.0,1005.0,1005.0
+ISFU,Isostichopus fuscus,MX,T,New,NO,0.0,28.0,28.0
+ISI?,Isistius sp.,ID,T,New,NO,0.0,6.0,6.0
+LEPU,Leptastrea purpurea,AU,T,New,NO,0.0,14.0,14.0
+LIT*,Lithognathus lithognathus,KR,T,New,KG,0.0,21.0,21.0
+LOJA,Loligo japonica,CN,T,New,KG,0.0,34973.0,34973.0
+MSPU,Montipora spumosa,ID,T,New,NO,0.0,28.0,28.0
+MYRO,Mycedium robokaki,ID,T,New,NO,0.0,35.0,35.0
+NONF,Non-CITES entry sp.,BR,T,New,NO,0.0,60.0,60.0
+ORCH,Orchidaceae sp.,XX,P,New,NO,0.0,38.0,38.0
+PAL?,Papilio sp.,SV,T,New,NO,0.0,65.0,65.0
+PAVO,Pavona sp.,ID,T,New,NO,0.0,11.0,11.0
+PHAC,Phasianus colchicus,CA,H,New,NO,0.0,47.0,47.0
+RASH,Raphicerus sharpei,ZW,H,New,NO,0.0,3.0,3.0
+SCF?,Arthroleptis sp.,CM,S,New,NO,0.0,7.0,7.0
+SCGT,Scorpaena guttata,MX,T,New,KG,0.0,1682.0,1682.0
+SCGT,Scorpaena guttata,MX,T,New,NO,0.0,4.0,4.0
+SELY,Sepia lycidas,JP,T,New,KG,0.0,960.0,960.0
+TSTT,Trochus stellatus,ID,T,New,NO,0.0,10.0,10.0
+VND?,Vindula sp.,MY,T,New,NO,0.0,275.0,275.0
+AAER,Alces americanus,US,T,New,NO,0.0,5798.0,5798.0
+AAPP,Acropora appressa,ID,T,New,NO,0.0,4.0,4.0
+AATQ,Anadara antiquata,CN,T,New,NO,0.0,46536.0,46536.0
+ABUN,Ascia buniae,PE,T,New,NO,0.0,11.0,11.0
+ACMC,Acropora microclados,MH,T,New,NO,0.0,100.0,100.0
+ACPA,Acropora palifera,ID,T,New,NO,0.0,4.0,4.0
+ACRA,Acropora aspera,AU,T,New,NO,0.0,21.0,21.0
+ACTE,Acropora tenuis,FJ,T,New,NO,0.0,20.0,20.0
+AGHA,Agkistrodon halys,CN,T,New,NO,0.0,14.0,14.0
+ALLM,Alligator mississippiensis,GB,T,New,NO,0.0,2.0,2.0
+ANCY,Anser cygnoides,US,T,New,NO,0.0,3696.0,3696.0
+APY?,Aplysia sp.,PH,T,New,NO,0.0,14.0,14.0
+ARAG,Arapaima gigas,BR,T,New,NO,0.0,25.0,25.0
+AROS,Agapornis roseicollis,CA,P,New,NO,0.0,2.0,2.0
+AVPR,Avicularia purpurea,DE,T,New,NO,0.0,77.0,77.0
+AXN?,Axinyssa sp.,PH,T,New,NO,0.0,49000.0,49000.0
+BTI?,Botia sp.,TH,T,New,NO,0.0,90.0,90.0
+BURN,Bufonaria rana,IN,T,New,NO,0.0,2344.0,2344.0
+BUTT,Unknown Unknown,KE,S,New,NO,0.0,10.0,10.0
+BUTT,Unknown Unknown,XX,P,New,NO,0.0,3.0,3.0
+CAJA,Callithrix jacchus,DE,M,New,NO,0.0,223.0,223.0
+CARI,Rangifer tarandus,GB,P,New,NO,0.0,2.0,2.0
+CAVP,Cavia porcellus,PE,T,New,NO,0.0,1000.0,1000.0
+CCA?,Cancellaria sp.,CN,T,New,NO,0.0,448.0,448.0
+CEED,Cerastoderma edule,JP,T,New,KG,0.0,,
+CEUN,Rusa unicolor,NZ,H,New,NO,0.0,2.0,2.0
+CGRI,Cricetulus griseus,CH,S,New,ML,0.0,604.0,604.0
+CGRI,Cricetulus griseus,DE,M,New,ML,0.0,,
+CGRI,Cricetulus griseus,DE,M,New,NO,0.0,46.0,46.0
+CGRI,Cricetulus griseus,JP,M,New,ML,0.0,190.0,190.0
+CHAG,Chamaeleo gracilis,TZ,T,New,NO,0.0,39.0,39.0
+CHEL,Cheloniidae sp.,XX,T,New,NO,0.0,3.0,3.0
+CHHN,Chamberlainia hainesiana,TH,T,New,NO,0.0,8.0,8.0
+CLEU,Carcharhinus leucas,IN,T,New,NO,0.0,19640.0,19640.0
+CMAD,Cassis madagascariensis,IT,T,New,NO,0.0,3.0,3.0
+CMNN,Caligo memnon,CR,T,New,NO,0.0,309.0,309.0
+CMON,Cypraea moneta,MH,T,New,NO,0.0,169.0,169.0
+COYO,Canis latrans,XX,T,New,NO,0.0,5.0,5.0
+CRV?,Cervus sp.,NZ,T,New,KG,0.0,1286.0,1286.0
+CRV?,Cervus sp.,NZ,T,New,NO,0.0,1.0,1.0
+CRV?,Cervus sp.,US,T,New,M2,0.0,130.0,130.0
+CRV?,Cervus sp.,US,T,New,NO,0.0,432.0,432.0
+CSTG,Carnegiella strigata,CO,T,New,NO,0.0,500.0,500.0
+CYOR,Cynops orientalis,SG,T,New,NO,0.0,505.0,505.0
+DAGE,Danaus genutia,CN,T,New,NO,0.0,520.0,520.0
+DERD,Deroplatys desiccata,MY,T,New,NO,0.0,14.0,14.0
+DICW,Dicranocephalus wallichi,CN,T,New,NO,0.0,289.0,289.0
+DPH?,Daphnia sp.,CN,T,New,NO,0.0,101.0,101.0
+DRME,Drosophila melanogaster,FR,S,New,NO,0.0,4.0,4.0
+DRNO,Dromaius novaehollandiae,AU,T,New,LT,0.0,13.0,13.0
+DRNO,Dromaius novaehollandiae,AU,T,New,NO,0.0,1.0,1.0
+ECPR,Echinarachnius parma,PH,T,New,NO,0.0,8600.0,8600.0
+ELRA,Elaphe radiata,KR,T,New,NO,0.0,2.0,2.0
+EPL?,Euploea sp.,MY,T,New,NO,0.0,8.0,8.0
+EPTB,Eptatretus burgeri,MX,T,New,NO,0.0,30.0,30.0
+EQCA,Equus caballus,PL,T,New,NO,0.0,9.0,9.0
+FIFI,Betta sp.,ID,T,New,NO,0.0,425.0,425.0
+FIS*,Fissurella sp.,MX,T,New,KG,0.0,6.0,6.0
+GAFA,Galaxea fascicularis,AU,T,New,NO,0.0,36.0,36.0
+GDK?,Panopea sp.,CA,T,New,NO,0.0,530000.0,530000.0
+GRSA,Graphium sarpedon,CN,T,New,NO,0.0,190.0,190.0
+GRTE,Anas crecca,US,T,New,NO,0.0,180.0,180.0
+GRUB,Graphosoma rubrolineatum,CN,T,New,NO,0.0,1217.0,1217.0
+HARG,Hyperolius argus,TZ,T,New,NO,0.0,250.0,250.0
+HARO,Halocynthia roretzi,JP,T,New,KG,0.0,,
+HARO,Halocynthia roretzi,JP,T,New,NO,0.0,3.0,3.0
+HBOL,Hypolimnas bolina,PH,E,New,NO,0.0,20.0,20.0
+HCRR,Haliotis corrugata,MX,T,New,KG,0.0,6.0,6.0
+HEC?,Heliacus sp.,PH,T,New,NO,0.0,4966.0,4966.0
+HEER,Heliconius erato,SV,T,New,NO,0.0,80.0,80.0
+HELD,Heliconius doris,EC,T,New,NO,0.0,216.0,216.0
+HETS,Heterometrus spiniferus,CN,T,New,NO,0.0,1240.0,1240.0
+HIGE,Himantura gerrardi,TH,T,New,NO,0.0,73.0,73.0
+HMEX,Holothuria mexicana,BZ,T,New,KG,0.0,2350.0,2350.0
+HOO?,Holothuria sp.,FJ,T,New,KG,0.0,2720.0,2720.0
+HOPH,Hippopus hippopus,PW,T,New,NO,0.0,75.0,75.0
+HYLP,Hyla punctata,SR,T,New,NO,0.0,21.0,21.0
+ILIL,Illex illecebrosus,KR,T,New,KG,0.0,273.0,273.0
+IXPY,Ixias pyrene,CN,T,New,NO,0.0,430.0,430.0
+KISC,Kinosternon scorpioides,SV,T,New,NO,0.0,1750.0,1750.0
+KOPU,Konosirus punctatus,KR,T,New,KG,0.0,32.0,32.0
+LAAL,Phoebastria immutabilis,ZZ,S,New,NO,0.0,5.0,5.0
+LAPC,Lapemis curtus,TH,T,New,NO,0.0,17.0,17.0
+LODU,Loligo duvauceli,IN,T,New,KG,0.0,27147.0,27147.0
+LPH*,Lophiotoma sp.,IN,T,New,NO,0.0,1452.0,1452.0
+MATF,Tropical fish (marine sp.),BR,T,New,NO,0.0,202.0,202.0
+MBID,Melampus bidentatus,CN,T,New,NO,0.0,2552.0,2552.0
+MECA,Mellivora capensis,ZA,H,New,NO,0.0,2.0,2.0
+MFAS,Macaca fascicularis,CN,S,New,ML,0.0,2.0,2.0
+MFAS,Macaca fascicularis,CN,S,New,NO,0.0,100.0,100.0
+MFAS,Macaca fascicularis,DE,T,New,NO,0.0,34.0,34.0
+MFAS,Macaca fascicularis,KH,M,New,ML,0.0,139.0,139.0
+MFAS,Macaca fascicularis,VN,S,New,ML,0.0,6.0,6.0
+MODI,Montipora digitata,ID,T,New,NO,0.0,5.0,5.0
+MONF,Montipora foliosa,ID,T,New,NO,0.0,8.0,8.0
+MPEL,Morpho peleides,SV,T,New,NO,0.0,435.0,435.0
+MUL?,Mustela sp.,CN,T,New,NO,0.0,4.0,4.0
+NONA,Non-CITES entry sp.,AU,S,New,NO,0.0,5.0,5.0
+NONA,Non-CITES entry sp.,ID,T,New,NO,0.0,153.0,153.0
+NONA,Non-CITES entry sp.,TH,P,New,GM,0.0,90.0,90.0
+NONA,Non-CITES entry sp.,TH,P,New,KG,0.0,,
+NONC,Non-CITES entry sp.,CW,S,New,NO,0.0,16.0,16.0
+NONF,Non-CITES entry sp.,TZ,S,New,NO,0.0,2.0,2.0
+NONI,Non-CITES entry sp.,MM,S,New,NO,0.0,6.0,6.0
+NONI,Non-CITES entry sp.,NC,S,New,NO,0.0,15.0,15.0
+NONI,Non-CITES entry sp.,ZA,T,New,NO,0.0,17.0,17.0
+NONL,Non-CITES entry sp.,DO,T,New,NO,0.0,2124.0,2124.0
+NONL,Non-CITES entry sp.,TW,T,New,NO,0.0,4980.0,4980.0
+NONR,Non-CITES entry sp.,AU,S,New,NO,0.0,71.0,71.0
+NONS,Non-CITES entry sp.,KE,S,New,NO,0.0,1000.0,1000.0
+NONV,Non-CITES entry sp.,LK,T,New,NO,0.0,449.0,449.0
+NONV,Non-CITES entry sp.,XX,T,New,NO,0.0,85.0,85.0
+NRT?,Nerita sp.,IN,T,New,NO,0.0,3504.0,3504.0
+OCMI,Octopus minor,KR,T,New,NO,0.0,170.0,170.0
+OCT?,Octopus sp.,PH,T,New,KG,0.0,22589.0,22589.0
+ORIB,Ourebia ourebi,ZW,H,New,NO,0.0,2.0,2.0
+OSP*,Opsiphanes sp.,CR,T,New,NO,0.0,40.0,40.0
+OVMO,Ovibos moschatus,IS,H,New,NO,0.0,2.0,2.0
+PAB?,Pachliopta sp.,MY,T,New,NO,0.0,45.0,45.0
+PACR,Pavo cristatus,NL,T,New,NO,0.0,6.0,6.0
+PAOL,Paralichthys olivaceus,JP,T,New,NO,0.0,160.0,160.0
+PAPN,Papilio nireus,KE,E,New,NO,0.0,20.0,20.0
+PEVI,Perna viridis,IN,T,New,GM,0.0,121968.0,121968.0
+PEVI,Perna viridis,IN,T,New,NO,0.0,10.0,10.0
+PFUC,Pinctada fucata,IN,T,New,NO,0.0,3564.0,3564.0
+PINM,Pinctada margaritifera,HT,T,New,NO,0.0,935.0,935.0
+PINM,Pinctada margaritifera,IT,T,New,NO,0.0,622.0,622.0
+PMEM,Papilio memnon,MY,E,New,NO,0.0,20.0,20.0
+PMEM,Papilio memnon,MY,T,New,NO,0.0,52.0,52.0
+PNE?,Palamnaeus sp.,XX,P,New,NO,0.0,2.0,2.0
+PNOB,Pinna nobilis,ID,T,New,NO,0.0,13.0,13.0
+POT?,Potamotrygon sp.,PE,T,New,NO,0.0,10.0,10.0
+PPRD,Panthera pardus,XX,T,New,NO,0.0,8.0,8.0
+PPTS,Pimelodus pictus,CO,T,New,NO,0.0,200.0,200.0
+PSCF,Paraphysa scrofa,CL,T,New,NO,0.0,210.0,210.0
+PTMR,Pteria margaritifera,TH,T,New,NO,0.0,24.0,24.0
+PYAM,Morelia amethistina,ID,T,New,NO,0.0,15.0,15.0
+PYRV,Pyrene versicolor,CN,T,New,NO,0.0,11761.0,11761.0
+RDA?,Rhodactis sp.,ID,T,New,NO,0.0,23.0,23.0
+RFOX,Vulpes vulpes,PL,P,New,NO,0.0,2.0,2.0
+RHI?,Rhinoclavis sp.,ID,T,New,NO,0.0,2.0,2.0
+SAFE,Sagra femorata,CN,T,New,NO,0.0,1320.0,1320.0
+SC00,Scleractinia sp.,TW,T,New,NO,0.0,300.0,300.0
+SCMM,Scorpaenichthys marmoratus,MX,T,New,NO,0.0,42.0,42.0
+SDY?,Spondylus sp.,MX,T,New,KG,0.0,100.0,100.0
+SDY?,Spondylus sp.,MX,T,New,NO,0.0,5835.0,5835.0
+SEAC,Sepia aculeata,IN,T,New,KG,0.0,4491.0,4491.0
+SEAC,Sepia aculeata,IN,T,New,NO,0.0,43056.0,43056.0
+SEHY,Seriatopora hystrix,AU,T,New,NO,0.0,7.0,7.0
+SEPH,Sepia pharaonis,JP,T,New,KG,0.0,184.0,184.0
+SIH?,Stichopus sp.,ES,T,New,KG,0.0,30283.0,30283.0
+SLEN,Strombus lentiginosus,CN,T,New,NO,0.0,11248.0,11248.0
+STCA,Struthio camelus,US,P,New,NO,0.0,3.0,3.0
+STGI,Strombus gigas,TC,P,New,NO,0.0,6.0,6.0
+STGI,Strombus gigas,XX,P,New,NO,0.0,3.0,3.0
+STUR,Trachemys scripta,CN,T,New,NO,0.0,265.0,265.0
+TAAN,Tarentola annularis,EG,T,New,NO,0.0,290.0,290.0
+TALY,Taeniura lymma,PH,T,New,NO,0.0,3.0,3.0
+TCNS,Tectus conus,IN,T,New,NO,0.0,25.0,25.0
+TEMX,Tectus maximus,CN,T,New,NO,0.0,59925.0,59925.0
+TEMX,Tectus maximus,ID,T,New,NO,0.0,7.0,7.0
+TIR?,Tirumala sp.,MY,T,New,NO,0.0,96.0,96.0
+TMAX,Tridacna maxima,AU,T,New,NO,0.0,2900.0,2900.0
+TRAP,Tracheloptychus petersi,MG,T,New,NO,0.0,142.0,142.0
+TRLN,Triops longicaudatus,US,T,New,NO,0.0,2004.0,2004.0
+VIPR,Daboia russelii,TH,T,New,NO,0.0,8.0,8.0
+VOL?,Voluta sp.,PH,T,New,NO,0.0,51.0,51.0
+VVCU,Vicugna vicugna,BO,T,New,NO,0.0,4.0,4.0
+WATE,Kobus ellipsiprymnus,MZ,H,New,NO,0.0,2.0,2.0
+AAER,Alces americanus,XX,Q,New,NO,0.0,2.0,2.0
+AAI?,Angaria sp.,CN,T,New,NO,0.0,207.0,207.0
+AAMK,Acanthastrea amakusensis,AU,T,New,NO,0.0,7.0,7.0
+AAMU,Asterias amurensis,VN,T,New,NO,0.0,336.0,336.0
+AARA,Ara ararauna,GY,T,New,ML,0.0,2.0,2.0
+AATT,Alcedo atthis,ID,T,New,NO,0.0,50.0,50.0
+ABOG,Anthus bogotensis,EC,S,New,NO,0.0,1.0,1.0
+ABUF,Syncerus caffer,IN,T,New,NO,0.0,52.0,52.0
+AC??,Acipenseriformes sp.,PL,T,New,NO,0.0,64.0,64.0
+ACA*,Acanella sp.,CN,T,New,KG,0.0,61.0,61.0
+ACAE,Acanthastrea echinata,AU,T,New,NO,0.0,6.0,6.0
+ACF?,Peckoltia sp.,BR,S,New,NO,0.0,1.0,1.0
+ACFO,Acropora formosa,TO,T,New,NO,0.0,9.0,9.0
+ACHL,Ara chloropterus,US,P,New,NO,0.0,1.0,1.0
+ACI?,Acipenser sp.,XX,P,New,ML,0.0,150.0,150.0
+ACIG,Acipenser gueldenstaedtii,IT,T,New,KG,0.0,2024.0,2024.0
+ACIP,Acipenser persicus,IT,T,New,GM,0.0,1622.0,1622.0
+ACM?,Acomys sp.,KE,S,New,NO,0.0,6.0,6.0
+ACMC,Acropora microclados,ID,T,New,NO,0.0,5.0,5.0
+ACMO,Acropora monticulosa,ID,T,New,NO,0.0,2.0,2.0
+ACNL,Acropora nobilis,ID,E,New,NO,0.0,2.0,2.0
+ACNL,Acropora nobilis,SB,T,New,NO,0.0,122.0,122.0
+ACP*,Apostichopus sp.,JP,T,New,KG,0.0,,
+ACPD,Acanthodactylus pardalis,EG,T,New,NO,0.0,340.0,340.0
+ACRE,Acropora echinata,FM,T,New,NO,0.0,50.0,50.0
+ACRF,Acropora florida,FJ,T,New,NO,0.0,1.0,1.0
+ACRJ,Acrochordus javanicus,CN,T,New,NO,0.0,1.0,1.0
+ACRJ,Acrochordus javanicus,JP,T,New,NO,0.0,32.0,32.0
+ACRJ,Acrochordus javanicus,TH,T,New,NO,0.0,6.0,6.0
+ACRO,Acropora sp.,IT,P,New,NO,0.0,3.0,3.0
+ACRO,Acropora sp.,XX,P,New,NO,0.0,1.0,1.0
+ACRS,Acropora subulata,ID,T,New,NO,0.0,2.0,2.0
+ACSQ,Acropora millepora,TO,T,New,NO,0.0,103.0,103.0
+ACSY,Acropora nana,FJ,T,New,NO,0.0,1.0,1.0
+ACVC,Acropora cervicornis,BZ,S,New,NO,0.0,72.0,72.0
+ACWO,Melanerpes formicivorus,XX,Q,New,NO,0.0,600.0,600.0
+ACYG,Acanthocercus cyanogaster,ET,S,New,NO,0.0,8.0,8.0
+ADAD,Amandava amandava,SG,T,New,NO,0.0,600.0,600.0
+ADP?,Adelpha sp.,EC,S,New,NO,0.0,30.0,30.0
+AEA?,Anaea sp.,PE,T,New,NO,0.0,10.0,10.0
+AEAE,Aedes aegypti,MX,S,New,NO,0.0,87.0,87.0
+AEMP,Aepyceros melampus,ZA,H,New,NO,0.0,1.0,1.0
+AFEI,Acanthoscurria ferina,PE,T,New,NO,0.0,10.0,10.0
+AFIS,Agapornis fischeri,KE,S,New,NO,0.0,2.0,2.0
+AFO?,Afroedura sp.,XX,S,New,NO,0.0,13.0,13.0
+AGG?,Acanthogorgia sp.,ID,T,New,NO,0.0,10.0,10.0
+AGM?,Apistogramma sp.,GY,S,New,NO,0.0,1.0,1.0
+AGN?,Apogon sp.,PF,S,New,NO,0.0,2.0,2.0
+AGRA,Acropora grandis,FJ,T,New,NO,0.0,2.0,2.0
+AHP?,Amphiprion sp.,VN,T,New,NO,0.0,244.0,244.0
+AHY?,Aphyosemion sp.,XX,T,New,NO,0.0,4.0,4.0
+AHYA,Anodorhynchus hyacinthinus,XX,P,New,NO,0.0,2.0,2.0
+AIN?,Asterina sp.,XX,T,New,NO,0.0,120.0,120.0
+AINS,Acropora insignis,FM,T,New,NO,0.0,50.0,50.0
+AIS?,Asterias sp.,CN,P,New,NO,0.0,7.0,7.0
+AIS?,Asterias sp.,JP,Z,New,NO,0.0,20.0,20.0
+ALD?,Alcedo sp.,KE,S,New,NO,0.0,2.0,2.0
+ALLM,Alligator mississippiensis,AU,T,New,NO,0.0,3.0,3.0
+ALLM,Alligator mississippiensis,FR,T,New,NO,0.0,1.0,1.0
+ALLM,Alligator mississippiensis,HK,T,New,NO,0.0,1.0,1.0
+ALLM,Alligator mississippiensis,IT,T,New,NO,0.0,3.0,3.0
+ALO*,Aloeides sp.,ZA,S,New,NO,0.0,2.0,2.0
+ALON,Acropora longicyathus,ID,T,New,NO,0.0,2.0,2.0
+ALUM,Ascaris lumbricoides,CN,T,New,NO,0.0,100.0,100.0
+ALV?,Alveopora sp.,ID,E,New,NO,0.0,5.0,5.0
+ALV?,Alveopora sp.,SB,T,New,NO,0.0,4.0,4.0
+AMAA,Amandava sp.,SN,T,New,NO,0.0,300.0,300.0
+AMLE,Ammotragus lervia,ZA,H,New,NO,0.0,1.0,1.0
+AMM?,Ammoperdix sp.,AF,S,New,NO,0.0,3.0,3.0
+AMN?,Arremon sp.,PE,S,New,NO,0.0,11.0,11.0
+AMOR,Amazona oratrix,US,P,New,NO,0.0,1.0,1.0
+AMUP,Amusium pleuronectes,PH,T,New,NO,0.0,1.0,1.0
+ANA?,Anas sp.,CN,T,New,NO,0.0,6.0,6.0
+ANAV,Anas versicolor,AR,H,New,NO,0.0,2.0,2.0
+AND?,Anadara sp.,CN,P,New,NO,0.0,90.0,90.0
+AND?,Anadara sp.,MX,T,New,NO,0.0,121.0,121.0
+ANE*,Aneides sp.,US,S,New,NO,0.0,1.0,1.0
+ANER,Anas erythrorhyncha,ZA,H,New,NO,0.0,1.0,1.0
+ANFA,Anartia fatima,CR,T,New,NO,0.0,15.0,15.0
+ANG?,Anguilla sp.,XX,T,New,NO,0.0,7.0,7.0
+ANL?,Anolis sp.,BR,S,New,NO,0.0,22.0,22.0
+ANL?,Anolis sp.,HT,S,New,NO,0.0,1.0,1.0
+ANL?,Anolis sp.,MX,S,New,NO,0.0,8.0,8.0
+ANLS,Acropora natalensis,ID,T,New,NO,0.0,4.0,4.0
+ANOS,Anolis sagrei,US,T,New,NO,0.0,100.0,100.0
+ANSA,Anser anser,PL,T,New,NO,0.0,2.0,2.0
+ANSA,Anser anser,RO,T,New,NO,0.0,1.0,1.0
+ANZ?,Anomalocardia sp.,CN,T,New,NO,0.0,1980.0,1980.0
+ANZ?,Anomalocardia sp.,PH,T,New,NO,0.0,1.0,1.0
+AOH?,Arothron sp.,ID,T,New,NO,0.0,2.0,2.0
+AOP?,Anoplophora sp.,CN,T,New,NO,0.0,50.0,50.0
+APB?,Appias sp.,ID,S,New,NO,0.0,2.0,2.0
+APB?,Appias sp.,ID,T,New,NO,0.0,12.0,12.0
+APB?,Appias sp.,XX,P,New,NO,0.0,1.0,1.0
+APJA,Apostichopus japonicus,JP,T,New,KG,0.0,1.0,1.0
+APLY,Astropecten polyacanthus,FJ,T,New,NO,0.0,300.0,300.0
+APO?,Apodemus sp.,JP,S,New,NO,0.0,4.0,4.0
+APRX,Acropora proximalis,ID,T,New,NO,0.0,2.0,2.0
+AQD?,Aequidens sp.,ID,T,New,NO,0.0,12.0,12.0
+AQD?,Aequidens sp.,PE,T,New,NO,0.0,1.0,1.0
+ARA*,Araneus sp.,CN,T,New,NO,0.0,3187.0,3187.0
+ARAD,Arthroleptis adelphus,CM,S,New,NO,0.0,2.0,2.0
+ARB*,Arbacia sp.,CL,T,New,KG,0.0,18.0,18.0
+ARCD,Anolis richardi,GD,Z,New,NO,0.0,12.0,12.0
+ARDE,Archaeoprepona demophon,SV,T,New,NO,0.0,20.0,20.0
+ARE?,Aurelia sp.,HK,T,New,KG,0.0,9066.0,9066.0
+ARET,Acropora retusa,ID,T,New,NO,0.0,1.0,1.0
+ARG*,Argynnis sp.,IN,T,New,NO,0.0,13.0,13.0
+ARIR,Argopecten irradians,SE,T,New,NO,0.0,1600.0,1600.0
+ARK?,Arca sp.,CN,T,New,NO,0.0,12096.0,12096.0
+AROS,Agapornis roseicollis,US,P,New,NO,0.0,1.0,1.0
+ARSA,Artemia salina,US,T,New,NO,0.0,3000.0,3000.0
+ARSR,Acropora rosaria,FM,T,New,NO,0.0,50.0,50.0
+ARSY,Arthroleptis sylvaticus,GA,S,New,NO,0.0,7.0,7.0
+ASEC,Acropora secale,FM,T,New,NO,0.0,50.0,50.0
+ASI*,Ascia sp.,PE,T,New,NO,0.0,4.0,4.0
+ASLM,Salmo salar,IS,T,New,KG,0.0,360.0,360.0
+ASP?,Astreopora sp.,TO,T,New,NO,0.0,4.0,4.0
+ASPI,Acanthochelys spixii,FR,T,New,NO,0.0,3.0,3.0
+ASQU,Acropora squarrosa,ID,T,New,NO,0.0,1.0,1.0
+ASUN,Astraea undosa,MX,T,New,KG,0.0,20000.0,20000.0
+ATB?,Artibeus sp.,BR,S,New,NO,0.0,3.0,3.0
+ATE?,Atelopus sp.,BO,S,New,NO,0.0,7.0,7.0
+ATE?,Atelopus sp.,SR,T,New,NO,0.0,30.0,30.0
+ATM?,Artamus sp.,FJ,S,New,NO,0.0,1.0,1.0
+ATNI,Atheris nitschei,TZ,T,New,NO,0.0,9.0,9.0
+ATPC,Atrina pectinata,PH,T,New,NO,0.0,4.0,4.0
+ATR*,Atractoscion sp.,XX,T,New,NO,0.0,1.0,1.0
+ATR?,Atrina sp.,ID,T,New,NO,0.0,1.0,1.0
+ATR?,Atrina sp.,MR,S,New,NO,0.0,1.0,1.0
+ATRA,Acipenser transmontanus,CA,T,New,KG,0.0,5.0,5.0
+ATRB,Acropora hyacinthus,FJ,T,New,NO,0.0,31.0,31.0
+ATRB,Acropora hyacinthus,SB,T,New,NO,0.0,189.0,189.0
+ATRT,Acridotheres tristis,AF,S,New,NO,0.0,1.0,1.0
+ATT?,Architectonica sp.,US,T,New,NO,0.0,10.0,10.0
+ATVE,Atrina vexillum,KR,T,New,NO,0.0,3312.0,3312.0
+AUO?,Aulonocara sp.,TZ,T,New,NO,0.0,15.0,15.0
+AUR?,Aulacorhynchus sp.,CR,T,New,NO,0.0,2.0,2.0
+AVI?,Avicularia sp.,BR,S,New,NO,0.0,10.0,10.0
+AVUR,Avicularia urticans,US,T,New,NO,0.0,2.0,2.0
+AXPO,Axis porcinus,GB,H,New,NO,0.0,1.0,1.0
+AZFE,Azemiops feae,HK,T,New,NO,0.0,5.0,5.0
+AZTB,Amazonetta brasiliensis,AR,H,New,NO,0.0,3.0,3.0
+BABE,Battus beluz,SV,T,New,NO,0.0,40.0,40.0
+BACN,Balistoides conspicillum,PH,S,New,NO,0.0,1.0,1.0
+BAI?,Basileuterus sp.,BO,S,New,NO,0.0,1.0,1.0
+BAI?,Basileuterus sp.,PE,S,New,NO,0.0,4.0,4.0
+BAMC,Balionycteris maculata,MY,S,New,NO,0.0,4.0,4.0
+BAOW,Tyto alba,MX,P,New,NO,0.0,13.0,13.0
+BASS,Bassariscus astutus,US,T,New,NO,0.0,45.0,45.0
+BAY?,Baryancistrus sp.,BR,T,New,NO,0.0,28.0,28.0
+BAZO,Batillaria zonalis,CN,T,New,NO,0.0,11452.0,11452.0
+BBI?,Cracticus sp.,PG,S,New,NO,0.0,4.0,4.0
+BBU?,Barbus sp.,CD,T,New,NO,0.0,600.0,600.0
+BDC?,Bandicota sp.,BD,S,New,NO,0.0,165.0,165.0
+BDOW,Strix varia,US,E,New,NO,0.0,1.0,1.0
+BEF?,Theloderma sp.,MM,S,New,NO,0.0,1.0,1.0
+BER*,Berghia sp.,PH,S,New,NO,0.0,6.0,6.0
+BFOX,Vulpes lagopus,DE,P,New,NO,0.0,1.0,1.0
+BFOX,Vulpes lagopus,FI,S,New,NO,0.0,10.0,10.0
+BIAR,Bitis arietans,ZA,H,New,NO,0.0,1.0,1.0
+BIBA,Bison bison,CA,H,New,NO,0.0,4.0,4.0
+BICA,Bitis caudalis,ZA,T,New,NO,0.0,4.0,4.0
+BILA,Birgus latro,JP,T,New,NO,0.0,3.0,3.0
+BJAP,Babylonia japonica,JP,T,New,KG,0.0,2.0,2.0
+BLA?,Blastomussa sp.,AU,T,New,NO,0.0,16.0,16.0
+BLBE,Ursus americanus,CA,G,New,KG,0.0,,
+BLES,Damaliscus pygargus,BW,H,New,NO,0.0,2.0,2.0
+BMAR,Bufo marinus,ID,T,New,NO,0.0,5.0,5.0
+BMAR,Bufo marinus,PH,T,New,NO,0.0,172.0,172.0
+BMAR,Bufo marinus,PW,S,New,NO,0.0,22.0,22.0
+BMAR,Bufo marinus,SR,T,New,NO,0.0,29.0,29.0
+BOAB,Boophis albipunctatus,MG,T,New,NO,0.0,25.0,25.0
+BOAU,Bothriechis aurifer,CR,T,New,NO,0.0,6.0,6.0
+BOEL,Boophis elenae,MG,T,New,NO,0.0,7.0,7.0
+BOJH,Bos javanicus,AU,H,New,NO,0.0,1.0,1.0
+BOMO,Bombyx mori,CN,T,New,NO,0.0,100.0,100.0
+BOOL,Boophis luteus,MG,T,New,NO,0.0,91.0,91.0
+BOOR,Bombina orientalis,GB,P,New,NO,0.0,1.0,1.0
+BOS?,Bos sp.,NZ,T,New,NO,0.0,1.0,1.0
+BOT?,Bothrops sp.,EC,S,New,NO,0.0,3.0,3.0
+BOT?,Bothrops sp.,XX,S,New,NO,0.0,2.0,2.0
+BOTC,Bothriurus coriaceus,CL,T,New,NO,0.0,25.0,25.0
+BOTS,Botaurus stellaris,XX,Q,New,NO,0.0,1.0,1.0
+BPIG,Potamochoerus porcus,MZ,H,New,NO,0.0,1.0,1.0
+BRFR,Brachyistius frenatus,CA,T,New,NO,0.0,2.0,2.0
+BRI*,Briareum sp.,ID,T,New,NO,0.0,10.0,10.0
+BRMO,Breviceps mossambiscus,MZ,S,New,NO,0.0,2.0,2.0
+BRSU,Brookesia superciliaris,MG,T,New,NO,0.0,9.0,9.0
+BTAU,Bos taurus,ID,T,New,NO,0.0,12.0,12.0
+BTAU,Bos taurus,IS,S,New,NO,0.0,1500.0,1500.0
+BTAU,Bos taurus,XX,P,New,NO,0.0,8.0,8.0
+BTAU,Bos taurus,XX,S,New,NO,0.0,2.0,2.0
+BTAV,Kinyongia tavetana,TZ,T,New,NO,0.0,30.0,30.0
+BTWE,Platysteira cyanea,GH,H,New,NO,0.0,1.0,1.0
+BUBB,Bubalus bubalis,NP,T,New,NO,0.0,1498.0,1498.0
+BUBB,Bubalus bubalis,PK,T,New,NO,0.0,46.0,46.0
+BUC*,Buccinum sp.,RU,T,New,KG,0.0,150.0,150.0
+BUER,Buphagus erythrorhynchus,ZA,S,New,NO,0.0,2.0,2.0
+BUFF,Bucephala albeola,MX,H,New,NO,0.0,1.0,1.0
+BUFR,Bufo regularis,SR,T,New,NO,0.0,12.0,12.0
+BUFR,Bufo regularis,TG,T,New,NO,0.0,150.0,150.0
+BUOC,Buthus occitanus,EG,T,New,NO,0.0,100.0,100.0
+BUPU,Bufo punctatus,MX,S,New,NO,0.0,6.0,6.0
+BUR?,Bursa sp.,IN,T,New,NO,0.0,1320.0,1320.0
+BUS?,Buthus sp.,CN,T,New,KG,0.0,48.0,48.0
+BUSB,Tragelaphus scriptus,CF,H,New,NO,0.0,1.0,1.0
+BUTT,Unknown Unknown,BR,T,New,NO,0.0,24.0,24.0
+BUTT,Unknown Unknown,EC,S,New,NO,0.0,1.0,1.0
+BUTT,Unknown Unknown,GB,T,New,NO,0.0,1.0,1.0
+BUTT,Unknown Unknown,PG,S,New,NO,0.0,1224.0,1224.0
+BUTT,Unknown Unknown,PG,T,New,NO,0.0,1.0,1.0
+BUTT,Unknown Unknown,PH,S,New,NO,0.0,2.0,2.0
+BUTT,Unknown Unknown,PY,P,New,NO,0.0,4.0,4.0
+BUTT,Unknown Unknown,SL,S,New,NO,0.0,1.0,1.0
+BUTT,Unknown Unknown,US,S,New,NO,0.0,8.0,8.0
+BUTT,Unknown Unknown,VS,P,New,NO,0.0,26.0,26.0
+BVEX,Bractechlamys vexillum,CN,T,New,NO,0.0,2484.0,2484.0
+BWTE,Anas discors,MX,T,New,NO,0.0,1.0,1.0
+CAAL,Ardea alba,MX,S,New,NO,0.0,20.0,20.0
+CABO,Batagur borneoensis,CA,S,New,NO,0.0,2.0,2.0
+CACF,Caiman crocodilus,BO,T,New,NO,0.0,7.0,7.0
+CACF,Caiman crocodilus,MX,T,New,NO,0.0,42.0,42.0
+CACL,Callipepla californica,XX,Q,New,NO,0.0,5.0,5.0
+CACY,Caiman yacare,CO,T,New,NO,0.0,66.0,66.0
+CACY,Caiman yacare,VE,T,New,NO,0.0,6.0,6.0
+CAET,Chlorocebus aethiops,US,T,New,ML,0.0,1.0,1.0
+CAET,Chlorocebus aethiops,ZW,H,New,NO,0.0,2.0,2.0
+CAFE,Camelus bactrianus,CN,T,New,NO,0.0,209.0,209.0
+CAGA,Callipepla gambelii,MX,H,New,NO,0.0,4.0,4.0
+CAGO,Branta canadensis,XX,T,New,NO,0.0,120.0,120.0
+CAIN,Carettochelys insculpta,TW,T,New,NO,0.0,1.0,1.0
+CAJA,Callithrix jacchus,GB,M,New,NO,0.0,39.0,39.0
+CAN?,Candoia sp.,PG,S,New,NO,0.0,3.0,3.0
+CAPC,Capreolus capreolus,CZ,T,New,NO,0.0,300.0,300.0
+CAPC,Capreolus capreolus,DE,P,New,NO,0.0,2.0,2.0
+CAPC,Capreolus capreolus,PL,H,New,NO,0.0,1.0,1.0
+CAPC,Capreolus capreolus,SE,H,New,NO,0.0,1.0,1.0
+CAPC,Capreolus capreolus,XX,T,New,NO,0.0,33.0,33.0
+CARI,Rangifer tarandus,CA,T,New,NO,0.0,111.0,111.0
+CARI,Rangifer tarandus,IS,H,New,NO,0.0,1.0,1.0
+CASF,Castor fiber,XX,T,New,NO,0.0,2.0,2.0
+CASH,Placuna placenta,IN,T,New,NO,0.0,720.0,720.0
+CASH,Placuna placenta,PH,H,New,NO,0.0,4.0,4.0
+CASH,Placuna placenta,VN,T,New,NO,0.0,3007.0,3007.0
+CASR,Cassis rufa,IT,P,New,NO,0.0,1.0,1.0
+CASR,Cassis rufa,ZA,T,New,NO,0.0,12.0,12.0
+CASU,Capricornis sumatraensis,LA,P,New,NO,0.0,2.0,2.0
+CAU?,Caulastraea sp.,TO,T,New,NO,0.0,6.0,6.0
+CAVP,Cavia porcellus,KR,T,New,NO,0.0,6.0,6.0
+CAW?,Carlia sp.,PG,S,New,NO,0.0,11.0,11.0
+CBEC,Conraua beccarii,ET,S,New,NO,0.0,7.0,7.0
+CBET,Cyriocosmus bertae,PE,T,New,NO,0.0,6.0,6.0
+CCD?,Crocidura sp.,VN,S,New,NO,0.0,10.0,10.0
+CCH?,Carcharhinus sp.,IN,T,New,NO,0.0,99.0,99.0
+CCHO,Carduelis chloris,AU,T,New,NO,0.0,150.0,150.0
+CCHO,Carduelis chloris,GR,S,New,NO,0.0,10.0,10.0
+CCNA,Cypraea carneola,PH,T,New,NO,0.0,28243.0,28243.0
+CCPP,Cypraea caputserpentis,MH,T,New,NO,0.0,30.0,30.0
+CCRT,Caretta caretta,CN,S,New,NO,0.0,3.0,3.0
+CCV?,Cyclotus sp.,US,T,New,NO,0.0,36.0,36.0
+CDCD,Carduelis carduelis,GB,S,New,NO,0.0,1.0,1.0
+CDD*,Chondrodactylus sp.,ZA,S,New,NO,0.0,9.0,9.0
+CDOR,Callulops doriae,PG,S,New,NO,0.0,24.0,24.0
+CDS?,Corydoras sp.,TH,T,New,NO,0.0,125.0,125.0
+CDT?,Cardita sp.,ID,T,New,NO,0.0,600.0,600.0
+CDT?,Cardita sp.,PH,T,New,NO,0.0,1.0,1.0
+CDU?,Clinocardium sp.,CA,S,New,NO,0.0,4.0,4.0
+CDUI,Sylvicapra grimmia,BW,H,New,NO,0.0,1.0,1.0
+CEBI,Cethosia biblis,MY,T,New,NO,0.0,355.0,355.0
+CECN,Ceratophrys cornuta,SR,T,New,NO,0.0,11.0,11.0
+CECW,Ceratophrys cranwelli,JP,T,New,NO,0.0,85.0,85.0
+CEDA,Dama dama,ES,T,New,NO,0.0,11.0,11.0
+CEDA,Dama dama,GB,H,New,NO,0.0,1.0,1.0
+CEDA,Dama dama,GB,T,New,NO,0.0,345.0,345.0
+CEDA,Dama dama,HU,H,New,NO,0.0,1.0,1.0
+CEDA,Dama dama,XX,T,New,NO,0.0,1.0,1.0
+CEGS,Caenorhabditis elegans,JP,S,New,NO,0.0,6.0,6.0
+CENA,Cephalophus natalensis,MZ,H,New,NO,0.0,1.0,1.0
+CERR,Cerberus rhynchops,CN,T,New,NO,0.0,136.0,136.0
+CERT,Ceratogymna atrata,CM,T,New,NO,0.0,1.0,1.0
+CES*,Cespitularia sp.,AU,T,New,NO,0.0,14.0,14.0
+CESL,Collocalia esculenta,PG,S,New,NO,0.0,1.0,1.0
+CEUN,Rusa unicolor,NZ,T,New,NO,0.0,1.0,1.0
+CEX?,Cherax sp.,SG,T,New,NO,0.0,15.0,15.0
+CFAB,Consul fabius,SV,T,New,NO,0.0,45.0,45.0
+CGAR,Coracias garrulus,AF,S,New,NO,0.0,1.0,1.0
+CGP?,Cyriopagopus sp.,GB,T,New,NO,0.0,12.0,12.0
+CGRI,Cricetulus griseus,AR,S,New,NO,0.0,6.0,6.0
+CGRI,Cricetulus griseus,AU,S,New,ML,0.0,130.0,130.0
+CGRI,Cricetulus griseus,CH,M,New,NO,0.0,210.0,210.0
+CGRI,Cricetulus griseus,CH,T,New,ML,0.0,60.0,60.0
+CGRI,Cricetulus griseus,DE,T,New,ML,0.0,40.0,40.0
+CGRI,Cricetulus griseus,GB,T,New,NO,0.0,32.0,32.0
+CGRI,Cricetulus griseus,HU,M,New,KG,0.0,1.0,1.0
+CGRI,Cricetulus griseus,KR,M,New,ML,0.0,6.0,6.0
+CGRI,Cricetulus griseus,KR,S,New,ML,0.0,200.0,200.0
+CGRI,Cricetulus griseus,US,M,New,ML,0.0,50.0,50.0
+CGRI,Cricetulus griseus,US,T,New,ML,0.0,20.0,20.0
+CHAM,Chrysolophus amherstiae,CN,P,New,NO,0.0,40.0,40.0
+CHAM,Chrysolophus amherstiae,FR,T,New,NO,0.0,1.0,1.0
+CHAM,Chrysolophus amherstiae,US,T,New,NO,0.0,300.0,300.0
+CHBV,Chinchilla chinchilla,CN,T,New,NO,0.0,1.0,1.0
+CHCA,Furcifer campani,MG,T,New,NO,0.0,23.0,23.0
+CHDI,Chamaeleo dilepis,MZ,T,New,NO,0.0,20.0,20.0
+CHEL,Cheloniidae sp.,DO,P,New,NO,0.0,3.0,3.0
+CHEL,Cheloniidae sp.,GB,P,New,NO,0.0,1.0,1.0
+CHEL,Cheloniidae sp.,WS,T,New,NO,0.0,9.0,9.0
+CHEQ,Cherax quadricarinatus,SG,T,New,NO,0.0,75.0,75.0
+CHH?,Chinchilla sp.,CA,T,New,NO,0.0,1155.0,1155.0
+CHHN,Chamberlainia hainesiana,CN,T,New,NO,0.0,165.0,165.0
+CHIC,Chironius carinatus,MX,S,New,NO,0.0,1.0,1.0
+CHIN,Chinchilla lanigera,HK,T,New,NO,0.0,4.0,4.0
+CHIN,Chinchilla lanigera,KR,T,New,NO,0.0,1.0,1.0
+CHIR,Capra hircus,PH,T,New,KG,0.0,3.0,3.0
+CHMY,Chelonia mydas,MX,P,New,NO,0.0,2.0,2.0
+CHPI,Chrysolophus pictus,XX,T,New,NO,0.0,2000.0,2000.0
+CHPR,Charaxes protoclea,KE,E,New,NO,0.0,6.0,6.0
+CHRP,Chrysemys picta,US,P,New,NO,0.0,1.0,1.0
+CHSE,Chelydra serpentina,US,T,New,NO,0.0,1.0,1.0
+CHWE,Trioceros werneri,TZ,T,New,NO,0.0,10.0,10.0
+CIA?,Cichlasoma sp.,BZ,S,New,NO,0.0,54.0,54.0
+CIA?,Cichlasoma sp.,SG,T,New,NO,0.0,20.0,20.0
+CIDE,Cistanche deserticola,XX,P,New,NO,0.0,1.0,1.0
+CIN*,Cinnyris sp.,CM,S,New,NO,0.0,1.0,1.0
+CIO?,Calliostoma sp.,CA,T,New,NO,0.0,25.0,25.0
+CLAN,Chinchilla lanigera,CA,T,New,NO,0.0,200.0,200.0
+CLBE,Anoplophora chinensis,CN,T,New,NO,0.0,180.0,180.0
+CLEU,Carcharhinus leucas,TW,T,New,NO,0.0,2850.0,2850.0
+CLN*,Cliona sp.,JM,S,New,NO,0.0,1.0,1.0
+CLS*,Colisa sp.,SG,T,New,NO,0.0,180.0,180.0
+CLUM,Cyclopterus lumpus,ES,T,New,NO,0.0,90.0,90.0
+CLVR,Clavularia viridis,ID,T,New,NO,0.0,27.0,27.0
+CMAD,Cassis madagascariensis,BS,T,New,NO,0.0,10.0,10.0
+CMAJ,Cyclophiops major,CN,T,New,NO,0.0,12.0,12.0
+CMAX,Philantomba maxwellii,LR,H,New,NO,0.0,1.0,1.0
+CMC?,Climacteris sp.,AU,S,New,NO,0.0,3.0,3.0
+CMES,Canis mesomelas,BW,H,New,NO,0.0,1.0,1.0
+CMES,Canis mesomelas,ET,H,New,NO,0.0,1.0,1.0
+CMLL,Campephilus melanoleucos,BR,S,New,NO,0.0,1.0,1.0
+CMMS,Conus marmoreus,ID,T,New,NO,0.0,3.0,3.0
+CMNN,Caligo memnon,SV,T,New,NO,0.0,150.0,150.0
+CMO?,Cymothoe sp.,CF,T,New,NO,0.0,1.0,1.0
+CMON,Cypraea moneta,XX,P,New,NO,0.0,22.0,22.0
+CMOU,Cuora mouhotii,VN,T,New,NO,0.0,20.0,20.0
+CMX?,Camponotus sp.,CN,T,New,NO,0.0,20.0,20.0
+CNLT,Crocodylus niloticus,MG,T,New,NO,0.0,2.0,2.0
+CNT?,Cynopterus sp.,ID,S,New,NO,0.0,4.0,4.0
+COAE,Coregonus aeronius,CA,S,New,NO,0.0,56.0,56.0
+CODI,Colobura dirce,SV,T,New,NO,0.0,7.0,7.0
+CODT,Codakia tigerina,ID,T,New,NO,0.0,120.0,120.0
+COEI,Somateria mollissima,CA,E,New,NO,0.0,97.0,97.0
+COEL,Corallium elatius,CN,T,New,NO,0.0,8.0,8.0
+COEL,Corallium elatius,JP,P,New,NO,0.0,45.0,45.0
+COEL,Corallium elatius,XX,T,New,GM,0.0,681.0,681.0
+COI?,Coralliophila sp.,PH,T,New,NO,0.0,108.0,108.0
+COLU,Columba livia,CN,T,New,NO,0.0,20.0,20.0
+COML,Urolestes melanoleuca,ZA,S,New,NO,0.0,2.0,2.0
+COMY,Conger myriaster,JP,T,New,NO,0.0,31.0,31.0
+COOS,Cololabis saira,CN,T,New,KG,0.0,7.0,7.0
+CORF,Corbicula fluminea,ID,T,New,NO,0.0,90.0,90.0
+CORU,Corallium rubrum,IN,T,New,NO,0.0,50.0,50.0
+CORU,Corallium rubrum,IT,P,New,NO,0.0,1.0,1.0
+CORU,Corallium rubrum,IT,Q,New,GM,0.0,5.0,5.0
+CORU,Corallium rubrum,XX,Q,New,NO,0.0,1.0,1.0
+COS?,Conus sp.,VN,T,New,NO,0.0,78.0,78.0
+COTR,Cordylus tropidosternum,TZ,T,New,NO,0.0,50.0,50.0
+COYO,Canis latrans,CA,S,New,NO,0.0,2.0,2.0
+CPAG,Cyriopagopus paganus,VN,T,New,NO,0.0,32.0,32.0
+CPCF,Chrysaora pacifica,JP,Z,New,NO,0.0,21.0,21.0
+CPNO,Catochrysops panormus,PH,S,New,NO,0.0,1.0,1.0
+CPST,Cryptotympana pustulata,CN,T,New,KG,0.0,105.0,105.0
+CPXS,Crocodylus porosus,XX,P,New,NO,0.0,8.0,8.0
+CPYE,Chlorocebus pygerythrus,ZA,P,New,NO,0.0,1.0,1.0
+CR00,Cervidae sp.,XX,P,New,NO,0.0,1.0,1.0
+CRAO,Chicoreus ramosus,PH,T,New,NO,0.0,37.0,37.0
+CREO,Crenadactylus ocellatus,AU,S,New,NO,0.0,1.0,1.0
+CRET,Camposcia retusa,SG,T,New,NO,0.0,2.0,2.0
+CRFS,Chiromantis rufescens,CM,S,New,NO,0.0,11.0,11.0
+CRGI,Crassostrea gigas,XX,T,New,NO,0.0,1.0,1.0
+CRIA,Cordylus rivae,ET,S,New,NO,0.0,2.0,2.0
+CRIP,Cristaria plicata,XX,T,New,NO,0.0,2040.0,2040.0
+CRL*,Chaerilus sp.,ID,S,New,NO,0.0,1.0,1.0
+CRL*,Chaerilus sp.,MY,S,New,NO,0.0,10.0,10.0
+CRL?,Corallium sp.,XX,S,New,NO,0.0,2.0,2.0
+CRNI,Crocodylus niloticus,MZ,H,New,NO,0.0,1.0,1.0
+CROH,Crotaphopeltis hotamboeia,ET,S,New,NO,0.0,2.0,2.0
+CROL,Crocodylus niloticus,NG,T,New,NO,0.0,2.0,2.0
+CROL,Crocodylus niloticus,ZW,T,New,NO,0.0,1.0,1.0
+CRON,Crocodylus novaeguineae,ID,T,New,NO,0.0,1.0,1.0
+CROZ,Crocodylus niloticus,MW,T,New,NO,0.0,1.0,1.0
+CROZ,Crocodylus niloticus,ZA,S,New,NO,0.0,462.0,462.0
+CROZ,Crocodylus niloticus,ZM,P,New,NO,0.0,1.0,1.0
+CROZ,Crocodylus niloticus,ZW,T,New,NO,0.0,3.0,3.0
+CRPR,Crotalus pricei,DE,T,New,NO,0.0,4.0,4.0
+CRRU,Crax rubra,MX,T,New,NO,0.0,2.0,2.0
+CRSA,Carassius auratus,IL,T,New,NO,0.0,5301.0,5301.0
+CRSA,Carassius auratus,SG,T,New,NO,0.0,8380.0,8380.0
+CRSA,Carassius auratus,TW,T,New,NO,0.0,3000.0,3000.0
+CRUS,Unknown Unknown,BS,P,New,NO,0.0,1.0,1.0
+CRUS,Unknown Unknown,MX,T,New,NO,0.0,1380.0,1380.0
+CRUS,Unknown Unknown,SB,T,New,NO,0.0,3.0,3.0
+CRUS,Unknown Unknown,US,P,New,KG,0.0,9.0,9.0
+CRUT,Columbella rustica,PH,T,New,NO,0.0,2424.0,2424.0
+CRV?,Cervus sp.,CA,T,New,KG,0.0,50.0,50.0
+CRV?,Cervus sp.,CN,T,New,NO,0.0,204.0,204.0
+CRV?,Cervus sp.,HU,T,New,NO,0.0,4.0,4.0
+CRV?,Cervus sp.,XX,Q,New,NO,0.0,1.0,1.0
+CRZO,Crinifer zonurus,GN,T,New,NO,0.0,11.0,11.0
+CSAP,Callinectes sapidus,VE,T,New,KG,0.0,20000.0,20000.0
+CSB?,Cethosia sp.,MY,E,New,NO,0.0,10.0,10.0
+CSBR,Cheirogaleus sibreei,MG,S,New,NO,0.0,15.0,15.0
+CSBT,Cordylosaurus subtesselatus,ZA,S,New,NO,0.0,2.0,2.0
+CSEC,Corallium secundum,XX,T,New,NO,0.0,1.0,1.0
+CSNT,Chlamys senatoria,PH,T,New,NO,0.0,42.0,42.0
+CSO*,Colossoma sp.,ID,T,New,NO,0.0,60.0,60.0
+CSS?,Cassis sp.,HT,T,New,NO,0.0,1935.0,1935.0
+CSSC,Cassis cornuta,CN,T,New,NO,0.0,594.0,594.0
+CSSI,Ceratotherium simum,XX,H,New,NO,0.0,1.0,1.0
+CST*,Chrysoritis sp.,ZA,S,New,NO,0.0,13.0,13.0
+CSTL,Cryptochiton stelleri,CA,T,New,NO,0.0,3.0,3.0
+CT00,Cetacea sp.,US,P,New,NO,0.0,1.0,1.0
+CTIG,Cypraea tigris,ID,P,New,NO,0.0,1.0,1.0
+CTL?,Centrolene sp.,PE,S,New,NO,0.0,1.0,1.0
+CTN?,Ctenotus sp.,AU,S,New,NO,0.0,2.0,2.0
+CTQT,Corythopis torquata,CA,S,New,NO,0.0,1.0,1.0
+CUFL,Cuora flavomarginata,XX,B,New,NO,0.0,3.0,3.0
+CVOL,Coralliophila violacea,PH,T,New,NO,0.0,1.0,1.0
+CWEV,Amadina fasciata,SN,T,New,NO,0.0,480.0,480.0
+CY0?,Crocodylus sp.,HK,P,New,NO,0.0,6.0,6.0
+CYC*,Cyclodomorphus sp.,AU,S,New,NO,0.0,1.0,1.0
+CYE?,Cypraea sp.,ZA,T,New,NO,0.0,40.0,40.0
+CYFR,Cyphotilapia frontosa,DE,B,New,NO,0.0,250.0,250.0
+CYFR,Cyphotilapia frontosa,TW,T,New,NO,0.0,240.0,240.0
+CYNL,Cyclura lewisi,KY,S,New,NO,0.0,78.0,78.0
+CYOC,Cyphastrea ocellina,ID,T,New,NO,0.0,10.0,10.0
+CYPR,Cypraecassis rufa,IT,T,New,NO,0.0,30.0,30.0
+CYRF,Cyrtodactylus fumosus,ID,T,New,NO,0.0,4.0,4.0
+CYVO,Cynocephalus volans,ID,P,New,NO,0.0,1.0,1.0
+DABL,Dasyatis bleekeri,IN,T,New,NO,0.0,125.0,125.0
+DACH,Danaus chrysippus,CN,T,New,NO,0.0,20.0,20.0
+DAF?,Pomacentrus sp.,AU,Z,New,NO,0.0,54.0,54.0
+DAGE,Danaus genutia,ID,S,New,NO,0.0,7.0,7.0
+DAN?,Danaus sp.,MY,T,New,NO,0.0,24.0,24.0
+DAPL,Danaus plexippus,XX,S,New,NO,0.0,1.0,1.0
+DARE,Danio rerio,GB,S,New,NO,0.0,96.0,96.0
+DARM,Dardanus megistos,PH,T,New,NO,0.0,43.0,43.0
+DASP,Dasyatis pastinaca,MY,T,New,NO,0.0,27.0,27.0
+DASS,Dasypeltis scabra,BJ,T,New,NO,0.0,3.0,3.0
+DAUG,Dendroaspis angusticeps,GB,S,New,NO,0.0,1.0,1.0
+DBIO,Dendrochirus biocellatus,ID,T,New,NO,0.0,7.0,7.0
+DCAN,Canchites canadensis,CA,H,New,NO,0.0,9.0,9.0
+DDM?,Diadema sp.,HT,T,New,NO,0.0,50.0,50.0
+DDS?,Dendromus sp.,SD,S,New,NO,0.0,1.0,1.0
+DEI?,Delias sp.,CN,T,New,NO,0.0,20.0,20.0
+DEI?,Delias sp.,PH,S,New,NO,0.0,2.0,2.0
+DEN?,Dendrophyllia sp.,SB,T,New,NO,0.0,14.0,14.0
+DEPO,Dendroaspis polylepis,ZA,T,New,NO,0.0,2.0,2.0
+DERO,Desmodus rotundus,XX,S,New,NO,0.0,1.0,1.0
+DEVI,Dendrocygna viduata,ZA,H,New,NO,0.0,1.0,1.0
+DIJU,Dione juno,PE,T,New,NO,0.0,1.0,1.0
+DILE,Dicrurus leucophaeus,KH,S,New,NO,0.0,2.0,2.0
+DIOH,Diodon holocanthus,AU,S,New,NO,0.0,2.0,2.0
+DIOH,Diodon holocanthus,PH,T,New,NO,0.0,520.0,520.0
+DIP*,Diaphus sp.,ZZ,S,New,NO,0.0,1.0,1.0
+DLAM,Dendrobates lamasi,NL,T,New,NO,0.0,11.0,11.0
+DLUN,Damaliscus lunatus,ZA,T,New,NO,0.0,1.0,1.0
+DMT?,Dermatophagoides sp.,PK,S,New,NO,0.0,32.0,32.0
+DNI?,Danio sp.,SG,T,New,NO,0.0,75.0,75.0
+DNT?,Dentalium sp.,PH,T,New,NO,0.0,48.0,48.0
+DOB*,Dolabrifera sp.,ID,T,New,NO,0.0,3.0,3.0
+DOB?,Dobsonia sp.,ID,S,New,NO,0.0,3.0,3.0
+DOGI,Dosidicus gigas,ES,T,New,KG,0.0,17854.0,17854.0
+DOGI,Dosidicus gigas,VN,T,New,KG,0.0,240.0,240.0
+DOLB,Doleschallia bisaltide,MY,T,New,NO,0.0,75.0,75.0
+DOOP,Doryteuthis opalescens,PH,T,New,KG,0.0,612.0,612.0
+DOOP,Doryteuthis opalescens,TH,T,New,KG,0.0,1655.0,1655.0
+DOOP,Doryteuthis opalescens,US,T,New,KG,0.0,5563.0,5563.0
+DOS?,Dosidicus sp.,CN,T,New,KG,0.0,19777.0,19777.0
+DOS?,Dosidicus sp.,XX,S,New,NO,0.0,12.0,12.0
+DOSI,Doryteuthis sibogae,IN,T,New,KG,0.0,10777.0,10777.0
+DOVA,Donax variabilis,MX,T,New,KG,0.0,4.0,4.0
+DRCC,Drymarchon corais,GY,T,New,NO,0.0,1.0,1.0
+DRE*,Dremomys sp.,MY,S,New,NO,0.0,70.0,70.0
+DRJU,Dryas iulia,PE,T,New,NO,0.0,10.0,10.0
+DRNO,Dromaius novaehollandiae,CN,T,New,MT,0.0,20.0,20.0
+DSR?,Diaseris sp.,ID,T,New,NO,0.0,1.0,1.0
+DSS?,Dipsas sp.,GY,S,New,NO,0.0,1.0,1.0
+DUNL,Calidris alpina,CA,S,New,NO,0.0,4.0,4.0
+DVRB,Dendrobates variabilis,CA,T,New,NO,0.0,3.0,3.0
+ECEC,Echinophyllia echinata,AU,T,New,NO,0.0,1.0,1.0
+ECM?,Echinometra sp.,LK,T,New,NO,0.0,5.0,5.0
+EDI?,Eudicella sp.,UG,T,New,NO,0.0,2.0,2.0
+EGI?,Engina sp.,ID,T,New,NO,0.0,40.0,40.0
+EGI?,Engina sp.,PH,T,New,NO,0.0,1.0,1.0
+EIR?,Eirenis sp.,IL,S,New,NO,0.0,1.0,1.0
+EL00,Elephantidae sp.,VS,P,New,NO,0.0,2.0,2.0
+ELAC,Elaphe carinata,CH,T,New,NO,0.0,2.0,2.0
+ELAC,Elaphe carinata,CN,P,New,NO,0.0,1.0,1.0
+ELAC,Elaphe carinata,HK,T,New,NO,0.0,6.0,6.0
+ELAP,Elaphe sp.,CN,T,New,NO,0.0,2.0,2.0
+ELAT,Elaphe taeniura,CN,S,New,NO,0.0,1.0,1.0
+ELD*,Eledone sp.,IT,T,New,KG,0.0,10.0,10.0
+ELEL,Electrophorus electricus,PE,T,New,NO,0.0,6.0,6.0
+ELEM,Elephas maximus,GB,P,New,NO,0.0,2.0,2.0
+ELEM,Elephas maximus,IN,E,New,NO,0.0,1.0,1.0
+ELEM,Elephas maximus,US,Q,New,NO,0.0,1.0,1.0
+ELHE,Elaphe helena,IN,S,New,NO,0.0,1.0,1.0
+ELKK,Cervus elaphus,AT,H,New,NO,0.0,1.0,1.0
+ELKK,Cervus elaphus,CZ,H,New,NO,0.0,1.0,1.0
+ELKK,Cervus elaphus,IT,T,New,NO,0.0,22.0,22.0
+ELKK,Cervus elaphus,KR,T,New,KG,0.0,585.0,585.0
+ELKK,Cervus elaphus,MN,H,New,NO,0.0,1.0,1.0
+ELKK,Cervus elaphus,SI,T,New,NO,0.0,7.0,7.0
+ELKK,Cervus elaphus,SK,H,New,NO,0.0,1.0,1.0
+ELPI,Eleotris picta,EC,T,New,NO,0.0,24.0,24.0
+ELRA,Elaphe radiata,CO,T,New,NO,0.0,11.0,11.0
+ELRF,Elephantulus rufescens,KE,S,New,NO,0.0,3.0,3.0
+ELUC,Eurycea lucifuga,US,S,New,NO,0.0,1.0,1.0
+EMAL,Emydura albertisii,ID,T,New,NO,0.0,6.0,6.0
+EMOS,Eledone moschata,GR,T,New,NO,0.0,275.0,275.0
+EMP?,Etmopterus sp.,ZZ,S,New,NO,0.0,17.0,17.0
+ENTQ,Entacmaea quadricolor,AU,T,New,NO,0.0,10.0,10.0
+EPKU,Ephestia kuehniella,CA,T,New,NO,0.0,15.0,15.0
+EPL?,Euploea sp.,MY,E,New,NO,0.0,10.0,10.0
+EPL?,Euploea sp.,NG,S,New,NO,0.0,1.0,1.0
+EPL?,Euploea sp.,PE,T,New,NO,0.0,1.0,1.0
+EPL?,Euploea sp.,PH,S,New,NO,0.0,2.0,2.0
+EPY*,Euprymna sp.,CN,S,New,NO,0.0,1.0,1.0
+EQCA,Equus caballus,IS,S,New,NO,0.0,100.0,100.0
+ERDO,Erethizon dorsatum,XX,Q,New,NO,0.0,2.0,2.0
+ERJA,Eryx jaculus,GR,S,New,NO,0.0,6.0,6.0
+ESRO,Eschrichtius robustus,CA,S,New,NO,0.0,3.0,3.0
+ESTR,Estrilda sp.,UG,T,New,NO,0.0,300.0,300.0
+ESUP,Euphausia superba,AQ,S,New,NO,0.0,43.0,43.0
+EUGL,Euphyllia glabrescens,TO,T,New,NO,0.0,4.0,4.0
+EUMA,Eublepharis macularius,CA,P,New,NO,0.0,1.0,1.0
+EUMU,Euploea mulciber,ID,S,New,NO,0.0,10.0,10.0
+EUMU,Euploea mulciber,MY,T,New,NO,0.0,3.0,3.0
+EUMU,Euploea mulciber,PH,T,New,NO,0.0,24.0,24.0
+EUOF,Euspongia officinalis,TR,T,New,MG,0.0,19372.0,19372.0
+EYM?,Elymnias sp.,PH,S,New,NO,0.0,5.0,5.0
+EYT?,Eurytides sp.,SV,T,New,NO,0.0,115.0,115.0
+FA??,Faviidae sp.,ID,T,New,NO,0.0,3.0,3.0
+FAMR,Favia maritima,ID,T,New,NO,0.0,1.0,1.0
+FAS?,Fasciolaria sp.,PH,T,New,NO,0.0,27.0,27.0
+FCS?,Ficus sp.,IN,T,New,NO,0.0,1344.0,1344.0
+FELS,Leptailurus serval,ZA,P,New,NO,0.0,1.0,1.0
+FIS?,Acesta sp.,PH,T,New,NO,0.0,24.0,24.0
+FITC,Mustela putorius,FI,T,New,NO,0.0,4.0,4.0
+FRM?,Batrachostomus sp.,PA,S,New,NO,0.0,410.0,410.0
+FSCT,Unknown Unknown,ID,T,New,NO,0.0,40.0,40.0
+FSCT,Unknown Unknown,KR,T,New,KG,0.0,5.0,5.0
+FSCT,Unknown Unknown,SN,T,New,NO,0.0,10.0,10.0
+FSCT,Unknown Unknown,TZ,T,New,NO,0.0,16.0,16.0
+FSCT,Unknown Unknown,ZZ,T,New,NO,0.0,207.0,207.0
+FSIL,Felis silvestris,HR,H,New,NO,0.0,1.0,1.0
+FUEB,Fusconaia ebenus,US,T,New,NO,0.0,3.0,3.0
+FWDU,Dendrocygna bicolor,UY,H,New,NO,0.0,5.0,5.0
+FWTF,Tropical fish (freshwater sp.),BR,S,New,NO,0.0,1.0,1.0
+FWTF,Tropical fish (freshwater sp.),CG,T,New,NO,0.0,805.0,805.0
+FWTF,Tropical fish (freshwater sp.),DE,T,New,NO,0.0,377.0,377.0
+FWTF,Tropical fish (freshwater sp.),MH,T,New,NO,0.0,470.0,470.0
+FWTF,Tropical fish (freshwater sp.),MX,T,New,NO,0.0,5060.0,5060.0
+FWTF,Tropical fish (freshwater sp.),PE,S,New,GM,0.0,60.0,60.0
+GACR,Galerida cristata,AF,S,New,NO,0.0,2.0,2.0
+GADO,Gallus gallus,CN,T,New,NO,0.0,21293.0,21293.0
+GALU,Gallicolumba luzonica,US,T,New,NO,0.0,1.0,1.0
+GASE,Gastrodia elata,CN,T,New,NO,0.0,260.0,260.0
+GAZ?,Gazella sp.,ET,H,New,NO,0.0,1.0,1.0
+GDOS,Graphium doson,XX,P,New,NO,0.0,1.0,1.0
+GEK#,Gekkonidae sp.,VN,T,New,GM,0.0,720.0,720.0
+GEKG,Gekko gecko,TG,T,New,NO,0.0,50.0,50.0
+GEKV,Gekko vittatus,SB,S,New,NO,0.0,9.0,9.0
+GEOC,Chelonoidis carbonaria,VE,T,New,NO,0.0,320.0,320.0
+GEOE,Geochelone elegans,JO,T,New,NO,0.0,95.0,95.0
+GESM,Gekko smithii,ID,T,New,NO,0.0,10.0,10.0
+GGRA,Nanger granti,ET,H,New,NO,0.0,1.0,1.0
+GINC,Glossolepis incisus,ID,T,New,NO,0.0,20.0,20.0
+GLGL,Gallus gallus,TW,T,New,NO,0.0,3000.0,3000.0
+GLP?,Glossophaga sp.,GT,S,New,GM,0.0,74.0,74.0
+GLY*,Glyptothorax sp.,CN,S,New,NO,0.0,3.0,3.0
+GOEA,Aquila chrysaetos,CA,Unknown,New,NO,0.0,2.0,2.0
+GOG?,Gorgonia sp.,BS,T,New,NO,0.0,438.0,438.0
+GOR?,Gorgonacea sp.,MX,T,New,NO,0.0,3.0,3.0
+GPOR,Grammostola porteri,CL,T,New,NO,0.0,250.0,250.0
+GPUL,Grammostola pulchra,DE,T,New,NO,0.0,4.0,4.0
+GRAG,Graphium agamemnon,PH,E,New,NO,0.0,25.0,25.0
+GRAG,Graphium agamemnon,PH,S,New,NO,0.0,1.0,1.0
+GRAG,Graphium agamemnon,TH,T,New,NO,0.0,140.0,140.0
+GRJA,Perisoreus canadensis,CA,S,New,NO,0.0,22.0,22.0
+GRKU,Tragelaphus strepsiceros,ET,H,New,NO,0.0,1.0,1.0
+GRKU,Tragelaphus strepsiceros,ML,P,New,NO,0.0,1.0,1.0
+GRKU,Tragelaphus strepsiceros,XX,T,New,NO,0.0,3.0,3.0
+GRP?,Graphium sp.,PH,S,New,NO,0.0,1.0,1.0
+GRP?,Graphium sp.,XX,P,New,NO,0.0,1.0,1.0
+GRT?,Grantia sp.,US,T,New,NO,0.0,1556.0,1556.0
+GSCA,Geospiza scandens,EC,S,New,NO,0.0,10.0,10.0
+GYMO,Gymnothorax mordax,MX,T,New,NO,0.0,400.0,400.0
+GYN?,Gymnothorax sp.,DE,S,New,NO,0.0,1.0,1.0
+HAAS,Haliotis asinina,AU,T,New,NO,0.0,9.0,9.0
+HAAS,Haliotis asinina,MX,T,New,NO,0.0,9.0,9.0
+HAAS,Haliotis asinina,NZ,T,New,NO,0.0,2.0,2.0
+HACY,Halcyon cyanoventris,ID,T,New,NO,0.0,100.0,100.0
+HAFE,Hamadryas feronia,CR,T,New,NO,0.0,100.0,100.0
+HAGI,Haliotis gigantea,AU,T,New,NO,0.0,7.0,7.0
+HALF,Haliotis fulgens,ID,T,New,NO,0.0,250.0,250.0
+HALF,Haliotis fulgens,NZ,T,New,NO,0.0,38.0,38.0
+HALO,Halomitra sp.,ID,T,New,NO,0.0,1.0,1.0
+HAMI,Haliotis midae,ID,T,New,NO,0.0,1000.0,1000.0
+HAMI,Haliotis midae,TH,T,New,NO,0.0,759.0,759.0
+HAMS,Haminoea solitaria,PH,T,New,NO,0.0,64000.0,64000.0
+HAOV,Haliotis ovin,CN,T,New,NO,0.0,34550.0,34550.0
+HAPM,Haplopelma minax,DE,T,New,NO,0.0,20.0,20.0
+HASM,Halcyon smyrnensis,FR,Q,New,NO,0.0,1.0,1.0
+HAT?,Haliotis sp.,GB,P,New,NO,0.0,1.0,1.0
+HAT?,Haliotis sp.,IN,T,New,NO,0.0,24.0,24.0
+HAT?,Haliotis sp.,PH,P,New,NO,0.0,1.0,1.0
+HAT?,Haliotis sp.,US,T,New,NO,0.0,134.0,134.0
+HAZT,Hyalella azteca,BM,S,New,NO,0.0,50.0,50.0
+HBES,Alcelaphus buselaphus,BJ,H,New,NO,0.0,1.0,1.0
+HBES,Alcelaphus buselaphus,BW,H,New,NO,0.0,1.0,1.0
+HBES,Alcelaphus buselaphus,XX,T,New,NO,0.0,24.0,24.0
+HBOU,Hymenochirus boulengeri,SG,T,New,NO,0.0,150.0,150.0
+HCN?,Heliconius sp.,PE,T,New,NO,0.0,35.0,35.0
+HCO?,Haplochromis sp.,TW,T,New,NO,0.0,30.0,30.0
+HCRA,Haliotis cracherodii,XX,T,New,NO,0.0,224.0,224.0
+HDIV,Haliotis diversicolor,CN,T,New,NO,0.0,6400.0,6400.0
+HDP?,Hydrops sp.,XX,T,New,NO,0.0,3.0,3.0
+HEBE,Heterixalus betsileo,MG,T,New,NO,0.0,50.0,50.0
+HEBG,Hebomoia glaucippe,PH,E,New,NO,0.0,10.0,10.0
+HEBL,Hebomoia leucippe,ID,E,New,NO,0.0,5.0,5.0
+HECH,Hemiscolopendra chilensis,CL,T,New,NO,0.0,10.0,10.0
+HELA,Helicops angulatus,SR,T,New,NO,0.0,2.0,2.0
+HEMC,Hemitheconyx caudicinctus,TG,T,New,NO,0.0,63.0,63.0
+HEML,Heliconius melpomene,EC,S,New,NO,0.0,2.0,2.0
+HENL,Henicorhina leucophrys,PE,S,New,NO,0.0,1.0,1.0
+HET?,Heteropsammia sp.,AU,T,New,NO,0.0,15.0,15.0
+HETS,Heterometrus spiniferus,VN,P,New,NO,0.0,2.0,2.0
+HGAL,Hylarana galamensis,ET,S,New,NO,0.0,10.0,10.0
+HHEC,Heliconius hecale,SV,T,New,NO,0.0,16.0,16.0
+HIA*,Hiatella sp.,US,S,New,NO,0.0,43.0,43.0
+HIAB,Hippocampus abdominalis,AU,S,New,NO,0.0,80.0,80.0
+HIAB,Hippocampus abdominalis,AU,T,New,NO,0.0,16.0,16.0
+HIJE,Himantura jenkinsii,TH,T,New,NO,0.0,2.0,2.0
+HIME,Hirudo medicinalis,FR,T,New,NO,0.0,4000.0,4000.0
+HIOD,Historis odius,ID,T,New,NO,0.0,6.0,6.0
+HIRI,Haliotis iris,ID,P,New,NO,0.0,1.0,1.0
+HLAN,Hyla lanciformis,SR,T,New,NO,0.0,11.0,11.0
+HLC*,Hapalochlaena sp.,PH,T,New,NO,0.0,2.0,2.0
+HLO?,Hylomyscus sp.,SD,S,New,NO,0.0,7.0,7.0
+HLR*,Hylarana sp.,AO,S,New,NO,0.0,3.0,3.0
+HLX?,Helix sp.,CN,S,New,NO,0.0,4.0,4.0
+HLX?,Helix sp.,FR,T,New,NO,0.0,3840.0,3840.0
+HMA?,Himantura sp.,MX,T,New,NO,0.0,22.0,22.0
+HMA?,Himantura sp.,XX,S,New,NO,0.0,5.0,5.0
+HMEX,Holothuria mexicana,HN,T,New,KG,0.0,4807.0,4807.0
+HMEX,Holothuria mexicana,HT,T,New,KG,0.0,250.0,250.0
+HOBU,Homalopsis buccata,AR,T,New,NO,0.0,10.0,10.0
+HOBU,Homalopsis buccata,IT,T,New,NO,0.0,50.0,50.0
+HOBU,Homalopsis buccata,MY,T,New,NO,0.0,40.0,40.0
+HOCE,Hyperolius ocellatus,CM,S,New,NO,0.0,49.0,49.0
+HOGU,Holaspis guentheri,CD,S,New,NO,0.0,3.0,3.0
+HOMF,Homopholis fasciata,TZ,T,New,NO,0.0,50.0,50.0
+HOO?,Holothuria sp.,GR,T,New,KG,0.0,1700.0,1700.0
+HOO?,Holothuria sp.,HT,T,New,KG,0.0,3.0,3.0
+HOO?,Holothuria sp.,VU,T,New,NO,0.0,180.0,180.0
+HORU,Hoplobatrachus rugulosus,TH,T,New,KG,0.0,8475.0,8475.0
+HOWA,Wilsonia citrina,MX,S,New,NO,0.0,2.0,2.0
+HPC?,Hippocampus sp.,VN,P,New,NO,0.0,14.0,14.0
+HPP?,Hipposideros sp.,UG,S,New,NO,0.0,36.0,36.0
+HPUN,Hyperolius puncticulatus,TZ,T,New,NO,0.0,80.0,80.0
+HRL?,Hyperolius sp.,BJ,T,New,NO,0.0,20.0,20.0
+HRUB,Haliotis rubra,ID,T,New,NO,0.0,48.0,48.0
+HSAR,Heliconius sara,EC,T,New,NO,0.0,140.0,140.0
+HSQU,Hemidactylus squamulatus,TZ,T,New,NO,0.0,63.0,63.0
+HST*,Historis sp.,CR,T,New,NO,0.0,30.0,30.0
+HTC?,Heterocyathus sp.,ID,T,New,NO,0.0,10.0,10.0
+HUSH,Huso huso,IR,T,New,NO,0.0,2.0,2.0
+HUSH,Huso huso,XX,P,New,GM,0.0,50.0,50.0
+HXP?,Hexaplex sp.,CN,T,New,NO,0.0,21600.0,21600.0
+HYAF,Hystrix africaeaustralis,ZA,P,New,NO,0.0,3.0,3.0
+HYCN,Hyperolius concolor,TG,T,New,NO,0.0,200.0,200.0
+HYCR,Hystrix cristata,XX,T,New,NO,0.0,10.0,10.0
+HYD?,Hydnophora sp.,AU,T,New,NO,0.0,17.0,17.0
+HYHY,Hydrochoerus hydrochaerus,AR,H,New,NO,0.0,1.0,1.0
+HYLG,Hyla gratiosa,US,T,New,NO,0.0,6.0,6.0
+HYLN,Hylophylax naevius,BR,S,New,NO,0.0,2.0,2.0
+HYLV,Hyla vasta,HT,T,New,NO,0.0,110.0,110.0
+HYRC,Hyriopsis cumingii,NZ,T,New,NO,0.0,3.0,3.0
+HYS?,Hystrix sp.,ZM,H,New,NO,0.0,1.0,1.0
+HYSC,Hyriopsis schlegelii,AU,T,New,NO,0.0,300.0,300.0
+HYSC,Hyriopsis schlegelii,IN,T,New,NO,0.0,21.0,21.0
+HYSC,Hyriopsis schlegelii,MX,T,New,NO,0.0,9.0,9.0
+IDLE,Idea leuconoe,ID,S,New,NO,0.0,1.0,1.0
+IDLE,Idea leuconoe,PH,E,New,NO,0.0,10.0,10.0
+ILL*,Illadopsis sp.,UG,S,New,NO,0.0,1.0,1.0
+ILRU,Illadopsis rufipennis,UG,S,New,NO,0.0,2.0,2.0
+ISAL,Isognomon alatus,VN,T,New,NO,0.0,1.0,1.0
+ISI*,Isidella sp.,CN,T,New,NO,0.0,404.0,404.0
+ISI*,Isidella sp.,XX,T,New,KG,0.0,38.0,38.0
+ISI?,Isistius sp.,CN,T,New,NO,0.0,74.0,74.0
+ISOX,Isurus oxyrhinchus,ID,T,New,NO,0.0,3625.0,3625.0
+ISPL,Istiophorus platypterus,MX,H,New,NO,0.0,1.0,1.0
+ISU?,Isurus sp.,CN,T,New,NO,0.0,60.0,60.0
+JASP,Japalura splendida,HK,T,New,NO,0.0,300.0,300.0
+JFI?,Hemichromis sp.,MY,T,New,NO,0.0,40.0,40.0
+JUOE,Junonia oenone,KE,E,New,NO,0.0,10.0,10.0
+KALB,Cacatua alba,US,P,New,NO,0.0,1.0,1.0
+KAS?,Kassina sp.,TG,T,New,NO,0.0,21.0,21.0
+KEPR,Keratoisis profunda,XX,T,New,NO,0.0,155.0,155.0
+KER*,Keratoisis sp.,ID,T,New,NO,0.0,2.0,2.0
+KIIN,Kinosternon integrum,DE,T,New,NO,0.0,1.0,1.0
+KILE,Kinosternon leucostomum,MX,T,New,NO,0.0,120.0,120.0
+KINH,Kinixys homeana,TG,T,New,NO,0.0,50.0,50.0
+KOB?,Kobus sp.,XX,H,New,NO,0.0,1.0,1.0
+KOBB,Kobus kob,UG,H,New,NO,0.0,1.0,1.0
+KSUL,Cacatua sulphurea,CA,P,New,NO,0.0,1.0,1.0
+KUFU,Kuiterichthys furcipilis,AU,S,New,NO,0.0,10.0,10.0
+LAC*,Lactoria sp.,ID,T,New,NO,0.0,15.0,15.0
+LAGL,Lagopus lagopus,US,T,New,NO,0.0,144.0,144.0
+LANI,Lates niloticus,UG,T,New,NO,0.0,2.0,2.0
+LAPA,Lasiodora parahybana,CA,P,New,NO,0.0,1.0,1.0
+LAR?,Larus sp.,MX,P,New,NO,0.0,10.0,10.0
+LARD,Lapemis hardwickii,CN,T,New,NO,0.0,598.0,598.0
+LART,Lepus arcticus,GB,T,New,NO,0.0,180.0,180.0
+LATC,Lates calcarifer,AU,T,New,NO,0.0,30000.0,30000.0
+LATC,Lates calcarifer,IL,T,New,NO,0.0,112800.0,112800.0
+LBE?,Labeo sp.,TH,T,New,NO,0.0,120.0,120.0
+LBLE,Loligo bleekeri,ID,T,New,KG,0.0,639.0,639.0
+LBRA,Lepus brachyurus,HK,T,New,NO,0.0,13.0,13.0
+LCA?,Leporacanthicus sp.,BR,T,New,NO,0.0,18.0,18.0
+LCLL,Lanius collaris,GH,H,New,NO,0.0,4.0,4.0
+LCO*,Lycorea sp.,SV,T,New,NO,0.0,47.0,47.0
+LCRB,Cardisoma armatum,EC,T,New,NO,0.0,250.0,250.0
+LEBB,Leptopelis barbouri,TZ,S,New,NO,0.0,6.0,6.0
+LECR,Leptoptilos crumeniferus,ES,T,New,NO,0.0,7.0,7.0
+LEEU,Lepus europaeus,PT,T,New,KG,0.0,113.0,113.0
+LEIQ,Leiurus quinquestriatus,EG,T,New,NO,0.0,200.0,200.0
+LEOS,Leopoldamys sabanus,MY,S,New,NO,0.0,4.0,4.0
+LEP#,Leporidae sp.,CN,T,New,NO,0.0,66.0,66.0
+LEPT,Leptoseris tenuis,GB,T,New,NO,0.0,22.0,22.0
+LER*,Lerista sp.,AU,S,New,NO,0.0,22.0,22.0
+LERP,Lerista planiventralis,AU,S,New,NO,0.0,14.0,14.0
+LEXD,Lexias dirtea,MY,E,New,NO,0.0,10.0,10.0
+LILA,Linckia laevigata,TW,T,New,NO,0.0,48.0,48.0
+LIMA,Liasis mackloti,ID,T,New,NO,0.0,9.0,9.0
+LIT?,Litoria sp.,AU,S,New,NO,0.0,2.0,2.0
+LIT?,Litoria sp.,ID,S,New,NO,0.0,50.0,50.0
+LLUT,Lutraria lutraria,GB,T,New,NO,0.0,480.0,480.0
+LMEX,Leptophis mexicanus,MX,S,New,NO,0.0,10.0,10.0
+LMP?,Lamprotornis sp.,TZ,T,New,NO,0.0,50.0,50.0
+LNR?,Laniarius sp.,ZA,S,New,NO,0.0,37.0,37.0
+LOAF,Loxodonta africana,CD,Q,New,NO,0.0,1.0,1.0
+LOAF,Loxodonta africana,GB,P,New,NO,0.0,1.0,1.0
+LOBO,Lobophyllia sp.,NO,T,New,NO,0.0,10.0,10.0
+LOC*,Locusta sp.,CN,T,New,NO,0.0,105.0,105.0
+LOED,Loligo edulis,PH,P,New,NO,0.0,5.0,5.0
+LOJA,Loligo japonica,ES,T,New,KG,0.0,596.0,596.0
+LOL*,Loliolus sp.,ID,T,New,KG,0.0,11408.0,11408.0
+LOL*,Loliolus sp.,VN,T,New,KG,0.0,9520.0,9520.0
+LOL?,Loligo sp.,PE,T,New,KG,0.0,4272.0,4272.0
+LOLB,Loliolus beka,CN,T,New,KG,0.0,2140.0,2140.0
+LOLB,Loliolus beka,KG,T,New,KG,0.0,499.0,499.0
+LOLG,Loligo gahi,ZZ,T,New,KG,0.0,2778.0,2778.0
+LOPO,Lophiotoma polytropa,ID,T,New,NO,0.0,918.0,918.0
+LOPP,Lophelia pertusa,XX,S,New,NO,0.0,30.0,30.0
+LOXA,Loxodonta africana,XX,E,New,NO,0.0,1.0,1.0
+LPAC,Lama glama,PE,P,New,NO,0.0,1.0,1.0
+LPL?,Leptopelis sp.,GA,S,New,NO,0.0,1.0,1.0
+LRAD,Lampsilis radiata,CN,T,New,NO,0.0,1700.0,1700.0
+LRK?,Calandrella sp.,AF,S,New,NO,0.0,1.0,1.0
+LSAX,Lepus saxatilis,ZW,H,New,NO,0.0,1.0,1.0
+LSKU,Tragelaphus imberbis,ZA,T,New,NO,0.0,108.0,108.0
+LTC?,Laetacara sp.,DE,S,New,NO,0.0,10.0,10.0
+LTY?,Leptotyphlops sp.,SR,S,New,NO,0.0,1.0,1.0
+LUC?,Lucanus sp.,CN,T,New,NO,0.0,12.0,12.0
+LUT*,Lutjanus sp.,CA,H,New,NO,0.0,2.0,2.0
+LUT*,Lutjanus sp.,MM,S,New,NO,0.0,5.0,5.0
+LUT*,Lutjanus sp.,MX,T,New,NO,0.0,9.0,9.0
+LUT*,Lutjanus sp.,PH,S,New,NO,0.0,2.0,2.0
+LUTC,Lontra canadensis,CA,H,New,NO,0.0,1.0,1.0
+LYAN,Lygodactylus angularis,TZ,T,New,NO,0.0,50.0,50.0
+LYCO,Lysandra coridon,GB,T,New,NO,0.0,24.0,24.0
+LYDE,Lysmata debelius,ID,T,New,NO,0.0,16.0,16.0
+LYLU,Lygodactylus luteopicturatus,TZ,T,New,NO,0.0,200.0,200.0
+LYNL,Lynx lynx,RU,H,New,NO,0.0,1.0,1.0
+LYS?,Lysmata sp.,ID,T,New,NO,0.0,50.0,50.0
+LYTE,Lybia tessellata,ID,T,New,NO,0.0,3.0,3.0
+LYTE,Lybia tessellata,PH,T,New,NO,0.0,8.0,8.0
+MABP,Mabuya perrotetii,TG,T,New,NO,0.0,100.0,100.0
+MACR,Macropus rufus,GB,P,New,NO,0.0,1.0,1.0
+MAGU,Madoqua guentheri,XX,H,New,NO,0.0,1.0,1.0
+MALL,Anas platyrhynchos,KE,T,New,NO,0.0,72.0,72.0
+MAMP,Mammuthus primigenius,RU,T,New,NO,0.0,3.0,3.0
+MAN?,Manis sp.,VN,P,New,NO,0.0,10.0,10.0
+MANB,Mantella betsileo,MG,T,New,NO,0.0,100.0,100.0
+MARB,Marmota bobak,CN,T,New,NO,0.0,12.0,12.0
+MASN,Mastomys natalensis,KE,S,New,NO,0.0,40.0,40.0
+MAT*,Matoatoa sp.,MG,T,New,NO,0.0,50.0,50.0
+MATF,Tropical fish (marine sp.),BS,S,New,NO,0.0,307.0,307.0
+MATF,Tropical fish (marine sp.),CK,T,New,NO,0.0,466.0,466.0
+MATF,Tropical fish (marine sp.),JP,S,New,NO,0.0,18.0,18.0
+MATF,Tropical fish (marine sp.),JP,T,New,NO,0.0,20.0,20.0
+MATF,Tropical fish (marine sp.),JP,Z,New,NO,0.0,6.0,6.0
+MATF,Tropical fish (marine sp.),XX,T,New,NO,0.0,555.0,555.0
+MAZG,Mazama gouazoubira,AR,H,New,NO,0.0,1.0,1.0
+MCOO,Melongena corona,MX,T,New,KG,0.0,4.0,4.0
+MDO?,Monodonta sp.,PH,T,New,NO,0.0,7680.0,7680.0
+MEAE,Metallura aeneocauda,PE,S,New,NO,0.0,1.0,1.0
+MECA,Mellivora capensis,ZW,H,New,NO,0.0,1.0,1.0
+MEER,Memphis eurypyle,CR,T,New,NO,0.0,50.0,50.0
+MEGB,Megaloxantha bicolor,TH,T,New,NO,0.0,10.0,10.0
+MEMO,Mexipyrgus churinceanus,US,S,New,NO,0.0,1.0,1.0
+MENA,Megophrys nasuta,ID,T,New,NO,0.0,12.0,12.0
+MEOH,Melithaea ochracea,TH,T,New,NO,0.0,125.0,125.0
+MEOH,Melithaea ochracea,XX,T,New,NO,0.0,15.0,15.0
+MERM,Mercenaria mercenaria,MX,T,New,KG,0.0,30.0,30.0
+MEUN,Meriones unguiculatus,FR,M,New,ML,0.0,260.0,260.0
+MFAS,Macaca fascicularis,DE,M,New,NO,0.0,5.0,5.0
+MFAS,Macaca fascicularis,PH,M,New,NO,0.0,10.0,10.0
+MFRE,Mustela frenata,XX,P,New,NO,0.0,1.0,1.0
+MGD*,Megaderma sp.,BD,S,New,NO,0.0,248.0,248.0
+MGE?,Melogale sp.,US,P,New,NO,0.0,2.0,2.0
+MGN?,Marginella sp.,XX,P,New,NO,0.0,2.0,2.0
+MICP,Microhyla pulchra,HK,S,New,NO,0.0,10.0,10.0
+MILE,Mirounga leonina,AQ,S,New,KG,0.0,1.0,1.0
+MINK,Neovison vison,AE,T,New,NO,0.0,1.0,1.0
+MINK,Neovison vison,CN,P,New,NO,0.0,1.0,1.0
+MINK,Neovison vison,PL,P,New,NO,0.0,1.0,1.0
+MINK,Neovison vison,RS,T,New,NO,0.0,1.0,1.0
+MINK,Neovison vison,RU,T,New,NO,0.0,1.0,1.0
+MISM,Misgurnus mizolepis,CN,T,New,NO,0.0,400.0,400.0
+MISM,Misgurnus mizolepis,KR,T,New,KG,0.0,8.0,8.0
+MITR,Miniopterus tristis,PH,S,New,NO,0.0,2.0,2.0
+MLI*,Melitaea sp.,ID,T,New,NO,0.0,389.0,389.0
+MLNC,Macrobrachium lanchesteri,TH,T,New,NO,0.0,50.0,50.0
+MLR?,Malurus sp.,PG,S,New,NO,0.0,350.0,350.0
+MLUT,Mustela lutreola,RU,P,New,NO,0.0,1.0,1.0
+MMC*,Myrmica sp.,GB,S,New,NO,0.0,178.0,178.0
+MMC*,Myrmica sp.,US,S,New,NO,0.0,22.0,22.0
+MMLO,Melo melo,TH,T,New,NO,0.0,4000.0,4000.0
+MMLS,Molossus molossus,GY,S,New,NO,0.0,5.0,5.0
+MMLT,Mabuya multifasciata,VN,T,New,NO,0.0,40.0,40.0
+MMOL,Montipora mollis,ID,T,New,NO,0.0,9.0,9.0
+MMON,Myiopsitta monachus,AR,P,New,NO,0.0,1.0,1.0
+MMON,Myiopsitta monachus,MX,P,New,NO,0.0,2.0,2.0
+MMUL,Macaca mulatta,US,M,New,ML,0.0,177.0,177.0
+MNAN,Monetaria annulus,CN,T,New,NO,0.0,843.0,843.0
+MNE*,Monetaria sp.,CN,T,New,NO,0.0,6116.0,6116.0
+MNE*,Monetaria sp.,IN,T,New,NO,0.0,4100.0,4100.0
+MNE*,Monetaria sp.,XX,E,New,NO,0.0,1.0,1.0
+MOLL,Unknown Unknown,CD,Q,New,NO,0.0,13.0,13.0
+MOLL,Unknown Unknown,MA,P,New,NO,0.0,75.0,75.0
+MOLL,Unknown Unknown,PG,P,New,NO,0.0,1.0,1.0
+MOLL,Unknown Unknown,TZ,T,New,NO,0.0,100.0,100.0
+MOLL,Unknown Unknown,VS,S,New,NO,0.0,8.0,8.0
+MOLL,Unknown Unknown,XX,S,New,NO,0.0,6.0,6.0
+MOMI,Montipora millepora,AU,T,New,NO,0.0,1.0,1.0
+MONV,Montipora venosa,ID,T,New,NO,0.0,5.0,5.0
+MOOS,Alces alces,IT,T,New,NO,0.0,1.0,1.0
+MOOS,Alces alces,XX,P,New,NO,0.0,1.0,1.0
+MOPE,Montipora peltiformis,ID,T,New,NO,0.0,2.0,2.0
+MOSA,Montipora samarensis,ID,T,New,NO,0.0,4.0,4.0
+MOSE,Montipora setosa,ID,T,New,NO,0.0,1.0,1.0
+MOU?,Mus sp.,TZ,S,New,NO,0.0,1.0,1.0
+MOUN,Montipora undata,ID,T,New,NO,0.0,2.0,2.0
+MOWA,Oporornis philadelphia,CR,S,New,NO,0.0,4.0,4.0
+MPEL,Morpho peleides,PA,S,New,NO,0.0,3.0,3.0
+MPO?,Morpho sp.,ZA,T,New,NO,0.0,7.0,7.0
+MPR?,Micropterus sp.,CA,T,New,NO,0.0,1.0,1.0
+MRAM,Murex ramosus,VN,T,New,NO,0.0,1.0,1.0
+MRG?,Margaritifera sp.,JP,T,New,NO,0.0,2.0,2.0
+MRM*,Myrmecina sp.,PE,S,New,NO,0.0,1.0,1.0
+MRT?,Martes sp.,CA,T,New,NO,0.0,2.0,2.0
+MSEB,Monodactylus sebae,TW,T,New,NO,0.0,120.0,120.0
+MSK?,Periophthalmus sp.,PH,S,New,NO,0.0,1.0,1.0
+MTTN,Eriocheir sinensis,CN,T,New,NO,0.0,426.0,426.0
+MUD?,Moschus sp.,CN,P,New,NO,0.0,10.0,10.0
+MUDO,Musca domestica,CN,T,New,NO,0.0,210.0,210.0
+MUR#,Muridae sp.,XX,S,New,NO,0.0,2.0,2.0
+MUR?,Murex sp.,ID,P,New,NO,0.0,1.0,1.0
+MUSI,Mustela sibirica,XX,P,New,NO,0.0,1.0,1.0
+MUSI,Mustela sibirica,XX,T,New,NO,0.0,2592.0,2592.0
+MUSM,Mus musculus,XX,S,New,NO,0.0,172.0,172.0
+MUST,Muscicapa striata,GA,S,New,NO,0.0,2.0,2.0
+MYBA,Myiobius barbatus,CA,S,New,NO,0.0,4.0,4.0
+MYED,Mytilus edulis,JP,T,New,NO,0.0,110.0,110.0
+MYEL,Mycedium elephantotus,TO,T,New,NO,0.0,4.0,4.0
+MYO?,Myotis sp.,CO,P,New,NO,0.0,1.0,1.0
+MYS*,Myscelia sp.,CR,T,New,NO,0.0,94.0,94.0
+MYS*,Myscelia sp.,SV,T,New,NO,0.0,60.0,60.0
+MYT?,Mytilus sp.,NC,S,New,NO,0.0,6.0,6.0
+NADI,Nassarius distortus,PH,T,New,NO,0.0,30.0,30.0
+NAJM,Naja melanoleuca,TZ,T,New,NO,0.0,5.0,5.0
+NASN,Nasua narica,MX,Z,New,NO,0.0,6.0,6.0
+NASR,Nassarius reticulatus,IN,T,New,NO,0.0,18432.0,18432.0
+NAVI,Natica vittalis,PH,T,New,NO,0.0,480.0,480.0
+NCR?,Neocaridina sp.,ID,T,New,NO,0.0,400.0,400.0
+NEMO,Neotragus moschatus,MZ,H,New,NO,0.0,1.0,1.0
+NEPL,Nephrurus laevis,DE,T,New,NO,0.0,1.0,1.0
+NEPY,Neotragus pygmeus,GH,H,New,NO,0.0,1.0,1.0
+NER?,Nerodia sp.,ID,T,New,NO,0.0,1.0,1.0
+NERU,Neochmia ruficauda,CA,T,New,NO,0.0,4.0,4.0
+NFSE,Callorhinus ursinus,VN,P,New,NO,0.0,,
+NMG?,Trigonostoma sp.,CN,T,New,NO,0.0,14400.0,14400.0
+NMO?,Nemocardium sp.,PH,T,New,NO,0.0,240.0,240.0
+NNEN,Nandayus nenday,CA,E,New,NO,0.0,1.0,1.0
+NOLE,Noctilio leporinus,GY,S,New,NO,0.0,1.0,1.0
+NONA,Non-CITES entry sp.,MG,S,New,NO,0.0,3.0,3.0
+NONB,Non-CITES entry sp.,ID,S,New,NO,0.0,2.0,2.0
+NONB,Non-CITES entry sp.,MY,S,New,NO,0.0,3.0,3.0
+NONB,Non-CITES entry sp.,NI,S,New,NO,0.0,5.0,5.0
+NONB,Non-CITES entry sp.,UG,S,New,NO,0.0,9.0,9.0
+NONC,Non-CITES entry sp.,BZ,S,New,NO,0.0,1000.0,1000.0
+NONC,Non-CITES entry sp.,IT,S,New,NO,0.0,5.0,5.0
+NONF,Non-CITES entry sp.,AI,S,New,NO,0.0,6.0,6.0
+NONF,Non-CITES entry sp.,CL,S,New,NO,0.0,1.0,1.0
+NONF,Non-CITES entry sp.,CO,S,New,NO,0.0,2.0,2.0
+NONF,Non-CITES entry sp.,CO,T,New,NO,0.0,210.0,210.0
+NONF,Non-CITES entry sp.,EG,S,New,NO,0.0,1.0,1.0
+NONF,Non-CITES entry sp.,FJ,T,New,NO,0.0,5.0,5.0
+NONF,Non-CITES entry sp.,KM,S,New,NO,0.0,1.0,1.0
+NONF,Non-CITES entry sp.,MH,S,New,NO,0.0,1.0,1.0
+NONF,Non-CITES entry sp.,MU,S,New,NO,0.0,4.0,4.0
+NONF,Non-CITES entry sp.,OM,S,New,NO,0.0,1.0,1.0
+NONF,Non-CITES entry sp.,VE,S,New,NO,0.0,7.0,7.0
+NONF,Non-CITES entry sp.,VN,S,New,NO,0.0,1.0,1.0
+NONF,Non-CITES entry sp.,VN,T,New,NO,0.0,300.0,300.0
+NONF,Non-CITES entry sp.,ZM,S,New,NO,0.0,1.0,1.0
+NONF,Non-CITES entry sp.,ZZ,T,New,NO,0.0,1.0,1.0
+NONI,Non-CITES entry sp.,GB,P,New,NO,0.0,1.0,1.0
+NONI,Non-CITES entry sp.,GB,S,New,NO,0.0,1.0,1.0
+NONI,Non-CITES entry sp.,ID,P,New,NO,0.0,16.0,16.0
+NONI,Non-CITES entry sp.,LB,S,New,NO,0.0,34.0,34.0
+NONI,Non-CITES entry sp.,MA,S,New,NO,0.0,100.0,100.0
+NONI,Non-CITES entry sp.,MK,S,New,NO,0.0,1.0,1.0
+NONI,Non-CITES entry sp.,MV,S,New,NO,0.0,2.0,2.0
+NONI,Non-CITES entry sp.,NL,S,New,NO,0.0,3.0,3.0
+NONI,Non-CITES entry sp.,OM,S,New,NO,0.0,1.0,1.0
+NONI,Non-CITES entry sp.,PE,S,New,NO,0.0,3.0,3.0
+NONI,Non-CITES entry sp.,PH,S,New,NO,0.0,15.0,15.0
+NONI,Non-CITES entry sp.,RU,S,New,NO,0.0,2.0,2.0
+NONI,Non-CITES entry sp.,SK,S,New,NO,0.0,1.0,1.0
+NONI,Non-CITES entry sp.,TJ,S,New,NO,0.0,4.0,4.0
+NONI,Non-CITES entry sp.,US,M,New,NO,0.0,2.0,2.0
+NONI,Non-CITES entry sp.,VN,T,New,NO,0.0,24.0,24.0
+NONI,Non-CITES entry sp.,XX,Q,New,NO,0.0,1.0,1.0
+NONJ,Non-CITES entry sp.,CA,T,New,NO,0.0,3.0,3.0
+NONJ,Non-CITES entry sp.,MG,S,New,NO,0.0,1.0,1.0
+NONJ,Non-CITES entry sp.,ZA,S,New,NO,0.0,28.0,28.0
+NONL,Non-CITES entry sp.,CA,S,New,NO,0.0,52.0,52.0
+NONL,Non-CITES entry sp.,CN,P,New,NO,0.0,1.0,1.0
+NONL,Non-CITES entry sp.,GR,S,New,NO,0.0,3.0,3.0
+NONL,Non-CITES entry sp.,ID,E,New,NO,0.0,50.0,50.0
+NONL,Non-CITES entry sp.,KH,T,New,NO,0.0,27.0,27.0
+NONL,Non-CITES entry sp.,MG,T,New,NO,0.0,318.0,318.0
+NONL,Non-CITES entry sp.,MX,S,New,NO,0.0,11.0,11.0
+NONL,Non-CITES entry sp.,MY,T,New,NO,0.0,1915.0,1915.0
+NONL,Non-CITES entry sp.,NI,T,New,NO,0.0,36.0,36.0
+NONL,Non-CITES entry sp.,SE,T,New,NO,0.0,1900.0,1900.0
+NONL,Non-CITES entry sp.,VN,T,New,NO,0.0,549.0,549.0
+NONM,Non-CITES entry sp.,CR,S,New,NO,0.0,13.0,13.0
+NONM,Non-CITES entry sp.,HK,T,New,NO,0.0,28.0,28.0
+NONM,Non-CITES entry sp.,KE,S,New,NO,0.0,16.0,16.0
+NONM,Non-CITES entry sp.,VS,S,New,NO,0.0,150.0,150.0
+NONR,Non-CITES entry sp.,MX,S,New,NO,0.0,5.0,5.0
+NONR,Non-CITES entry sp.,PK,S,New,NO,0.0,1.0,1.0
+NONS,Non-CITES entry sp.,US,S,New,NO,0.0,2.0,2.0
+NONS,Non-CITES entry sp.,VS,S,New,NO,0.0,9.0,9.0
+NONV,Non-CITES entry sp.,BZ,T,New,NO,0.0,200.0,200.0
+NONV,Non-CITES entry sp.,CL,S,New,NO,0.0,1.0,1.0
+NONV,Non-CITES entry sp.,CL,T,New,KG,0.0,10.0,10.0
+NONV,Non-CITES entry sp.,DO,T,New,NO,0.0,680.0,680.0
+NONV,Non-CITES entry sp.,JP,S,New,KG,0.0,10.0,10.0
+NONV,Non-CITES entry sp.,KE,T,New,NO,0.0,27.0,27.0
+NONV,Non-CITES entry sp.,MY,S,New,NO,0.0,5.0,5.0
+NONV,Non-CITES entry sp.,PW,S,New,NO,0.0,8.0,8.0
+NONV,Non-CITES entry sp.,SG,T,New,NO,0.0,91.0,91.0
+NONV,Non-CITES entry sp.,TW,S,New,NO,0.0,11.0,11.0
+NONV,Non-CITES entry sp.,VN,T,New,NO,0.0,15.0,15.0
+NONV,Non-CITES entry sp.,VU,T,New,NO,0.0,180.0,180.0
+NOPH,Phalaropus lobatus,CA,S,New,NO,0.0,73.0,73.0
+NOPI,Anas acuta,MX,H,New,NO,0.0,1.0,1.0
+NOR?,Norops sp.,HN,S,New,NO,0.0,1.0,1.0
+NORN,Norrisia norrisi,MX,T,New,KG,0.0,55.0,55.0
+NPL?,Nephila sp.,MY,T,New,NO,0.0,6.0,6.0
+NRT?,Nerita sp.,ID,T,New,NO,0.0,39.0,39.0
+NTL?,Nautilus sp.,DE,T,New,NO,0.0,20.0,20.0
+NUME,Numida meleagris,TZ,H,New,NO,0.0,2.0,2.0
+NUME,Numida meleagris,ZW,H,New,NO,0.0,1.0,1.0
+NUTR,Myocastor coypus,IT,T,New,NO,0.0,2.0,2.0
+NUTR,Myocastor coypus,XX,T,New,NO,0.0,1.0,1.0
+NYPR,Nyctereutes procyonoides,IT,P,New,NO,0.0,1.0,1.0
+NYPR,Nyctereutes procyonoides,UA,T,New,NO,0.0,1.0,1.0
+NYPR,Nyctereutes procyonoides,US,T,New,NO,0.0,1.0,1.0
+NYPR,Nyctereutes procyonoides,XX,P,New,NO,0.0,1.0,1.0
+OCCY,Octopus cyaneus,PH,T,New,KG,0.0,9934.0,9934.0
+OCDO,Octopus dollfusi,TH,T,New,KG,0.0,14522.0,14522.0
+OCLI,Occidozyga lima,ID,T,New,NO,0.0,325.0,325.0
+OCMI,Octopus minor,CN,T,New,KG,0.0,9520.0,9520.0
+OCOC,Octopus ocellatus,TH,T,New,KG,0.0,1651.0,1651.0
+OCT?,Octopus sp.,ES,T,New,KG,0.0,12557.0,12557.0
+OCT?,Octopus sp.,ZZ,T,New,KG,0.0,544.0,544.0
+OCVU,Octopus vulgaris,DE,Q,New,NO,0.0,1.0,1.0
+OCVU,Octopus vulgaris,GR,T,New,NO,0.0,60.0,60.0
+OCVU,Octopus vulgaris,MR,T,New,KG,0.0,15.0,15.0
+OCVU,Octopus vulgaris,SE,T,New,NO,0.0,50.0,50.0
+OCVU,Octopus vulgaris,TW,T,New,KG,0.0,191.0,191.0
+ODHS,Odocoileus hemionus,US,H,New,NO,0.0,1.0,1.0
+ODO?,Odocoileus sp.,AT,P,New,NO,0.0,1.0,1.0
+ODO?,Odocoileus sp.,MX,P,New,KG,0.0,,
+OEDC,Oedura castelnaui,DE,T,New,NO,0.0,7.0,7.0
+OID*,Oides sp.,CN,T,New,NO,0.0,372.0,372.0
+OLI?,Oliva sp.,ID,T,New,NO,0.0,2.0,2.0
+OLI?,Oliva sp.,MG,T,New,KG,0.0,3.0,3.0
+OLIN,Other live inverts in trop fish &,GH,T,New,NO,0.0,616.0,616.0
+OLIN,Other live inverts in trop fish &,ID,S,New,NO,0.0,34.0,34.0
+OLIN,Other live inverts in trop fish &,NC,T,New,NO,0.0,10.0,10.0
+OMBA,Ommastrephes bartramii,PE,T,New,KG,0.0,50.0,50.0
+OMKS,Oncorhynchus mykiss,CA,B,New,NO,0.0,211.0,211.0
+OMKS,Oncorhynchus mykiss,CA,P,New,KG,0.0,181.0,181.0
+OPCA,Opsiphanes cassina,CR,T,New,NO,0.0,6.0,6.0
+OPCU,Oplurus cuvieri,MG,S,New,MG,0.0,14.0,14.0
+OPH*,Ophioderma sp.,ID,T,New,NO,0.0,6.0,6.0
+OPS?,Opistophthalmus sp.,ZA,S,New,NO,0.0,2.0,2.0
+OPST,Channa striata,TH,S,New,NO,0.0,1.0,1.0
+ORAY,Orinocosa aymara,PE,S,New,NO,0.0,2.0,2.0
+ORC1,Orchidaceae sp.,XX,T,New,GM,0.0,185.0,185.0
+ORCA,Orcinus orca,CA,S,New,NO,0.0,110.0,110.0
+ORNG,Ornithoptera goliath,ID,T,New,NO,0.0,30.0,30.0
+ORNI,Oreochromis niloticus,CN,T,New,NO,0.0,12.0,12.0
+ORPO,Oreocryptophis porphyracea,DE,T,New,NO,0.0,2.0,2.0
+ORYC,Oryctolagus cuniculus,FR,P,New,KG,0.0,1.0,1.0
+OSGO,Osphronemus goramy,TH,T,New,NO,0.0,6.0,6.0
+OTBY,Otaria flavescens,PE,S,New,NO,0.0,16.0,16.0
+OTL?,Odontolabis sp.,MY,T,New,NO,0.0,2.0,2.0
+OUCR,Oulophyllia crispa,TO,T,New,NO,0.0,3.0,3.0
+OVAD,Ovis ammon,MN,H,New,NO,0.0,1.0,1.0
+OVAR,Ovis aries,CA,P,New,NO,0.0,1.0,1.0
+OVAR,Ovis aries,IT,T,New,NO,0.0,2146.0,2146.0
+OVDS,Ovis dalli,CA,T,New,NO,0.0,1.0,1.0
+OVI?,Ovis sp.,CA,H,New,NO,0.0,1.0,1.0
+OVI?,Ovis sp.,CA,P,New,NO,0.0,1.0,1.0
+OVI?,Ovis sp.,KG,H,New,NO,0.0,1.0,1.0
+OVI?,Ovis sp.,TJ,H,New,NO,0.0,1.0,1.0
+OVI?,Ovis sp.,US,T,New,NO,0.0,144.0,144.0
+OVMO,Ovibos moschatus,CA,T,New,NO,0.0,17.0,17.0
+OVMU,Ovis aries,AT,H,New,NO,0.0,1.0,1.0
+OVMU,Ovis aries,CA,T,New,NO,0.0,17.0,17.0
+OVMU,Ovis aries,HR,H,New,NO,0.0,1.0,1.0
+OVMU,Ovis aries,NZ,H,New,NO,0.0,1.0,1.0
+OVMU,Ovis aries,XX,H,New,NO,0.0,1.0,1.0
+OVU?,Ovula sp.,PH,T,New,NO,0.0,1.0,1.0
+OXA*,Oxya sp.,CN,T,New,NO,0.0,3000.0,3000.0
+OXAE,Oxybelis aeneus,HN,S,New,NO,0.0,1.0,1.0
+OXPE,Oxyrhopus petola,GY,S,New,NO,0.0,1.0,1.0
+OXY?,Oxypora sp.,ID,T,New,NO,0.0,10.0,10.0
+PAAX,Parazoanthus axinella,ID,T,New,NO,0.0,16.0,16.0
+PAB?,Pachliopta sp.,TH,S,New,NO,0.0,3.0,3.0
+PACK,Pachliopta kotzebuea,PH,E,New,NO,0.0,20.0,20.0
+PACL,Pavona clavus,AU,T,New,NO,0.0,4.0,4.0
+PACR,Pavo cristatus,DE,T,New,NO,0.0,1.0,1.0
+PAGT,Pampus argenteus,XX,T,New,NO,0.0,1.0,1.0
+PAIM,Pandinus imperator,ML,T,New,NO,0.0,1000.0,1000.0
+PAL?,Papilio sp.,IN,T,New,NO,0.0,6.0,6.0
+PAL?,Papilio sp.,US,T,New,NO,0.0,9.0,9.0
+PAN*,Panacea sp.,CR,T,New,NO,0.0,5.0,5.0
+PANE,Papilio nephelus,MY,E,New,NO,0.0,10.0,10.0
+PANH,Papilio anchisiades,CR,T,New,NO,0.0,145.0,145.0
+PANL,Panthera leo,ZA,S,New,NO,0.0,43.0,43.0
+PANL,Panthera leo,ZA,T,New,NO,0.0,4.0,4.0
+PANO,Panthera onca,CO,T,New,NO,0.0,1.0,1.0
+PANP,Panthera pardus,TZ,T,New,NO,0.0,1.0,1.0
+PANP,Panthera pardus,XX,P,New,NO,0.0,1.0,1.0
+PANT,Panthera tigris,MY,T,New,NO,0.0,120.0,120.0
+PANU,Papio anubis,ZA,H,New,NO,0.0,1.0,1.0
+PANV,Panulirus versicolor,ID,T,New,NO,0.0,4.0,4.0
+PAPB,Papilio blumei,CN,T,New,NO,0.0,1.0,1.0
+PAPB,Papilio blumei,ID,T,New,NO,0.0,1000.0,1000.0
+PASS,Pastinachus sephen,IT,T,New,NO,0.0,8.0,8.0
+PATH,Papilio thoas,PE,P,New,NO,0.0,1.0,1.0
+PAUL,Papilio ulysses,AU,Z,New,NO,0.0,50.0,50.0
+PAXE,Paracheirodon axelrodi,CO,T,New,NO,0.0,700.0,700.0
+PBB?,Epipedobates sp.,CA,T,New,NO,0.0,12.0,12.0
+PBC?,Phrynobatrachus sp.,TZ,S,New,NO,0.0,7.0,7.0
+PBIF,Phrynomantis bifasciatus,TZ,S,New,NO,0.0,1.0,1.0
+PCHI,Paramesotriton chinensis,HK,T,New,NO,0.0,100.0,100.0
+PCOS,Platydoras costatus,GY,S,New,NO,0.0,2.0,2.0
+PCPS,Pellorneum capistratum,MY,S,New,NO,0.0,2.0,2.0
+PD00,Phasianidae sp.,XX,T,New,NO,0.0,385.0,385.0
+PDN?,Pandinus sp.,TZ,T,New,NO,0.0,100.0,100.0
+PEAI,Perinereis aibuhitensis,KR,T,New,KG,0.0,31.0,31.0
+PEC?,Pecten sp.,CN,T,New,NO,0.0,1.0,1.0
+PEC?,Pecten sp.,ID,T,New,NO,0.0,2400.0,2400.0
+PEC?,Pecten sp.,XX,T,New,NO,0.0,3.0,3.0
+PELO,Perognathus longimembris,MX,S,New,NO,0.0,13.0,13.0
+PENO,Pecten nobilis,CN,T,New,NO,0.0,134500.0,134500.0
+PET*,Petroica sp.,NZ,S,New,NO,0.0,3.0,3.0
+PEZ?,Petrolisthes sp.,PH,T,New,NO,0.0,25.0,25.0
+PFH?,Pseudoplatystoma sp.,ID,T,New,NO,0.0,40.0,40.0
+PFRI,Phacochoerus africanus,MZ,H,New,NO,0.0,1.0,1.0
+PFRI,Phacochoerus africanus,XX,H,New,NO,0.0,2.0,2.0
+PFRO,Pyrrhura frontalis,CA,H,New,NO,0.0,1.0,1.0
+PFUC,Pinctada fucata,KR,T,New,NO,0.0,380.0,380.0
+PFUC,Pinctada fucata,NZ,T,New,NO,0.0,86.0,86.0
+PGN?,Pogoniulus sp.,UG,S,New,NO,0.0,2.0,2.0
+PGTT,Pantherophis guttatus,US,P,New,NO,0.0,1.0,1.0
+PHAC,Phasianus colchicus,GB,E,New,NO,0.0,2.0,2.0
+PHEI,Phenacogrammus interruptus,CD,T,New,NO,0.0,250.0,250.0
+PHEQ,Phycodurus eques,AU,T,New,NO,0.0,4.0,4.0
+PHML,Phractocephalus hemiliopterus,TH,T,New,NO,0.0,2.0,2.0
+PHO#,Phocidae sp.,AQ,S,New,NO,0.0,20.0,20.0
+PHOT,Phoebis trite,PE,T,New,NO,0.0,4.0,4.0
+PHTE,Phyllobates terribilis,NL,T,New,NO,0.0,10.0,10.0
+PHV?,Phasianella sp.,TH,T,New,NO,0.0,368.0,368.0
+PHZP,Phyllopezus pollicaris,XX,S,New,NO,0.0,5.0,5.0
+PIC?,Pinctada sp.,FM,T,New,NO,0.0,4.0,4.0
+PIC?,Pinctada sp.,FR,T,New,NO,0.0,1.0,1.0
+PIC?,Pinctada sp.,IN,T,New,NO,0.0,3.0,3.0
+PIC?,Pinctada sp.,JP,T,New,NO,0.0,1.0,1.0
+PIIM,Pinctada imbricata,JP,T,New,NO,0.0,29.0,29.0
+PIM?,Phyllium sp.,ID,P,New,NO,0.0,2.0,2.0
+PIME,Pionus menstruus,GY,S,New,NO,0.0,10.0,10.0
+PIMX,Pinctada maxima,FM,T,New,NO,0.0,574.0,574.0
+PIMX,Pinctada maxima,FR,T,New,NO,0.0,75.0,75.0
+PIMX,Pinctada maxima,JP,P,New,NO,0.0,1.0,1.0
+PIMX,Pinctada maxima,US,Q,New,NO,0.0,1.0,1.0
+PINI,Pinctada nigra,TH,T,New,NO,0.0,130.0,130.0
+PINM,Pinctada margaritifera,MX,T,New,NO,0.0,9.0,9.0
+PINM,Pinctada margaritifera,TH,P,New,NO,0.0,6.0,6.0
+PIQ?,Pitta sp.,UG,S,New,NO,0.0,2.0,2.0
+PLAG,Platygyra sp.,SB,T,New,NO,0.0,3.0,3.0
+PLBA,Ploceus baglafecht,KE,S,New,NO,0.0,35.0,35.0
+PLBR,Pleurodema brachyops,PA,T,New,NO,0.0,50.0,50.0
+PLCC,Placamen calophylla,CN,T,New,NO,0.0,1.0,1.0
+PLE*,Pleurocera sp.,US,T,New,NO,0.0,25.0,25.0
+PLE?,Plerogyra sp.,SB,T,New,NO,0.0,2.0,2.0
+PLES,Plerogyra sinuosa,FM,T,New,NO,0.0,20.0,20.0
+PLES,Plerogyra sinuosa,TO,T,New,NO,0.0,20.0,20.0
+PLHL,Platyrrhinus helleri,CR,S,New,NO,0.0,15.0,15.0
+PLIT,Platysaurus intermedius,MZ,T,New,NO,0.0,40.0,40.0
+PLK?,Pollachius sp.,CA,T,New,GM,0.0,2500.0,2500.0
+PLM?,Placamen sp.,PH,T,New,NO,0.0,7.0,7.0
+PLNI,Ploceus nigerrimus,CM,S,New,NO,0.0,9.0,9.0
+PLTP,Platemys platycephala,SR,T,New,NO,0.0,10.0,10.0
+PLVI,Platymantis vitiensis,ID,T,New,NO,0.0,4.0,4.0
+PMAR,Martes martes,DE,T,New,NO,0.0,1.0,1.0
+PMCT,Pachydactylus maculatus,ZA,S,New,NO,0.0,3.0,3.0
+PMOL,Pyrrhura molinae,US,P,New,NO,0.0,1.0,1.0
+PMP?,Pamphobeteus sp.,DE,T,New,NO,0.0,50.0,50.0
+PNN*,Pennahia sp.,JP,S,New,NO,0.0,1.0,1.0
+PNU?,Penaeus sp.,XX,T,New,NO,0.0,1.0,1.0
+POCI,Pocillopora sp.,ID,E,New,NO,0.0,5.0,5.0
+POCI,Pocillopora sp.,VN,P,New,NO,0.0,3.0,3.0
+PODI,Pocillopora damicornis,ID,T,New,NO,0.0,10.0,10.0
+POEY,Pocillopora eydouxi,ID,T,New,NO,0.0,2.0,2.0
+POF?,Polypterus sp.,GH,T,New,NO,0.0,11.0,11.0
+POF?,Polypterus sp.,ID,T,New,NO,0.0,30.0,30.0
+POM?,Pomacanthus sp.,MX,T,New,NO,0.0,1.0,1.0
+POPJ,Popillia japonica,CN,T,New,NO,0.0,532.0,532.0
+POR?,Porites sp.,SB,S,New,NO,0.0,2.0,2.0
+PORF,Porites rus,PW,S,New,NO,0.0,19.0,19.0
+PORI,Psammophis orientalis,TG,T,New,NO,0.0,1.0,1.0
+PPCL,Panacea procilla,CR,T,New,NO,0.0,24.0,24.0
+PPHL,Phoebis philea,NI,S,New,NO,0.0,3.0,3.0
+PPHL,Phoebis philea,PE,T,New,NO,0.0,3.0,3.0
+PPLE,Pseudanthias pleurotaenia,PH,T,New,NO,0.0,20.0,20.0
+PPPP,Porphyrio porphyrio,NZ,H,New,NO,0.0,2.0,2.0
+PPS?,Pipra sp.,BR,S,New,NO,0.0,1.0,1.0
+PPSC,Pseudocerastes persicus,EG,T,New,NO,0.0,3.0,3.0
+PPYT,Papilio polytes,MY,T,New,NO,0.0,170.0,170.0
+PRA?,Pteria sp.,TW,T,New,NO,0.0,6.0,6.0
+PRAD,Pterois radiata,ID,T,New,NO,0.0,7.0,7.0
+PRCA,Procavia capensis,XX,H,New,NO,0.0,1.0,1.0
+PRCA,Procavia capensis,XX,S,New,NO,0.0,1.0,1.0
+PRCA,Procavia capensis,ZA,Z,New,NO,0.0,15.0,15.0
+PRCL,Procambarus clarki,US,T,New,NO,0.0,500.0,500.0
+PRCR,Proteles cristata,ZA,H,New,NO,0.0,1.0,1.0
+PRFI,Poecilotheria rufilata,DE,T,New,NO,0.0,50.0,50.0
+PRJE,Protobothrops jerdonii,MM,S,New,NO,0.0,2.0,2.0
+PRMN,Papilio rumanzovia,PH,T,New,NO,0.0,20.0,20.0
+PRTI,Poecilia reticulata,VN,T,New,NO,0.0,50.0,50.0
+PRUT,Passer rutilans,CN,T,New,NO,0.0,150.0,150.0
+PRWA,Dendroica discolor,JM,S,New,NO,0.0,13.0,13.0
+PSCC,Patelloida saccharina,PH,T,New,NO,0.0,160.0,160.0
+PSEL,Pseudopterogorgia elisabethae,BS,T,New,KG,0.0,2170.0,2170.0
+PSET,Psittacus erithacus,NG,P,New,NO,0.0,1.0,1.0
+PSH*,Pseudohydromys sp.,PG,S,New,NO,0.0,1.0,1.0
+PSTM,Paroedura stumpffi,MG,T,New,NO,0.0,45.0,45.0
+PSV?,Pseudanthias sp.,MU,S,New,NO,0.0,2.0,2.0
+PTCY,Pterophanes cyanopterus,PE,S,New,NO,0.0,1.0,1.0
+PTED,Pteronotus davyi,BZ,S,New,NO,0.0,2.0,2.0
+PTHY,Pteropus hypomelanus,ID,S,New,NO,0.0,1.0,1.0
+PTS*,Platysteira sp.,UG,S,New,NO,0.0,1.0,1.0
+PTU*,Protula sp.,PH,T,New,NO,0.0,6.0,6.0
+PTYA,Ptychadena anchietae,ET,S,New,NO,0.0,10.0,10.0
+PULT,Pamphobeteus ultramarinus,DE,T,New,NO,0.0,6.0,6.0
+PUN*,Puntius sp.,TW,T,New,NO,0.0,100.0,100.0
+PURS,Papio ursinus,ZA,T,New,NO,0.0,1.0,1.0
+PVLI,Pterois volitans,BM,S,New,NO,0.0,1.0,1.0
+PWH?,Phacochoerus sp.,XX,P,New,NO,0.0,2.0,2.0
+PXBC,Prionailurus bengalensis,FR,T,New,NO,0.0,1.0,1.0
+PYBA,Pycnonotus barbatus,KE,S,New,NO,0.0,10.0,10.0
+PYMO,Python molurus,XX,P,New,NO,0.0,1.0,1.0
+PYOS,Pyrenestes ostrinus,GA,S,New,NO,0.0,1.0,1.0
+PYSA,Python sebae,CG,E,New,NO,0.0,1.0,1.0
+PYTR,Python reticulatus,AU,T,New,NO,0.0,7.0,7.0
+PYTR,Python reticulatus,BR,T,New,NO,0.0,3.0,3.0
+PYTR,Python reticulatus,DO,T,New,NO,0.0,24.0,24.0
+PYTR,Python reticulatus,NO,T,New,NO,0.0,5.0,5.0
+PYTR,Python reticulatus,TH,P,New,NO,0.0,2.0,2.0
+PYTS,Python sebae,CM,H,New,NO,0.0,1.0,1.0
+PYU?,Polyura sp.,CN,T,New,NO,0.0,400.0,400.0
+PYU?,Polyura sp.,TH,T,New,NO,0.0,207.0,207.0
+RAER,Rana erythraea,VN,T,New,NO,0.0,70.0,70.0
+RAME,Ramphocaenus melanurus,HN,S,New,NO,0.0,3.0,3.0
+RAPI,Rana pipiens,CN,T,New,NO,0.0,10.0,10.0
+RARU,Rana rugulosa,CN,T,New,NO,0.0,20.0,20.0
+RCC?,Procyon sp.,MX,P,New,KG,0.0,1.0,1.0
+RDON,Rhizaspidiotus donacis,ES,S,New,NO,0.0,150.0,150.0
+REDH,Aythya americana,MX,H,New,NO,0.0,1.0,1.0
+REED,Redunca arundinum,CM,H,New,NO,0.0,1.0,1.0
+REHA,Alcelaphus caama,ZA,P,New,NO,0.0,1.0,1.0
+REPE,Remiz pendulinus,XX,Q,New,NO,0.0,2.0,2.0
+RERE,Redunca redunca,MZ,H,New,NO,0.0,1.0,1.0
+RFOX,Vulpes vulpes,DE,P,New,NO,0.0,1.0,1.0
+RHAL,Rhacodactylus leachianus,NL,T,New,NO,0.0,10.0,10.0
+RHES,Rhopilema esculentum,JP,T,New,KG,0.0,9.0,9.0
+RHES,Rhopilema esculentum,TH,T,New,KG,0.0,108.0,108.0
+RHI?,Rhinoclavis sp.,MX,T,New,KG,0.0,3.0,3.0
+RHN?,Rhinolophus sp.,MY,S,New,NO,0.0,4.0,4.0
+RIN*,Rhinopias sp.,KE,T,New,NO,0.0,1.0,1.0
+RIN?,Rhinoptera sp.,HK,S,New,NO,0.0,2.0,2.0
+RMEG,Rhinolophus megaphyllus,AU,S,New,ML,0.0,2.0,2.0
+RNCT,Unknown Unknown,KH,S,New,NO,0.0,2.0,2.0
+RPA?,Rapana sp.,ID,T,New,NO,0.0,1.0,1.0
+RTAC,Rangifer tarandus,CA,P,New,NO,0.0,1.0,1.0
+RTAC,Rangifer tarandus,CA,S,New,NO,0.0,33.0,33.0
+RTHA,Buteo jamaicensis,US,P,New,NO,0.0,2.0,2.0
+RTT?,Rattus sp.,PA,S,New,NO,0.0,20.0,20.0
+RUPR,Rupicapra rupicapra,AT,H,New,NO,0.0,2.0,2.0
+RUPY,Rupicapra pyrenaica,ES,H,New,NO,0.0,1.0,1.0
+RUPY,Rupicapra pyrenaica,FR,H,New,NO,0.0,2.0,2.0
+SABL,Martes zibellina,FR,T,New,NO,0.0,4.0,4.0
+SABS,Sabellastarte spectabilis,ID,T,New,NO,0.0,10.0,10.0
+SACA,Sarcogyps calvus,CA,H,New,NO,0.0,2.0,2.0
+SALA,Saussurea costus,XX,T,New,NO,0.0,20.0,20.0
+SALP,Salvelinus alpinus,CA,P,New,NO,0.0,1.0,1.0
+SASP,Passerculus sandwichensis,CA,S,New,NO,0.0,17.0,17.0
+SATC,Stellio atricollis,TZ,T,New,NO,0.0,50.0,50.0
+SBRG,Scapharca broughtonii,CN,T,New,NO,0.0,596450.0,596450.0
+SC00,Scleractinia sp.,BS,P,New,NO,0.0,2.0,2.0
+SC00,Scleractinia sp.,CN,T,New,NO,0.0,1556.0,1556.0
+SC00,Scleractinia sp.,CW,S,New,NO,0.0,1.0,1.0
+SC00,Scleractinia sp.,NO,T,New,NO,0.0,361.0,361.0
+SCAI,Scapharca inaequivalvis,CN,T,New,NO,0.0,684.0,684.0
+SCCA,Sciurus carolinensis,CN,T,New,NO,0.0,17100.0,17100.0
+SCCA,Sciurus carolinensis,XX,T,New,NO,0.0,600.0,600.0
+SCF?,Arthroleptis sp.,CD,S,New,NO,0.0,28.0,28.0
+SCF?,Arthroleptis sp.,SL,S,New,NO,0.0,4.0,4.0
+SCI?,Sciurus sp.,XX,T,New,NO,0.0,120.0,120.0
+SCL?,Scolopendra sp.,TZ,T,New,NO,0.0,40.0,40.0
+SCLM,Sclerurus mexicanus,BR,S,New,NO,0.0,1.0,1.0
+SCNF,Salvelinus confluentus,CA,S,New,NO,0.0,1.0,1.0
+SCNI,Sciurus niger,XX,T,New,NO,0.0,264.0,264.0
+SCRO,Sus scrofa,RU,H,New,NO,0.0,1.0,1.0
+SCRO,Sus scrofa,XX,Q,New,NO,0.0,2.0,2.0
+SCSB,Scapharca subcrenata,VN,T,New,NO,0.0,1404.0,1404.0
+SEA?,Sepia sp.,IT,T,New,KG,0.0,3.0,3.0
+SEAC,Sepia aculeata,LK,T,New,KG,0.0,13372.0,13372.0
+SEB?,Sebastes sp.,CA,H,New,NO,0.0,10.0,10.0
+SEB?,Sebastes sp.,CA,Z,New,NO,0.0,2.0,2.0
+SEB?,Sebastes sp.,MX,T,New,NO,0.0,18.0,18.0
+SEC?,Selenocosmia sp.,DE,T,New,NO,0.0,17.0,17.0
+SEC?,Selenocosmia sp.,ID,T,New,NO,0.0,8.0,8.0
+SEES,Sepia esculenta,VN,T,New,KG,0.0,180.0,180.0
+SEI*,Sericornis sp.,PG,S,New,NO,0.0,23.0,23.0
+SELY,Sepia lycidas,MY,T,New,KG,0.0,72.0,72.0
+SENA,Serrasalmus nattereri,PE,T,New,NO,0.0,400.0,400.0
+SEOF,Sepia officinalis,MY,T,New,KG,0.0,1814.0,1814.0
+SEOF,Sepia officinalis,PT,S,New,NO,0.0,50.0,50.0
+SEOF,Sepia officinalis,PT,T,New,KG,0.0,120.0,120.0
+SEOF,Sepia officinalis,SN,T,New,KG,0.0,78.0,78.0
+SEOF,Sepia officinalis,TW,T,New,KG,0.0,371.0,371.0
+SEPH,Sepia pharaonis,IN,T,New,KG,0.0,19958.0,19958.0
+SEPH,Sepia pharaonis,TH,T,New,KG,0.0,755.0,755.0
+SESA,Calidris pusilla,CA,S,New,NO,0.0,20.0,20.0
+SFRU,Spodoptera frugiperda,GB,M,New,ML,0.0,20.0,20.0
+SGT?,Syngnathus sp.,CA,E,New,NO,0.0,8.0,8.0
+SHAE,Spermophaga haematina,CM,S,New,NO,0.0,4.0,4.0
+SHCR,Shinisaurus crocodilurus,US,S,New,NO,0.0,1.0,1.0
+SHYA,Crocuta crocuta,KE,S,New,ML,0.0,785.0,785.0
+SHYA,Crocuta crocuta,ZM,S,New,NO,0.0,7.0,7.0
+SIEI,Silurana epitropicalis,GA,S,New,NO,0.0,31.0,31.0
+SIIN,Siren intermedia,US,S,New,NO,0.0,1.0,1.0
+SIND,Sabellastarte indica,PH,T,New,NO,0.0,4.0,4.0
+SIPC,Siphlophis cervinus,SR,T,New,NO,0.0,1.0,1.0
+SKYL,Alauda arvensis,XX,S,New,NO,0.0,1.0,1.0
+SLES,Sepioteuthis lessoniana,CN,T,New,KG,0.0,18.0,18.0
+SLT?,Saltator sp.,BR,S,New,NO,0.0,2.0,2.0
+SMAR,Martes foina,DE,T,New,NO,0.0,6580.0,6580.0
+SMBA,Smilisca baudinii,MX,S,New,NO,0.0,10.0,10.0
+SMEW,Mergellus albellus,RU,H,New,NO,0.0,1.0,1.0
+SMS?,Salamis sp.,CF,T,New,NO,0.0,10.0,10.0
+SNEW,Cynops ensicauda,JP,T,New,NO,0.0,14.0,14.0
+SNPL,Charadrius alexandrinus,AF,S,New,NO,0.0,1.0,1.0
+SPA*,Sparisoma sp.,VG,T,New,NO,0.0,1.0,1.0
+SPE?,Spermophilus sp.,US,T,New,NO,0.0,2.0,2.0
+SPHU,Spheniscus humboldti,PE,S,New,NO,0.0,80.0,80.0
+SPLU,Sporophila luctuosa,PE,H,New,NO,0.0,1.0,1.0
+SPM?,Sphenomorphus sp.,PG,S,New,NO,0.0,9.0,9.0
+SPOF,Spongia officinalis,TN,T,New,NO,0.0,2265.0,2265.0
+SPPR,Spondylus princeps,PH,T,New,NO,0.0,43.0,43.0
+SPUG,Strombus pugilis,PH,T,New,NO,0.0,21.0,21.0
+SQA?,Squalus sp.,ZZ,S,New,NO,0.0,2.0,2.0
+SQAC,Squalus acanthias,MX,T,New,NO,0.0,20.0,20.0
+SQD?,Sepioteuthis sp.,TH,T,New,KG,0.0,1809.0,1809.0
+SQUI,Sciurus vulgaris,KR,T,New,NO,0.0,9.0,9.0
+SQUI,Sciurus vulgaris,XX,P,New,NO,0.0,1.0,1.0
+SROS,Streptopelia roseogrisea,SE,T,New,NO,0.0,50.0,50.0
+SRR*,Serratovola sp.,PH,T,New,NO,0.0,86.0,86.0
+SSCI,Saimiri sciureus,GY,M,New,ML,0.0,720.0,720.0
+SSTH,Stenodactylus sthenodactylus,EG,T,New,NO,0.0,450.0,450.0
+STCA,Struthio camelus,KE,T,New,NO,0.0,116.0,116.0
+STCA,Struthio camelus,PH,T,New,NO,0.0,1.0,1.0
+STCA,Struthio camelus,PK,T,New,NO,0.0,16.0,16.0
+STDR,Strongylocentrotus droebachiensis,MX,T,New,NO,0.0,495.0,495.0
+STDR,Strongylocentrotus droebachiensis,US,T,New,NO,0.0,10.0,10.0
+STEN,Raphicerus campestris,CM,H,New,NO,0.0,1.0,1.0
+STI?,Stichopathes sp.,NZ,S,New,NO,0.0,6.0,6.0
+STIJ,Stichopus japonicus,HK,T,New,KG,0.0,180.0,180.0
+STM*,Steatomys sp.,KE,S,New,NO,0.0,6.0,6.0
+STO?,Stoichactis sp.,ID,T,New,NO,0.0,61.0,61.0
+STOM,Stomolophus meleagris,MX,T,New,KG,0.0,14000.0,14000.0
+STON,Stomolophus nomurai,CN,T,New,KG,0.0,442.0,442.0
+STRM,Strombus mutabilis,CN,T,New,KG,0.0,212.0,212.0
+STRM,Strombus mutabilis,PH,T,New,NO,0.0,14.0,14.0
+STRW,Strophurus wellingtonae,DE,T,New,NO,0.0,2.0,2.0
+STSA,Calidris himantopus,CA,S,New,NO,0.0,2.0,2.0
+SURC,Strombus urceus,TW,T,New,NO,0.0,11088.0,11088.0
+SYA?,Synallaxis sp.,PE,S,New,NO,0.0,2.0,2.0
+SYAE,Symphysodon aequifasciata,TH,T,New,NO,0.0,100.0,100.0
+SYDI,Symphysodon discus,VN,T,New,NO,0.0,294.0,294.0
+SYE*,Styela sp.,KR,T,New,KG,0.0,310.0,310.0
+SYP?,Symphysodon sp.,BR,T,New,NO,0.0,8.0,8.0
+TANS,Tangara schrankii,PE,S,New,NO,0.0,9.0,9.0
+TARD,Thamnomanes ardesiacus,BR,S,New,NO,0.0,14.0,14.0
+TBA?,Turbinella sp.,IN,T,New,NO,0.0,300.0,300.0
+TBRN,Turbo bruneus,CN,T,New,NO,0.0,2760.0,2760.0
+TCH?,Trochus sp.,XX,P,New,NO,0.0,5.0,5.0
+TCID,Turbo cidaris,ID,T,New,NO,0.0,300.0,300.0
+TCL?,Trachylepis sp.,AO,S,New,NO,0.0,49.0,49.0
+TCL?,Trachylepis sp.,LR,S,New,NO,0.0,2.0,2.0
+TCL?,Trachylepis sp.,MG,T,New,NO,0.0,11.0,11.0
+TCRO,Tridacna crocea,PW,T,New,NO,0.0,95.0,95.0
+TCYR,Thamnophis cyrtopsis,MX,S,New,NO,0.0,1.0,1.0
+TDD?,Turdoides sp.,XX,S,New,NO,0.0,1.0,1.0
+TEC?,Tectus sp.,CN,T,New,NO,0.0,279.0,279.0
+TEER,Terenotriccus erythrurus,XX,S,New,NO,0.0,729.0,729.0
+TEFE,Tectus fenestratus,CN,T,New,NO,0.0,600.0,600.0
+TEG?,Tegula sp.,BR,S,New,NO,0.0,72.0,72.0
+TEMX,Tectus maximus,GN,T,New,NO,0.0,1128.0,1128.0
+TENI,Tectus niloticus,CN,P,New,NO,0.0,1.0,1.0
+TENI,Tectus niloticus,KR,T,New,NO,0.0,33.0,33.0
+TENS,Tenodera sinensis,CN,T,New,KG,0.0,22.0,22.0
+TEPY,Tectus pyramis,IN,T,New,NO,0.0,300.0,300.0
+TEPY,Tectus pyramis,VN,T,New,NO,0.0,100.0,100.0
+TERM,Terebra maculata,PH,T,New,NO,0.0,240.0,240.0
+TERV,Terpsiphone viridis,CM,S,New,NO,0.0,1.0,1.0
+TES*,Tessaratoma sp.,CN,T,New,NO,0.0,126.0,126.0
+TESH,Testudo hermanni,DE,T,New,NO,0.0,41.0,41.0
+TESH,Testudo hermanni,MK,T,New,NO,0.0,100.0,100.0
+TESH,Testudo hermanni,SI,P,New,NO,0.0,1.0,1.0
+TESH,Testudo hermanni,SI,T,New,NO,0.0,1.0,1.0
+TGRC,Tribolonotus gracilis,ID,T,New,NO,0.0,75.0,75.0
+THBO,Thraupis bonariensis,PE,T,New,NO,0.0,30.0,30.0
+THE*,Thecla sp.,PE,T,New,NO,0.0,24.0,24.0
+THOA,Thor amboinensis,PH,T,New,NO,0.0,22.0,22.0
+THS*,Thestor sp.,ZA,S,New,NO,0.0,2.0,2.0
+TIGI,Tiliqua gigas,GB,T,New,NO,0.0,2.0,2.0
+TITH,Tithorea harmonia,CR,T,New,NO,0.0,4.0,4.0
+TITH,Tithorea harmonia,EC,T,New,NO,0.0,130.0,130.0
+TJAV,Turricula javana,CN,T,New,NO,0.0,960.0,960.0
+TJAV,Turricula javana,IN,T,New,NO,0.0,1.0,1.0
+TLP?,Tilapia sp.,CA,T,New,KG,0.0,907.0,907.0
+TMAX,Tridacna maxima,KI,T,New,NO,0.0,400.0,400.0
+TMAX,Tridacna maxima,TO,T,New,NO,0.0,200.0,200.0
+TNSC,Tantilla schistosa,PH,T,New,NO,0.0,1.0,1.0
+TOA?,Todarodes sp.,IT,T,New,KG,0.0,4.0,4.0
+TOLM,Tolypeutes matacus,US,T,New,NO,0.0,1.0,1.0
+TON?,Tonna sp.,ID,T,New,NO,0.0,100.0,100.0
+TPEH,Turbo petholatus,XX,T,New,NO,0.0,35.0,35.0
+TPRU,Thrixopelma pruriens,CL,T,New,NO,0.0,25.0,25.0
+TPYR,Trochus pyramis,ID,T,New,NO,0.0,100.0,100.0
+TRBR,Trogonoptera brookiana,TH,P,New,NO,0.0,1.0,1.0
+TRDI,Tritonia diomedea,CA,T,New,NO,0.0,30.0,30.0
+TRHY,Troides hypolitus,ID,T,New,NO,0.0,4.0,4.0
+TRID,Tridacnidae sp.,PW,P,New,NO,0.0,1.0,1.0
+TRNO,Tribolonotus novaeguinea,ID,S,New,NO,0.0,1.0,1.0
+TRON,Trochus niloticus,IN,T,New,NO,0.0,3816.0,3816.0
+TRON,Trochus niloticus,NC,P,New,NO,0.0,9.0,9.0
+TROP,All live tropical fish (including goldfish),CA,P,New,NO,0.0,6.0,6.0
+TRPL,Triodopsis platysayoides,PH,T,New,NO,0.0,5544.0,5544.0
+TRSE,Trichechus senegalensis,GA,S,New,NO,0.0,10.0,10.0
+TRV*,Trivia sp.,CD,Q,New,NO,0.0,2.0,2.0
+TSCR,Trachemys scripta,MX,P,New,NO,0.0,1.0,1.0
+TSHA,Galeocerdo cuvieri,IN,T,New,NO,0.0,27.0,27.0
+TSHA,Galeocerdo cuvieri,XX,T,New,NO,0.0,78.0,78.0
+TSM?,Thalassoma sp.,CW,S,New,NO,0.0,3.0,3.0
+TSP?,Telescopium sp.,PH,T,New,NO,0.0,30.0,30.0
+TSQU,Tridacna squamosa,ID,T,New,NO,0.0,100.0,100.0
+TSQU,Tridacna squamosa,MH,T,New,NO,0.0,165.0,165.0
+TSTT,Trochus stellatus,PH,T,New,NO,0.0,300.0,300.0
+TSUL,Tonna sulcosa,CN,T,New,KG,0.0,319.0,319.0
+TTET,Tamandua tetradactyla,GY,T,New,NO,0.0,2.0,2.0
+TUBE,Tupaia belangeri,CZ,T,New,NO,0.0,5.0,5.0
+TUBI,Tubipora sp.,AU,T,New,NO,0.0,9.0,9.0
+TUBI,Tubipora sp.,ID,T,New,NO,0.0,6.0,6.0
+TUBI,Tubipora sp.,XX,P,New,NO,0.0,1.0,1.0
+TUDU,Aythya fuligula,RU,H,New,NO,0.0,1.0,1.0
+TUPN,Tupinambis teguixin,GY,T,New,NO,0.0,30.0,30.0
+TUPR,Tupinambis rufescens,MX,T,New,NO,0.0,3.0,3.0
+TUPT,Tupinambis merianae,GB,T,New,NO,0.0,1.0,1.0
+TUSE,Turdus serranus,PE,S,New,NO,0.0,4.0,4.0
+TUT?,Turritella sp.,MX,T,New,KG,0.0,3.0,3.0
+TUTR,Tursiops truncatus,BR,S,New,NO,0.0,191.0,191.0
+TYP?,Typhlops sp.,HT,S,New,NO,0.0,3.0,3.0
+UCHI,Uroteuthis chinensis,ZZ,T,New,KG,0.0,19278.0,19278.0
+UNDO,Unio douglasiae,CN,T,New,NO,0.0,10.0,10.0
+UNI?,Unio sp.,KR,T,New,NO,0.0,6336.0,6336.0
+UPUG,Uca pugilator,EC,T,New,NO,0.0,250.0,250.0
+URAA,Ursus arctos,RO,P,New,NO,0.0,1.0,1.0
+URAP,Ursus arctos,CN,Q,New,NO,0.0,1.0,1.0
+URBE,Uraeginthus bengalus,KE,S,New,NO,0.0,3.0,3.0
+URER,Urocissa erythrorhyncha,XX,S,New,NO,0.0,6.0,6.0
+URGU,Uroplatus guentheri,MG,S,New,MG,0.0,10.0,10.0
+URHE,Uroplatus henkeli,UA,T,New,NO,0.0,30.0,30.0
+URIA,Uraeginthus ianthinogaster,KE,S,New,NO,0.0,10.0,10.0
+UROL,Urocyon littoralis,FI,T,New,NO,0.0,1.0,1.0
+UROS,Uroplatus sikorae,MG,T,New,NO,0.0,15.0,15.0
+URS?,Ursus sp.,CN,P,New,NO,0.0,2.0,2.0
+URS?,Ursus sp.,FI,P,New,GM,0.0,150.0,150.0
+URUN,Urechis unicinctus,CN,T,New,NO,0.0,50.0,50.0
+Unknown,Anabazenops fuscus,BR,S,New,NO,0.0,2.0,2.0
+Unknown,Unknown Unknown,BS,S,New,NO,0.0,98.0,98.0
+Unknown,Acyrtus rubiginosus,CW,T,New,NO,0.0,3.0,3.0
+Unknown,Unknown Unknown,CZ,T,New,NO,0.0,30.0,30.0
+Unknown,Unknown Unknown,FJ,S,New,NO,0.0,7.0,7.0
+Unknown,Alcolapia alcalica,GB,E,New,NO,0.0,1.0,1.0
+Unknown,Zygaena filipendulae,GB,P,New,NO,0.0,1.0,1.0
+Unknown,Unknown Unknown,GR,T,New,KG,0.0,1500.0,1500.0
+Unknown,Hemiptera sp.,GY,S,New,NO,0.0,1.0,1.0
+Unknown,Amphimedon sp.,HK,S,New,ML,0.0,30.0,30.0
+Unknown,Compsobuthus carmelitis,IL,S,New,NO,0.0,2.0,2.0
+Unknown,Hottentotta judaicus,JO,S,New,NO,0.0,3.0,3.0
+Unknown,Unknown Unknown,NZ,H,New,NO,0.0,1.0,1.0
+Unknown,Unknown Unknown,NZ,S,New,NO,0.0,7.0,7.0
+Unknown,Ircinia fasciculata,PT,S,New,ML,0.0,10.0,10.0
+Unknown,Unknown Unknown,SA,T,New,NO,0.0,2.0,2.0
+Unknown,Unknown Unknown,TG,T,New,NO,0.0,100.0,100.0
+Unknown,Unknown Unknown,TZ,S,New,NO,0.0,101.0,101.0
+Unknown,Unknown Unknown,VU,S,New,NO,0.0,1.0,1.0
+Unknown,Unknown Unknown,XX,Q,New,NO,0.0,1.0,1.0
+VAEL,Vasticardium elongatum,CN,T,New,NO,0.0,1.0,1.0
+VANS,Vanellus spinosus,GH,H,New,NO,0.0,3.0,3.0
+VARN,Varanus niloticus,CG,E,New,NO,0.0,1.0,1.0
+VARN,Varanus niloticus,KE,S,New,NO,0.0,1.0,1.0
+VARN,Varanus niloticus,ZW,T,New,NO,0.0,2.0,2.0
+VAS?,Vasum sp.,CN,T,New,KG,0.0,27.0,27.0
+VES?,Vespa sp.,TW,T,New,KG,0.0,30.0,30.0
+VICV,Vicugna vicugna,PE,T,New,NO,0.0,1.0,1.0
+VIPR,Daboia russelii,US,T,New,NO,0.0,1250.0,1250.0
+VND?,Vindula sp.,MY,E,New,NO,0.0,10.0,10.0
+VOCO,Volema cochlidium,IN,T,New,NO,0.0,77.0,77.0
+VOPS,Didelphis virginiana,CA,T,New,NO,0.0,2.0,2.0
+VOPS,Didelphis virginiana,US,T,New,NO,0.0,8.0,8.0
+VSP?,Vespula sp.,US,S,New,NO,0.0,10.0,10.0
+VSPI,Varanus spinulosus,SB,T,New,NO,0.0,7.0,7.0
+WATE,Kobus ellipsiprymnus,BJ,H,New,NO,0.0,1.0,1.0
+WATE,Kobus ellipsiprymnus,ZA,P,New,NO,0.0,1.0,1.0
+WDER,Odocoileus virginianus,US,Q,New,NO,0.0,1.0,1.0
+WEN?,Epitonium sp.,PH,T,New,NO,0.0,1.0,1.0
+WESA,Calidris mauri,CA,S,New,KG,0.0,147.0,147.0
+WHCR,Grus americana,CA,Y,New,NO,0.0,2.0,2.0
+WHOG,Phacochoerus aethiopicus,CA,P,New,NO,0.0,1.0,1.0
+WHOG,Phacochoerus aethiopicus,CF,H,New,NO,0.0,1.0,1.0
+WOCH,Marmota monax,US,T,New,KG,0.0,1.0,1.0
+WODU,Aix sponsa,CA,H,New,NO,0.0,1.0,1.0
+WOLF,Canis lupus,HR,H,New,NO,0.0,1.0,1.0
+WOLV,Gulo gulo,RU,H,New,NO,0.0,1.0,1.0
+WOLV,Gulo gulo,SE,Z,New,NO,0.0,1.0,1.0
+WOLV,Gulo gulo,US,P,New,NO,0.0,2.0,2.0
+XEGR,Xenosaurus grandis,US,S,New,NO,0.0,1.0,1.0
+XENO,Xenopeltis unicolor,CN,T,New,NO,0.0,1.0,1.0
+XIP?,Xiphophorus sp.,SG,T,New,NO,0.0,330.0,330.0
+XIPU,Xipholena punicea,SR,T,New,NO,0.0,5.0,5.0
+XRF?,Pristella sp.,CN,T,New,NO,0.0,180.0,180.0
+YCAN,Serinus mozambicus,GN,T,New,NO,0.0,77.0,77.0
+YLWA,Motacilla flava,AF,S,New,NO,0.0,3.0,3.0
+ZAOD,Zaocys dhumnades,CN,T,New,NO,0.0,14.0,14.0
+ZEBR,Equus burchellii,MZ,H,New,NO,0.0,1.0,1.0
+ZEBR,Equus burchellii,ZM,T,New,NO,0.0,1.0,1.0
+ZOJA,Zosterops japonicus,CN,T,New,NO,0.0,12.0,12.0
+ZOQU,Zonosaurus quadrilineatus,MG,T,New,NO,0.0,9.0,9.0

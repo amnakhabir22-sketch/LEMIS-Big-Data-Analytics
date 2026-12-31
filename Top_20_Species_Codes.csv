@@ -1,0 +1,21 @@
+﻿priority_rank,species_code,species_name,priority_score,reason_for_attention,origin_countries_2013,baseline_shipments,shipments_2013,shipment_change,growth_pct,baseline_value_usd,value_2013_usd,value_change_usd,baseline_refusal_pct,refusal_2013_pct,refusal_change_pp
+1,PIMX,Pinctada maxima,85.32,Review for 798 shipments (rank 1 of 248) and USD 6911641.00 reported value (rank 3 of 248).,17,725.5,798,72.5,9.99,3005719.5,6911641.0,3905921.5,0.2749,0.25,-0.0249
+2,OCVU,Octopus vulgaris,85.0,Review for USD 1031722.00 reported value (rank 11 of 248) and 17 recorded origin codes (rank 14 of 248).,17,100.0,121,21.0,21.0,2204308.5,1031722.0,-1172586.5,0.0,0.0,0.0
+3,TRON,Trochus niloticus,83.39,Review for 217 shipments (rank 11 of 248) and USD 748892.00 reported value (rank 16 of 248).,13,195.0,217,22.0,11.28,219243.0,748892.0,529649.0,0.2558,0.0,-0.2558
+4,TENI,Tectus niloticus,82.82,Review for USD 624887.00 reported value (rank 21 of 248) and 102 shipments (rank 28 of 248).,8,84.0,102,18.0,21.43,181711.5,624887.0,443175.5,0.0,0.9709,0.9709
+5,ALLM,Alligator mississippiensis,82.26,Review for USD 17027519.00 reported value (rank 1 of 248) and 549 shipments (rank 2 of 248).,6,514.0,549,35.0,6.81,4635988.0,17027519.0,12391531.0,1.0046,1.3937,0.3892
+6,ELKK,Cervus elaphus,82.18,Review for USD 1114201.00 reported value (rank 10 of 248) and 214 shipments (rank 13 of 248).,18,206.5,214,7.5,3.63,1310983.5,1114201.0,-196782.5,0.7212,0.4673,-0.2539
+7,MINK,Mustela vison,81.45,Review for USD 12942558.00 reported value (rank 2 of 248) and 223 shipments (rank 10 of 248).,19,230.5,223,-7.5,-3.25,11171215.0,12942558.0,1771343.0,0.2123,0.8929,0.6805
+8,SCRO,Sus scrofa,81.29,Review for 119.51% shipment growth (rank 21 of 248) and USD 200519.00 reported value (rank 44 of 248).,7,20.5,45,24.5,119.51,65532.5,200519.0,134986.5,0.0,0.0,0.0
+9,MATF,Tropical fish (marine sp.),80.32,Review for 304 shipments (rank 4 of 248) and 29 recorded origin codes (rank 4 of 248).,29,308.5,304,-4.5,-1.46,452151.5,375881.0,-76270.5,0.0,0.0,0.0
+10,NONF,Non-CITES entry sp.,80.32,Review for 31 recorded origin codes (rank 3 of 248) and 55.22% shipment growth (rank 52 of 248).,31,33.5,52,18.5,55.22,1166123.0,46566.0,-1119557.0,0.0,0.0,0.0
+11,ELAC,Elaphe carinata,79.6,Review for 83.13% shipment growth (rank 34 of 248) and 76 shipments (rank 36 of 248).,4,41.5,76,34.5,83.13,199213.5,136931.0,-62282.5,0.0,1.2987,1.2987
+12,SC00,Scleractinia sp.,79.03,Review for 13 recorded origin codes (rank 18 of 248) and 115 shipments (rank 22 of 248).,13,107.5,115,7.5,6.98,72966.5,79003.0,6036.5,8.3333,1.7094,-6.6239
+13,STGI,Strombus gigas,78.79,Review for 39.13% refusal rate (rank 1 of 248) and USD 500208.00 reported value (rank 24 of 248).,7,16.0,22,6.0,37.5,742490.5,500208.0,-242282.5,26.4706,39.1304,12.6598
+14,FWTF,Tropical fish (freshwater sp.),78.71,Review for 26 recorded origin codes (rank 5 of 248) and 243 shipments (rank 7 of 248).,26,271.5,243,-28.5,-10.5,927017.0,655085.0,-271932.0,0.0,0.4098,0.4098
+15,PYTR,Python reticulatus,78.15,Review for 252 shipments (rank 5 of 248) and USD 829527.00 reported value (rank 15 of 248).,10,309.0,252,-57.0,-18.45,1323693.0,829527.0,-494166.0,2.7273,2.2305,-0.4968
+16,TOPA,Todarodes pacificus,78.15,Review for USD 708644.00 reported value (rank 18 of 248) and 69 shipments (rank 38 of 248).,5,57.0,69,12.0,21.05,1219124.5,708644.0,-510480.5,0.0,0.0,0.0
+17,NONI,Non-CITES entry sp.,77.74,Review for 35 recorded origin codes (rank 1 of 248) and USD 2222186.00 reported value (rank 5 of 248).,35,73.5,67,-6.5,-8.84,41417.5,2222186.0,2180768.5,1.6575,0.0,-1.6575
+18,PINM,Pinctada margaritifera,77.5,Review for 240 shipments (rank 8 of 248) and USD 893099.00 reported value (rank 13 of 248).,17,286.5,240,-46.5,-16.23,1074529.0,893099.0,-181430.0,0.0,0.0,0.0
+19,BIBI,Bison bison,77.34,Review for USD 1337501.00 reported value (rank 7 of 248) and 2.56% refusal rate (rank 22 of 248).,2,46.5,78,31.5,67.74,1520712.5,1337501.0,-183211.5,0.0,2.5641,2.5641
+20,CROZ,Crocodylus niloticus,77.26,Review for 116.00% shipment growth (rank 22 of 248) and 54 shipments (rank 59 of 248).,4,25.0,54,29.0,116.0,130463.5,95857.0,-34606.5,1.8868,0.0,-1.8868
